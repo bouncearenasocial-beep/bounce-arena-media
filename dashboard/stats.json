@@ -1,15 +1,24 @@
 {
- "updated": "2026-11-28T09:05:02-08:00",
+ "updated": "2026-11-28T10:05:01-08:00",
  "youtube": {
   "subs": 76,
-  "views": 107615,
-  "videos": 160,
+  "views": 109135,
+  "videos": 161,
   "recent": [
+   {
+    "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-11-28T18:00:00Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
+   },
    {
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1109,
+    "views": 1084,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -36,7 +45,7 @@
     "title": "CLAWS & DAGGER vs BOW & SPEAR \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-11-27T03:00:22Z",
-    "views": 1026,
+    "views": 1021,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=r4susaVI1ek"
@@ -63,7 +72,7 @@
     "title": "BOOMERANG vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-26T18:00:10Z",
-    "views": 321,
+    "views": 319,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=UoYEKk4p2ho"
@@ -103,23 +112,9 @@
     "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=VM-useVftVM"
-   },
-   {
-    "title": "RADAR + SCANNER vs SPIRAL + CHECKERS \ud83e\udde0 Which Team Wins?",
-    "game": "algo_war",
-    "published": "2026-11-24T22:00:23Z",
-    "views": 1101,
-    "likes": 10,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=pl_dBTakToQ"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-11-28T18:00:00Z",
-    "game": "turf_war",
-    "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8"
-   },
    {
     "time": "2026-11-28T22:00:00Z",
     "game": "algo_war",
@@ -140,7 +135,7 @@
    {
     "game": "algo_war",
     "videos": 14,
-    "views": 14712,
+    "views": 14715,
     "likes": 175,
     "avg_views": 1051
    },
@@ -161,9 +156,9 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14949,
+    "views": 14924,
     "likes": 164,
-    "avg_views": 934
+    "avg_views": 933
    },
    {
     "game": "gravity_race",
@@ -175,9 +170,9 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11031,
+    "views": 11026,
     "likes": 119,
-    "avg_views": 849
+    "avg_views": 848
    },
    {
     "game": "paint_war",
@@ -203,16 +198,9 @@
    {
     "game": "tournament",
     "videos": 42,
-    "views": 24666,
+    "views": 24670,
     "likes": 210,
     "avg_views": 587
-   },
-   {
-    "game": "turf_war",
-    "videos": 3,
-    "views": 1351,
-    "likes": 19,
-    "avg_views": 450
    },
    {
     "game": "brain_teaser",
@@ -220,6 +208,13 @@
     "views": 4744,
     "likes": 37,
     "avg_views": 431
+   },
+   {
+    "game": "turf_war",
+    "videos": 4,
+    "views": 1349,
+    "likes": 19,
+    "avg_views": 337
    },
    {
     "game": "weekly_compilation",
@@ -356,7 +351,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4532
+  "last_48h": 4181
  },
  "social": null,
  "social_age_h": null,
@@ -484,7 +479,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 3216,
+  "yt_views": 2435,
   "tt_views": null,
   "ig_views": null
  }
