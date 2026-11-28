@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:05:02-08:00",
+ "updated": "2026-11-28T15:05:02-08:00",
  "youtube": {
   "subs": 76,
   "views": 109135,
@@ -9,8 +9,8 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 1,
-    "likes": 0,
+    "views": 51,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
    },
@@ -18,8 +18,8 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 719,
-    "likes": 10,
+    "views": 855,
+    "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -54,7 +54,7 @@
     "title": "CLAWS & DAGGER vs BOW & SPEAR \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-11-27T03:00:22Z",
-    "views": 1031,
+    "views": 1034,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=r4susaVI1ek"
@@ -63,7 +63,7 @@
     "title": "Algorithm Duel: GREEDY vs SPLITTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-26T22:00:25Z",
-    "views": 1072,
+    "views": 1083,
     "likes": 20,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Fagh50K9E1M"
@@ -144,9 +144,9 @@
    {
     "game": "algo_war",
     "videos": 15,
-    "views": 14728,
-    "likes": 174,
-    "avg_views": 982
+    "views": 14788,
+    "likes": 175,
+    "avg_views": 986
    },
    {
     "game": "ring_battle",
@@ -165,7 +165,7 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11036,
+    "views": 11039,
     "likes": 119,
     "avg_views": 849
    },
@@ -200,9 +200,9 @@
    {
     "game": "turf_war",
     "videos": 4,
-    "views": 2113,
-    "likes": 31,
-    "avg_views": 528
+    "views": 2249,
+    "likes": 30,
+    "avg_views": 562
    },
    {
     "game": "brain_teaser",
@@ -351,7 +351,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 3859
+  "last_48h": 4048
  },
  "social": null,
  "social_age_h": null,
