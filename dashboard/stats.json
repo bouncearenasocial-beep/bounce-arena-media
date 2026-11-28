@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:05:01-08:00",
+ "updated": "2026-11-28T11:05:02-08:00",
  "youtube": {
   "subs": 76,
   "views": 109135,
@@ -9,7 +9,7 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 0,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
@@ -45,7 +45,7 @@
     "title": "CLAWS & DAGGER vs BOW & SPEAR \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-11-27T03:00:22Z",
-    "views": 1021,
+    "views": 1031,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=r4susaVI1ek"
@@ -54,8 +54,8 @@
     "title": "Algorithm Duel: GREEDY vs SPLITTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-26T22:00:25Z",
-    "views": 1062,
-    "likes": 21,
+    "views": 1072,
+    "likes": 20,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Fagh50K9E1M"
    },
@@ -72,7 +72,7 @@
     "title": "BOOMERANG vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-26T18:00:10Z",
-    "views": 319,
+    "views": 350,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=UoYEKk4p2ho"
@@ -135,9 +135,9 @@
    {
     "game": "algo_war",
     "videos": 14,
-    "views": 14715,
-    "likes": 175,
-    "avg_views": 1051
+    "views": 14725,
+    "likes": 174,
+    "avg_views": 1052
    },
    {
     "game": "glass_break",
@@ -170,14 +170,14 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11026,
+    "views": 11036,
     "likes": 119,
-    "avg_views": 848
+    "avg_views": 849
    },
    {
     "game": "paint_war",
     "videos": 13,
-    "views": 10838,
+    "views": 10839,
     "likes": 68,
     "avg_views": 834
    },
@@ -212,9 +212,9 @@
    {
     "game": "turf_war",
     "videos": 4,
-    "views": 1349,
+    "views": 1412,
     "likes": 19,
-    "avg_views": 337
+    "avg_views": 353
    },
    {
     "game": "weekly_compilation",
@@ -342,7 +342,7 @@
    },
    {
     "date": "2026-11-24",
-    "views": 2170,
+    "views": 2147,
     "subs": 2
    },
    {
@@ -351,7 +351,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4181
+  "last_48h": 4233
  },
  "social": null,
  "social_age_h": null,
