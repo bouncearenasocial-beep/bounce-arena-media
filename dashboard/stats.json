@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:05:02-08:00",
+ "updated": "2026-11-28T12:05:02-08:00",
  "youtube": {
   "subs": 76,
   "views": 109135,
@@ -9,8 +9,8 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 32,
-    "likes": 0,
+    "views": 324,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -72,7 +72,7 @@
     "title": "BOOMERANG vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-26T18:00:10Z",
-    "views": 350,
+    "views": 362,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=UoYEKk4p2ho"
@@ -212,9 +212,9 @@
    {
     "game": "turf_war",
     "videos": 4,
-    "views": 1412,
-    "likes": 19,
-    "avg_views": 353
+    "views": 1716,
+    "likes": 25,
+    "avg_views": 429
    },
    {
     "game": "weekly_compilation",
@@ -349,9 +349,14 @@
     "date": "2026-11-25",
     "views": 374,
     "subs": 0
+   },
+   {
+    "date": "2026-11-26",
+    "views": 2716,
+    "subs": 5
    }
   ],
-  "last_48h": 4233
+  "last_48h": 4525
  },
  "social": null,
  "social_age_h": null,
