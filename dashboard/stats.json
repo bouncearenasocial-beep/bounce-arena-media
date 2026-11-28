@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:05:02-08:00",
+ "updated": "2026-11-28T13:05:02-08:00",
  "youtube": {
   "subs": 76,
   "views": 109135,
@@ -9,8 +9,8 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 324,
-    "likes": 6,
+    "views": 541,
+    "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -36,8 +36,8 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1014,
-    "likes": 13,
+    "views": 1015,
+    "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
    },
@@ -82,7 +82,7 @@
     "game": "turf_war",
     "published": "2026-11-26T03:00:24Z",
     "views": 16,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=HeY4tklxVvg"
    },
@@ -177,7 +177,7 @@
    {
     "game": "paint_war",
     "videos": 13,
-    "views": 10839,
+    "views": 10838,
     "likes": 68,
     "avg_views": 834
    },
@@ -203,18 +203,18 @@
     "avg_views": 587
    },
    {
+    "game": "turf_war",
+    "videos": 4,
+    "views": 1934,
+    "likes": 29,
+    "avg_views": 484
+   },
+   {
     "game": "brain_teaser",
     "videos": 11,
     "views": 4744,
     "likes": 37,
     "avg_views": 431
-   },
-   {
-    "game": "turf_war",
-    "videos": 4,
-    "views": 1716,
-    "likes": 25,
-    "avg_views": 429
    },
    {
     "game": "weekly_compilation",
@@ -356,7 +356,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 4525
+  "last_48h": 4743
  },
  "social": null,
  "social_age_h": null,
