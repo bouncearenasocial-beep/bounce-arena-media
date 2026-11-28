@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:05:02-08:00",
+ "updated": "2026-11-28T09:05:02-08:00",
  "youtube": {
   "subs": 76,
   "views": 107615,
@@ -27,8 +27,8 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1016,
-    "likes": 12,
+    "views": 1014,
+    "likes": 13,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
    },
@@ -45,8 +45,8 @@
     "title": "Algorithm Duel: GREEDY vs SPLITTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-26T22:00:25Z",
-    "views": 1057,
-    "likes": 20,
+    "views": 1062,
+    "likes": 21,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Fagh50K9E1M"
    },
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-11-28T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8"
+   },
+   {
+    "time": "2026-11-28T22:00:00Z",
+    "game": "algo_war",
+    "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!"
+   },
+   {
+    "time": "2026-11-29T03:00:00Z",
+    "game": "glass_break",
+    "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5"
    },
    {
     "time": "2026-11-29T04:00:00Z",
@@ -130,9 +140,9 @@
    {
     "game": "algo_war",
     "videos": 14,
-    "views": 14707,
-    "likes": 174,
-    "avg_views": 1050
+    "views": 14712,
+    "likes": 175,
+    "avg_views": 1051
    },
    {
     "game": "glass_break",
@@ -163,18 +173,18 @@
     "avg_views": 909
    },
    {
+    "game": "ball_battle",
+    "videos": 13,
+    "views": 11031,
+    "likes": 119,
+    "avg_views": 849
+   },
+   {
     "game": "paint_war",
     "videos": 13,
     "views": 10838,
     "likes": 68,
     "avg_views": 834
-   },
-   {
-    "game": "ball_battle",
-    "videos": 14,
-    "views": 11652,
-    "likes": 126,
-    "avg_views": 832
    },
    {
     "game": "ring_escape",
@@ -200,9 +210,9 @@
    {
     "game": "turf_war",
     "videos": 3,
-    "views": 1353,
-    "likes": 18,
-    "avg_views": 451
+    "views": 1351,
+    "likes": 19,
+    "avg_views": 450
    },
    {
     "game": "brain_teaser",
@@ -346,14 +356,14 @@
     "subs": 0
    }
   ],
-  "last_48h": 4529
+  "last_48h": 4532
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-11-28 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -371,7 +381,7 @@
   "Bounce Arena Daily": {
    "next": "11/29/2026 8:00:00 AM",
    "last": "11/28/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/5/2026 12:00:00 AM",
