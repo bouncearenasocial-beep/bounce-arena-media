@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:05:03-08:00",
+ "updated": "2026-11-29T03:05:02-08:00",
  "youtube": {
   "subs": 77,
   "views": 110282,
@@ -27,8 +27,8 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 918,
-    "likes": 7,
+    "views": 951,
+    "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
    },
@@ -119,9 +119,9 @@
    {
     "game": "algo_war",
     "videos": 15,
-    "views": 15683,
-    "likes": 181,
-    "avg_views": 1046
+    "views": 15716,
+    "likes": 182,
+    "avg_views": 1048
    },
    {
     "game": "glass_break",
@@ -335,7 +335,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 5037
+  "last_48h": 5070
  },
  "social": null,
  "social_age_h": null,
