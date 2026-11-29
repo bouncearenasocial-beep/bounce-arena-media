@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:05:03-08:00",
+ "updated": "2026-11-29T06:05:02-08:00",
  "youtube": {
   "subs": 77,
   "views": 110282,
@@ -9,7 +9,7 @@
     "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep",
     "game": "other",
     "published": "2026-11-29T04:00:10Z",
-    "views": 0,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=PIPgptz2CWQ"
@@ -36,8 +36,8 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 1024,
-    "likes": 11,
+    "views": 1030,
+    "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -45,7 +45,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1108,
+    "views": 1111,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -81,8 +81,8 @@
     "title": "Algorithm Duel: GREEDY vs SPLITTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-26T22:00:25Z",
-    "views": 1092,
-    "likes": 20,
+    "views": 1099,
+    "likes": 21,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Fagh50K9E1M"
    },
@@ -114,13 +114,19 @@
     "url": "https://youtube.com/watch?v=HeY4tklxVvg"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-11-29T20:00:00Z",
+    "game": "weekly_compilation",
+    "title": "Bounce Arena Weekly #7: 21 Battles, Races & Showdowns \ud83c\udfc6"
+   }
+  ],
   "by_game": [
    {
     "game": "algo_war",
     "videos": 15,
-    "views": 15728,
-    "likes": 183,
+    "views": 15735,
+    "likes": 184,
     "avg_views": 1049
    },
    {
@@ -140,7 +146,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14953,
+    "views": 14956,
     "likes": 164,
     "avg_views": 935
    },
@@ -154,7 +160,7 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11062,
+    "views": 11063,
     "likes": 119,
     "avg_views": 851
    },
@@ -182,16 +188,16 @@
    {
     "game": "turf_war",
     "videos": 4,
-    "views": 2438,
-    "likes": 33,
-    "avg_views": 610
+    "views": 2444,
+    "likes": 32,
+    "avg_views": 611
    },
    {
     "game": "tournament",
-    "videos": 42,
-    "views": 24693,
-    "likes": 210,
-    "avg_views": 588
+    "videos": 41,
+    "views": 23766,
+    "likes": 205,
+    "avg_views": 580
    },
    {
     "game": "brain_teaser",
@@ -203,7 +209,7 @@
    {
     "game": "weekly_compilation",
     "videos": 6,
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "avg_views": 5
    }
@@ -335,7 +341,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 5118
+  "last_48h": 5141
  },
  "social": null,
  "social_age_h": null,
@@ -352,7 +358,7 @@
   },
   "compilation": {
    "start": "2026-11-29 05:00:04",
-   "done": false,
+   "done": true,
    "failures": 0
   }
  },
@@ -370,7 +376,7 @@
   "Bounce Arena Weekly Compilation": {
    "next": "12/6/2026 4:00:00 AM",
    "last": "11/29/2026 5:00:00 AM",
-   "result": "267009"
+   "result": "0"
   }
  },
  "verified": true,
