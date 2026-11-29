@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:05:02-08:00",
+ "updated": "2026-11-29T04:05:02-08:00",
  "youtube": {
   "subs": 77,
   "views": 110282,
@@ -18,7 +18,7 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 967,
+    "views": 992,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
@@ -27,8 +27,8 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 951,
-    "likes": 8,
+    "views": 963,
+    "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
    },
@@ -36,8 +36,8 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 1017,
-    "likes": 10,
+    "views": 1024,
+    "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -63,7 +63,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1025,
+    "views": 1029,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -72,7 +72,7 @@
     "title": "CLAWS & DAGGER vs BOW & SPEAR \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-11-27T03:00:22Z",
-    "views": 1051,
+    "views": 1057,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=r4susaVI1ek"
@@ -119,16 +119,16 @@
    {
     "game": "algo_war",
     "videos": 15,
-    "views": 15716,
-    "likes": 182,
-    "avg_views": 1048
+    "views": 15728,
+    "likes": 183,
+    "avg_views": 1049
    },
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12340,
+    "views": 12365,
     "likes": 78,
-    "avg_views": 1028
+    "avg_views": 1030
    },
    {
     "game": "squish_split",
@@ -154,9 +154,9 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11056,
+    "views": 11062,
     "likes": 119,
-    "avg_views": 850
+    "avg_views": 851
    },
    {
     "game": "paint_war",
@@ -182,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 4,
-    "views": 2427,
-    "likes": 32,
-    "avg_views": 607
+    "views": 2438,
+    "likes": 33,
+    "avg_views": 610
    },
    {
     "game": "tournament",
@@ -335,7 +335,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 5070
+  "last_48h": 5118
  },
  "social": null,
  "social_age_h": null,
@@ -368,7 +368,7 @@
    "result": "0"
   },
   "Bounce Arena Weekly Compilation": {
-   "next": "11/29/2026 4:00:00 AM",
+   "next": "12/6/2026 4:00:00 AM",
    "last": "11/22/2026 5:00:00 AM",
    "result": "0"
   }
