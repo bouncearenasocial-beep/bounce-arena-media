@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:05:02-08:00",
+ "updated": "2026-11-29T05:05:03-08:00",
  "youtube": {
   "subs": 77,
   "views": 110282,
@@ -351,8 +351,8 @@
    "failures": 0
   },
   "compilation": {
-   "start": "2026-11-22 05:00:07",
-   "done": true,
+   "start": "2026-11-29 05:00:04",
+   "done": false,
    "failures": 0
   }
  },
@@ -369,8 +369,8 @@
   },
   "Bounce Arena Weekly Compilation": {
    "next": "12/6/2026 4:00:00 AM",
-   "last": "11/22/2026 5:00:00 AM",
-   "result": "0"
+   "last": "11/29/2026 5:00:00 AM",
+   "result": "267009"
   }
  },
  "verified": true,
