@@ -1,10 +1,19 @@
 {
- "updated": "2026-11-29T09:05:02-08:00",
+ "updated": "2026-11-29T10:05:03-08:00",
  "youtube": {
   "subs": 77,
   "views": 110282,
-  "videos": 164,
+  "videos": 165,
   "recent": [
+   {
+    "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
+    "game": "turf_war",
+    "published": "2026-11-29T18:00:24Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
+   },
    {
     "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep",
     "game": "other",
@@ -36,7 +45,7 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 1030,
+    "views": 1036,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
@@ -45,7 +54,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1111,
+    "views": 1116,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -103,23 +112,9 @@
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=UoYEKk4p2ho"
-   },
-   {
-    "title": "THUNDER vs BOMBER: Who Takes the Whole Board? \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-11-26T03:00:24Z",
-    "views": 19,
-    "likes": 1,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=HeY4tklxVvg"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-11-29T18:00:00Z",
-    "game": "turf_war",
-    "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!"
-   },
    {
     "time": "2026-11-29T20:00:00Z",
     "game": "weekly_compilation",
@@ -161,7 +156,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14956,
+    "views": 14961,
     "likes": 164,
     "avg_views": 935
    },
@@ -175,7 +170,7 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11064,
+    "views": 11065,
     "likes": 119,
     "avg_views": 851
    },
@@ -189,9 +184,9 @@
    {
     "game": "ring_escape",
     "videos": 5,
-    "views": 3369,
+    "views": 3367,
     "likes": 21,
-    "avg_views": 674
+    "avg_views": 673
    },
    {
     "game": "maze_race",
@@ -201,18 +196,18 @@
     "avg_views": 633
    },
    {
-    "game": "turf_war",
-    "videos": 4,
-    "views": 2444,
-    "likes": 32,
-    "avg_views": 611
-   },
-   {
     "game": "tournament",
     "videos": 42,
-    "views": 24693,
+    "views": 24694,
     "likes": 210,
     "avg_views": 588
+   },
+   {
+    "game": "turf_war",
+    "videos": 5,
+    "views": 2450,
+    "likes": 32,
+    "avg_views": 490
    },
    {
     "game": "brain_teaser",
@@ -224,7 +219,7 @@
    {
     "game": "weekly_compilation",
     "videos": 6,
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "avg_views": 5
    }
@@ -356,7 +351,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 5211
+  "last_48h": 4193
  },
  "social": null,
  "social_age_h": null,
@@ -484,7 +479,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 2667,
+  "yt_views": 1147,
   "tt_views": null,
   "ig_views": null
  }
