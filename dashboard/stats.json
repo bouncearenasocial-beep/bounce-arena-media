@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:05:01-08:00",
+ "updated": "2026-11-28T18:05:02-08:00",
  "youtube": {
   "subs": 76,
   "views": 109135,
@@ -9,16 +9,16 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 479,
-    "likes": 7,
-    "comments": 0,
+    "views": 627,
+    "likes": 8,
+    "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
    },
    {
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 973,
+    "views": 979,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
@@ -27,7 +27,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1092,
+    "views": 1096,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -45,7 +45,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1016,
+    "views": 1017,
     "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -90,7 +90,7 @@
     "title": "THUNDER vs BOMBER: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-26T03:00:24Z",
-    "views": 17,
+    "views": 16,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=HeY4tklxVvg"
@@ -137,9 +137,9 @@
    {
     "game": "algo_war",
     "videos": 15,
-    "views": 15217,
-    "likes": 181,
-    "avg_views": 1014
+    "views": 15365,
+    "likes": 182,
+    "avg_views": 1024
    },
    {
     "game": "squish_split",
@@ -151,9 +151,9 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14934,
+    "views": 14938,
     "likes": 164,
-    "avg_views": 933
+    "avg_views": 934
    },
    {
     "game": "gravity_race",
@@ -193,14 +193,14 @@
    {
     "game": "turf_war",
     "videos": 4,
-    "views": 2370,
+    "views": 2376,
     "likes": 30,
-    "avg_views": 592
+    "avg_views": 594
    },
    {
     "game": "tournament",
     "videos": 42,
-    "views": 24672,
+    "views": 24674,
     "likes": 210,
     "avg_views": 587
    },
@@ -351,7 +351,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 4595
+  "last_48h": 4754
  },
  "social": null,
  "social_age_h": null,
