@@ -1,16 +1,25 @@
 {
- "updated": "2026-11-28T18:05:02-08:00",
+ "updated": "2026-11-28T19:05:01-08:00",
  "youtube": {
   "subs": 76,
   "views": 109135,
-  "videos": 162,
+  "videos": 163,
   "recent": [
+   {
+    "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
+    "game": "glass_break",
+    "published": "2026-11-29T03:00:05Z",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
+   },
    {
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 627,
-    "likes": 8,
+    "views": 713,
+    "likes": 7,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
    },
@@ -18,7 +27,7 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 979,
+    "views": 990,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
@@ -27,7 +36,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1096,
+    "views": 1097,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -36,7 +45,7 @@
     "title": "Tangled Lines Puzzle \ud83e\udde0 How Many Did You Get?",
     "game": "brain_teaser",
     "published": "2026-11-27T22:00:03Z",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=6JSTQMEJLvQ"
@@ -45,7 +54,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1017,
+    "views": 1018,
     "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -54,7 +63,7 @@
     "title": "CLAWS & DAGGER vs BOW & SPEAR \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-11-27T03:00:22Z",
-    "views": 1034,
+    "views": 1041,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=r4susaVI1ek"
@@ -63,7 +72,7 @@
     "title": "Algorithm Duel: GREEDY vs SPLITTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-26T22:00:25Z",
-    "views": 1083,
+    "views": 1084,
     "likes": 20,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Fagh50K9E1M"
@@ -90,7 +99,7 @@
     "title": "THUNDER vs BOMBER: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-26T03:00:24Z",
-    "views": 16,
+    "views": 17,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=HeY4tklxVvg"
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=_99f-pBB_e0"
-   },
-   {
-    "title": "THE DOUBLES FINAL: THUNDER & BOW vs LASER & HAMMER \ud83c\udfc6 Who Become Champions?",
-    "game": "tournament",
-    "published": "2026-11-25T18:00:09Z",
-    "views": 271,
-    "likes": 3,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=edQRyXU0oeQ"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-11-29T03:00:00Z",
-    "game": "glass_break",
-    "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5"
-   },
    {
     "time": "2026-11-29T04:00:00Z",
     "game": "other",
@@ -128,18 +123,11 @@
   ],
   "by_game": [
    {
-    "game": "glass_break",
-    "videos": 11,
-    "views": 11373,
-    "likes": 72,
-    "avg_views": 1034
-   },
-   {
     "game": "algo_war",
     "videos": 15,
-    "views": 15365,
-    "likes": 182,
-    "avg_views": 1024
+    "views": 15452,
+    "likes": 181,
+    "avg_views": 1030
    },
    {
     "game": "squish_split",
@@ -149,9 +137,16 @@
     "avg_views": 991
    },
    {
+    "game": "glass_break",
+    "videos": 12,
+    "views": 11375,
+    "likes": 72,
+    "avg_views": 948
+   },
+   {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14938,
+    "views": 14939,
     "likes": 164,
     "avg_views": 934
    },
@@ -165,9 +160,9 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11039,
+    "views": 11046,
     "likes": 119,
-    "avg_views": 849
+    "avg_views": 850
    },
    {
     "game": "paint_war",
@@ -193,9 +188,9 @@
    {
     "game": "turf_war",
     "videos": 4,
-    "views": 2376,
+    "views": 2389,
     "likes": 30,
-    "avg_views": 594
+    "avg_views": 597
    },
    {
     "game": "tournament",
@@ -207,7 +202,7 @@
    {
     "game": "brain_teaser",
     "videos": 11,
-    "views": 4747,
+    "views": 4748,
     "likes": 37,
     "avg_views": 432
    },
@@ -351,7 +346,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 4754
+  "last_48h": 3822
  },
  "social": null,
  "social_age_h": null,
