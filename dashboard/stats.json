@@ -1,10 +1,19 @@
 {
- "updated": "2026-11-29T13:05:02-08:00",
+ "updated": "2026-11-29T14:05:02-08:00",
  "youtube": {
   "subs": 77,
   "views": 112383,
-  "videos": 166,
+  "videos": 167,
   "recent": [
+   {
+    "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
+    "game": "brain_teaser",
+    "published": "2026-11-29T22:00:23Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
+   },
    {
     "title": "Bounce Arena Weekly #7: 21 Battles, Races & Showdowns \ud83c\udfc6",
     "game": "weekly_compilation",
@@ -18,7 +27,7 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 92,
+    "views": 99,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
@@ -27,7 +36,7 @@
     "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep",
     "game": "other",
     "published": "2026-11-29T04:00:10Z",
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=PIPgptz2CWQ"
@@ -36,7 +45,7 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 1011,
+    "views": 1012,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
@@ -45,7 +54,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 996,
+    "views": 999,
     "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
@@ -54,7 +63,7 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 1036,
+    "views": 1038,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
@@ -63,7 +72,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1120,
+    "views": 1125,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -81,7 +90,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1030,
+    "views": 1031,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -99,27 +108,13 @@
     "title": "Algorithm Duel: GREEDY vs SPLITTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-26T22:00:25Z",
-    "views": 1111,
+    "views": 1113,
     "likes": 20,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Fagh50K9E1M"
-   },
-   {
-    "title": "Season 6 Doubles Tournament: The Full Bracket \ud83c\udfc6 THUNDER & BOW Wins It All?",
-    "game": "other",
-    "published": "2026-11-26T20:00:30Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=HpBOuStk9-E"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-11-29T22:00:00Z",
-    "game": "brain_teaser",
-    "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color"
-   },
    {
     "time": "2026-11-30T03:00:00Z",
     "game": "squish_split",
@@ -130,14 +125,14 @@
    {
     "game": "algo_war",
     "videos": 14,
-    "views": 14690,
+    "views": 14695,
     "likes": 163,
-    "avg_views": 1049
+    "avg_views": 1050
    },
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12385,
+    "views": 12386,
     "likes": 79,
     "avg_views": 1032
    },
@@ -151,9 +146,9 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14965,
+    "views": 14970,
     "likes": 164,
-    "avg_views": 935
+    "avg_views": 936
    },
    {
     "game": "gravity_race",
@@ -193,23 +188,23 @@
    {
     "game": "tournament",
     "videos": 42,
-    "views": 24695,
+    "views": 24696,
     "likes": 210,
     "avg_views": 588
    },
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2543,
+    "views": 2553,
     "likes": 33,
-    "avg_views": 509
+    "avg_views": 511
    },
    {
     "game": "brain_teaser",
-    "videos": 11,
+    "videos": 12,
     "views": 4747,
     "likes": 37,
-    "avg_views": 432
+    "avg_views": 396
    },
    {
     "game": "weekly_compilation",
@@ -351,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4284
+  "last_48h": 4302
  },
  "social": null,
  "social_age_h": null,
