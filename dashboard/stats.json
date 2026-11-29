@@ -1,15 +1,24 @@
 {
- "updated": "2026-11-28T19:05:01-08:00",
+ "updated": "2026-11-28T20:05:01-08:00",
  "youtube": {
   "subs": 76,
   "views": 109135,
-  "videos": 163,
+  "videos": 164,
   "recent": [
+   {
+    "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep",
+    "game": "other",
+    "published": "2026-11-29T04:00:10Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=PIPgptz2CWQ"
+   },
    {
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 2,
+    "views": 60,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
@@ -18,7 +27,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 713,
+    "views": 871,
     "likes": 7,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
@@ -27,8 +36,8 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 990,
-    "likes": 9,
+    "views": 1008,
+    "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -54,7 +63,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1018,
+    "views": 1023,
     "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -103,31 +112,16 @@
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=HeY4tklxVvg"
-   },
-   {
-    "title": "Find the Odd One Out \ud83d\udc40 3 Levels",
-    "game": "brain_teaser",
-    "published": "2026-11-25T22:00:10Z",
-    "views": 13,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=_99f-pBB_e0"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-11-29T04:00:00Z",
-    "game": "other",
-    "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "algo_war",
     "videos": 15,
-    "views": 15452,
+    "views": 15610,
     "likes": 181,
-    "avg_views": 1030
+    "avg_views": 1041
    },
    {
     "game": "squish_split",
@@ -139,9 +133,9 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11375,
+    "views": 11433,
     "likes": 72,
-    "avg_views": 948
+    "avg_views": 953
    },
    {
     "game": "ring_battle",
@@ -188,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 4,
-    "views": 2389,
-    "likes": 30,
-    "avg_views": 597
+    "views": 2412,
+    "likes": 31,
+    "avg_views": 603
    },
    {
     "game": "tournament",
@@ -346,7 +340,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 3822
+  "last_48h": 4061
  },
  "social": null,
  "social_age_h": null,
