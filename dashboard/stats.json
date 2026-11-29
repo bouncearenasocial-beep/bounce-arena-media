@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:05:02-08:00",
+ "updated": "2026-11-29T00:05:02-08:00",
  "youtube": {
   "subs": 76,
   "views": 110282,
@@ -18,8 +18,8 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 727,
-    "likes": 6,
+    "views": 868,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
    },
@@ -72,8 +72,8 @@
     "title": "CLAWS & DAGGER vs BOW & SPEAR \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-11-27T03:00:22Z",
-    "views": 1047,
-    "likes": 10,
+    "views": 1051,
+    "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=r4susaVI1ek"
    },
@@ -126,9 +126,9 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12100,
-    "likes": 78,
-    "avg_views": 1008
+    "views": 12241,
+    "likes": 79,
+    "avg_views": 1020
    },
    {
     "game": "squish_split",
@@ -154,8 +154,8 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11052,
-    "likes": 119,
+    "views": 11056,
+    "likes": 120,
     "avg_views": 850
    },
    {
@@ -209,11 +209,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-01",
-    "views": 2565,
-    "subs": 5
-   },
    {
     "date": "2026-11-02",
     "views": 1105,
@@ -340,7 +335,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 4786
+  "last_48h": 4927
  },
  "social": null,
  "social_age_h": null,
