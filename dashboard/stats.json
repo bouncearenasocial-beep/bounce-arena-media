@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:05:02-08:00",
+ "updated": "2026-11-29T02:05:03-08:00",
  "youtube": {
   "subs": 77,
   "views": 110282,
@@ -45,7 +45,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1101,
+    "views": 1108,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -81,7 +81,7 @@
     "title": "Algorithm Duel: GREEDY vs SPLITTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-26T22:00:25Z",
-    "views": 1087,
+    "views": 1092,
     "likes": 20,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Fagh50K9E1M"
@@ -119,9 +119,9 @@
    {
     "game": "algo_war",
     "videos": 15,
-    "views": 15678,
+    "views": 15683,
     "likes": 181,
-    "avg_views": 1045
+    "avg_views": 1046
    },
    {
     "game": "glass_break",
@@ -140,9 +140,9 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14946,
+    "views": 14953,
     "likes": 164,
-    "avg_views": 934
+    "avg_views": 935
    },
    {
     "game": "gravity_race",
@@ -189,7 +189,7 @@
    {
     "game": "tournament",
     "videos": 42,
-    "views": 24692,
+    "views": 24693,
     "likes": 210,
     "avg_views": 588
    },
@@ -335,7 +335,7 @@
     "subs": 5
    }
   ],
-  "last_48h": 5030
+  "last_48h": 5037
  },
  "social": null,
  "social_age_h": null,
