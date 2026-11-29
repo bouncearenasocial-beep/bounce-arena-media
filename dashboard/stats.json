@@ -1,16 +1,25 @@
 {
- "updated": "2026-11-29T11:05:02-08:00",
+ "updated": "2026-11-29T12:05:02-08:00",
  "youtube": {
   "subs": 77,
-  "views": 110282,
-  "videos": 165,
+  "views": 112383,
+  "videos": 166,
   "recent": [
+   {
+    "title": "Bounce Arena Weekly #7: 21 Battles, Races & Showdowns \ud83c\udfc6",
+    "game": "weekly_compilation",
+    "published": "2026-11-29T20:00:31Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=p6VMmvyjvXw"
+   },
    {
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 3,
-    "likes": 0,
+    "views": 54,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
    },
@@ -54,7 +63,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1116,
+    "views": 1121,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=HpBOuStk9-E"
-   },
-   {
-    "title": "BOOMERANG vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
-    "game": "turf_war",
-    "published": "2026-11-26T18:00:10Z",
-    "views": 366,
-    "likes": 6,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=UoYEKk4p2ho"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-11-29T20:00:00Z",
-    "game": "weekly_compilation",
-    "title": "Bounce Arena Weekly #7: 21 Battles, Races & Showdowns \ud83c\udfc6"
-   },
    {
     "time": "2026-11-29T22:00:00Z",
     "game": "brain_teaser",
@@ -156,7 +151,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14961,
+    "views": 14966,
     "likes": 164,
     "avg_views": 935
    },
@@ -198,30 +193,30 @@
    {
     "game": "tournament",
     "videos": 42,
-    "views": 24694,
+    "views": 24695,
     "likes": 210,
     "avg_views": 588
    },
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2454,
-    "likes": 32,
-    "avg_views": 491
+    "views": 2505,
+    "likes": 33,
+    "avg_views": 501
    },
    {
     "game": "brain_teaser",
     "videos": 11,
-    "views": 4748,
+    "views": 4747,
     "likes": 37,
     "avg_views": 432
    },
    {
     "game": "weekly_compilation",
-    "videos": 6,
+    "videos": 7,
     "views": 31,
     "likes": 0,
-    "avg_views": 5
+    "avg_views": 4
    }
   ],
   "daily": [
@@ -342,16 +337,21 @@
    },
    {
     "date": "2026-11-25",
-    "views": 374,
+    "views": 371,
     "subs": 0
    },
    {
     "date": "2026-11-26",
     "views": 2716,
     "subs": 5
+   },
+   {
+    "date": "2026-11-27",
+    "views": 2426,
+    "subs": 1
    }
   ],
-  "last_48h": 4196
+  "last_48h": 4252
  },
  "social": null,
  "social_age_h": null,
@@ -479,7 +479,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1147,
+  "yt_views": 3248,
   "tt_views": null,
   "ig_views": null
  }
