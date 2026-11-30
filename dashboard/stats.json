@@ -1,15 +1,24 @@
 {
- "updated": "2026-11-30T09:05:02-08:00",
+ "updated": "2026-11-30T10:05:01-08:00",
  "youtube": {
   "subs": 78,
-  "views": 112692,
-  "videos": 168,
+  "views": 113486,
+  "videos": 169,
   "recent": [
+   {
+    "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-11-30T18:00:30Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=QZ94vOWiVNo"
+   },
    {
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-11-30T03:00:02Z",
-    "views": 446,
+    "views": 433,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
@@ -18,7 +27,7 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 303,
+    "views": 424,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
@@ -45,7 +54,7 @@
     "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep",
     "game": "other",
     "published": "2026-11-29T04:00:10Z",
-    "views": 45,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=PIPgptz2CWQ"
@@ -81,7 +90,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1130,
+    "views": 1132,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -103,23 +112,9 @@
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
-   },
-   {
-    "title": "CLAWS & DAGGER vs BOW & SPEAR \u2694\ufe0f Which Team Wins?",
-    "game": "ball_battle",
-    "published": "2026-11-27T03:00:22Z",
-    "views": 1065,
-    "likes": 10,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=r4susaVI1ek"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-11-30T18:00:00Z",
-    "game": "turf_war",
-    "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8"
-   },
    {
     "time": "2026-11-30T22:00:00Z",
     "game": "algo_war",
@@ -142,23 +137,23 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12417,
+    "views": 12418,
     "likes": 79,
     "avg_views": 1035
    },
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14979,
+    "views": 14981,
     "likes": 164,
     "avg_views": 936
    },
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6395,
+    "views": 6382,
     "likes": 42,
-    "avg_views": 914
+    "avg_views": 912
    },
    {
     "game": "gravity_race",
@@ -170,7 +165,7 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11073,
+    "views": 11074,
     "likes": 119,
     "avg_views": 852
    },
@@ -204,17 +199,17 @@
    },
    {
     "game": "turf_war",
-    "videos": 5,
+    "videos": 6,
     "views": 2841,
     "likes": 40,
-    "avg_views": 568
+    "avg_views": 474
    },
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 5054,
+    "views": 5175,
     "likes": 39,
-    "avg_views": 421
+    "avg_views": 431
    },
    {
     "game": "weekly_compilation",
@@ -351,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4273
+  "last_48h": 3312
  },
  "social": null,
  "social_age_h": null,
@@ -479,7 +474,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 2410,
+  "yt_views": 3204,
   "tt_views": null,
   "ig_views": null
  }
