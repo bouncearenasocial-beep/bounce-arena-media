@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:05:01-08:00",
+ "updated": "2026-11-30T07:05:02-08:00",
  "youtube": {
   "subs": 78,
   "views": 112692,
@@ -9,7 +9,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-11-30T03:00:02Z",
-    "views": 378,
+    "views": 446,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
@@ -36,7 +36,7 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 298,
+    "views": 317,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
@@ -72,7 +72,7 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 1055,
+    "views": 1059,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
@@ -81,7 +81,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1129,
+    "views": 1128,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -133,9 +133,16 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14976,
+    "views": 14977,
     "likes": 164,
     "avg_views": 936
+   },
+   {
+    "game": "squish_split",
+    "videos": 7,
+    "views": 6395,
+    "likes": 42,
+    "avg_views": 914
    },
    {
     "game": "gravity_race",
@@ -143,13 +150,6 @@
     "views": 1819,
     "likes": 6,
     "avg_views": 910
-   },
-   {
-    "game": "squish_split",
-    "videos": 7,
-    "views": 6327,
-    "likes": 42,
-    "avg_views": 904
    },
    {
     "game": "ball_battle",
@@ -189,9 +189,9 @@
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2772,
+    "views": 2796,
     "likes": 38,
-    "avg_views": 554
+    "avg_views": 559
    },
    {
     "game": "brain_teaser",
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4132
+  "last_48h": 4223
  },
  "social": null,
  "social_age_h": null,
