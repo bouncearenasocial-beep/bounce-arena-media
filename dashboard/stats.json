@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-29T21:05:03-08:00",
+ "updated": "2026-11-29T22:05:02-08:00",
  "youtube": {
   "subs": 77,
-  "views": 112383,
+  "views": 112692,
   "videos": 168,
   "recent": [
    {
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-11-30T03:00:02Z",
-    "views": 67,
+    "views": 142,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
@@ -18,7 +18,7 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 47,
+    "views": 92,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
@@ -36,7 +36,7 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 142,
+    "views": 165,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
@@ -99,7 +99,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1032,
+    "views": 1033,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -147,9 +147,9 @@
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6014,
+    "views": 6089,
     "likes": 42,
-    "avg_views": 859
+    "avg_views": 870
    },
    {
     "game": "ball_battle",
@@ -189,16 +189,16 @@
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2599,
+    "views": 2623,
     "likes": 34,
-    "avg_views": 520
+    "avg_views": 525
    },
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 4794,
+    "views": 4839,
     "likes": 37,
-    "avg_views": 400
+    "avg_views": 403
    },
    {
     "game": "weekly_compilation",
@@ -340,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3382
+  "last_48h": 3525
  },
  "social": null,
  "social_age_h": null,
@@ -468,7 +468,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 3248,
+  "yt_views": 3557,
   "tt_views": null,
   "ig_views": null
  }
