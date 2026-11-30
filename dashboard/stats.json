@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:05:02-08:00",
+ "updated": "2026-11-29T17:05:02-08:00",
  "youtube": {
   "subs": 77,
   "views": 112383,
@@ -45,7 +45,7 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 1018,
+    "views": 1023,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
@@ -54,7 +54,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 1005,
+    "views": 1010,
     "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
@@ -63,7 +63,7 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 1038,
+    "views": 1039,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
@@ -72,7 +72,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1125,
+    "views": 1126,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -90,7 +90,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1031,
+    "views": 1032,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -108,7 +108,7 @@
     "title": "Algorithm Duel: GREEDY vs SPLITTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-26T22:00:25Z",
-    "views": 1113,
+    "views": 1115,
     "likes": 20,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Fagh50K9E1M"
@@ -125,14 +125,14 @@
    {
     "game": "algo_war",
     "videos": 14,
-    "views": 14701,
+    "views": 14708,
     "likes": 163,
-    "avg_views": 1050
+    "avg_views": 1051
    },
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12392,
+    "views": 12397,
     "likes": 79,
     "avg_views": 1033
    },
@@ -146,7 +146,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14970,
+    "views": 14971,
     "likes": 164,
     "avg_views": 936
    },
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2553,
+    "views": 2554,
     "likes": 33,
     "avg_views": 511
    },
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4328
+  "last_48h": 4340
  },
  "social": null,
  "social_age_h": null,
