@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:05:01-08:00",
+ "updated": "2026-11-30T05:05:01-08:00",
  "youtube": {
   "subs": 78,
   "views": 112692,
@@ -18,8 +18,8 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 209,
-    "likes": 1,
+    "views": 269,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
    },
@@ -36,8 +36,8 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 266,
-    "likes": 5,
+    "views": 287,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
    },
@@ -189,16 +189,16 @@
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2738,
-    "likes": 38,
-    "avg_views": 548
+    "views": 2759,
+    "likes": 37,
+    "avg_views": 552
    },
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 4959,
-    "likes": 38,
-    "avg_views": 413
+    "views": 5019,
+    "likes": 39,
+    "avg_views": 418
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4005
+  "last_48h": 4086
  },
  "social": null,
  "social_age_h": null,
