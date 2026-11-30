@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:05:02-08:00",
+ "updated": "2026-11-29T18:05:02-08:00",
  "youtube": {
   "subs": 77,
   "views": 112383,
@@ -9,7 +9,7 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 1,
+    "views": 48,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
@@ -27,7 +27,7 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 99,
+    "views": 131,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
@@ -54,7 +54,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 1010,
+    "views": 1009,
     "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
@@ -90,7 +90,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1032,
+    "views": 1031,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -125,9 +125,9 @@
    {
     "game": "algo_war",
     "videos": 14,
-    "views": 14708,
+    "views": 14707,
     "likes": 163,
-    "avg_views": 1051
+    "avg_views": 1050
    },
    {
     "game": "glass_break",
@@ -195,16 +195,16 @@
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2554,
+    "views": 2585,
     "likes": 33,
-    "avg_views": 511
+    "avg_views": 517
    },
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 4748,
+    "views": 4795,
     "likes": 37,
-    "avg_views": 396
+    "avg_views": 400
    },
    {
     "game": "weekly_compilation",
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4340
+  "last_48h": 4418
  },
  "social": null,
  "social_age_h": null,
