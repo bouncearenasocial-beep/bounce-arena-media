@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:05:02-08:00",
+ "updated": "2026-11-30T00:05:02-08:00",
  "youtube": {
   "subs": 78,
   "views": 112692,
@@ -9,7 +9,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-11-30T03:00:02Z",
-    "views": 207,
+    "views": 238,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
@@ -119,9 +119,9 @@
    {
     "game": "algo_war",
     "videos": 14,
-    "views": 14716,
+    "views": 14722,
     "likes": 163,
-    "avg_views": 1051
+    "avg_views": 1052
    },
    {
     "game": "glass_break",
@@ -147,9 +147,9 @@
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6154,
+    "views": 6185,
     "likes": 42,
-    "avg_views": 879
+    "avg_views": 884
    },
    {
     "game": "ball_battle",
@@ -196,7 +196,7 @@
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 4843,
+    "views": 4845,
     "likes": 37,
     "avg_views": 404
    },
@@ -209,11 +209,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-02",
-    "views": 1105,
-    "subs": 2
-   },
    {
     "date": "2026-11-03",
     "views": 2774,
@@ -340,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3587
+  "last_48h": 3618
  },
  "social": null,
  "social_age_h": null,
