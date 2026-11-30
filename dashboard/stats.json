@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:05:02-08:00",
+ "updated": "2026-11-30T08:05:02-08:00",
  "youtube": {
   "subs": 78,
   "views": 112692,
@@ -36,7 +36,7 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 317,
+    "views": 298,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
@@ -54,7 +54,7 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 1035,
+    "views": 1041,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
@@ -81,7 +81,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1128,
+    "views": 1130,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -108,32 +108,38 @@
     "title": "CLAWS & DAGGER vs BOW & SPEAR \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-11-27T03:00:22Z",
-    "views": 1061,
+    "views": 1065,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=r4susaVI1ek"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-11-30T18:00:00Z",
+    "game": "turf_war",
+    "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8"
+   }
+  ],
   "by_game": [
    {
     "game": "algo_war",
-    "videos": 14,
-    "views": 14729,
-    "likes": 163,
-    "avg_views": 1052
+    "videos": 15,
+    "views": 15821,
+    "likes": 182,
+    "avg_views": 1055
    },
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12411,
+    "views": 12417,
     "likes": 79,
-    "avg_views": 1034
+    "avg_views": 1035
    },
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14977,
+    "views": 14979,
     "likes": 164,
     "avg_views": 936
    },
@@ -152,18 +158,18 @@
     "avg_views": 910
    },
    {
-    "game": "ball_battle",
-    "videos": 13,
-    "views": 11069,
-    "likes": 119,
-    "avg_views": 851
+    "game": "paint_war",
+    "videos": 12,
+    "views": 10384,
+    "likes": 64,
+    "avg_views": 865
    },
    {
-    "game": "paint_war",
+    "game": "ball_battle",
     "videos": 13,
-    "views": 10843,
-    "likes": 68,
-    "avg_views": 834
+    "views": 11073,
+    "likes": 119,
+    "avg_views": 852
    },
    {
     "game": "ring_escape",
@@ -181,31 +187,31 @@
    },
    {
     "game": "tournament",
-    "videos": 42,
-    "views": 24696,
-    "likes": 210,
-    "avg_views": 588
+    "videos": 41,
+    "views": 23644,
+    "likes": 196,
+    "avg_views": 577
    },
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2796,
+    "views": 2778,
     "likes": 38,
-    "avg_views": 559
+    "avg_views": 556
    },
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 5053,
+    "views": 5054,
     "likes": 39,
     "avg_views": 421
    },
    {
     "game": "weekly_compilation",
-    "videos": 7,
-    "views": 33,
+    "videos": 8,
+    "views": 45,
     "likes": 0,
-    "avg_views": 5
+    "avg_views": 6
    }
   ],
   "daily": [
@@ -335,14 +341,14 @@
     "subs": 1
    }
   ],
-  "last_48h": 4223
+  "last_48h": 4210
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-11-29 08:00:02",
-   "done": true,
+   "start": "2026-11-30 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -358,9 +364,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "11/30/2026 8:00:00 AM",
-   "last": "11/29/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/1/2026 8:00:00 AM",
+   "last": "11/30/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/5/2026 12:00:00 AM",
