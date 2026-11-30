@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:05:01-08:00",
+ "updated": "2026-11-30T11:05:02-08:00",
  "youtube": {
   "subs": 78,
   "views": 113486,
@@ -9,7 +9,7 @@
     "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-30T18:00:30Z",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QZ94vOWiVNo"
@@ -82,7 +82,7 @@
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
     "views": 1060,
-    "likes": 12,
+    "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -90,7 +90,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
     "game": "ring_battle",
     "published": "2026-11-28T03:00:38Z",
-    "views": 1132,
+    "views": 1130,
     "likes": 12,
     "comments": 1,
     "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
@@ -137,14 +137,14 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12418,
+    "views": 12417,
     "likes": 79,
     "avg_views": 1035
    },
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 14981,
+    "views": 14979,
     "likes": 164,
     "avg_views": 936
    },
@@ -165,7 +165,7 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 11074,
+    "views": 11073,
     "likes": 119,
     "avg_views": 852
    },
@@ -200,8 +200,8 @@
    {
     "game": "turf_war",
     "videos": 6,
-    "views": 2841,
-    "likes": 40,
+    "views": 2843,
+    "likes": 39,
     "avg_views": 474
    },
    {
@@ -337,7 +337,7 @@
    },
    {
     "date": "2026-11-26",
-    "views": 2716,
+    "views": 2695,
     "subs": 5
    },
    {
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3312
+  "last_48h": 3314
  },
  "social": null,
  "social_age_h": null,
