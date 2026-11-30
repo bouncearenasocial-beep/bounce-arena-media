@@ -1,10 +1,19 @@
 {
- "updated": "2026-11-30T13:05:02-08:00",
+ "updated": "2026-11-30T14:05:02-08:00",
  "youtube": {
   "subs": 78,
   "views": 113486,
-  "videos": 169,
+  "videos": 170,
   "recent": [
+   {
+    "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
+    "game": "algo_war",
+    "published": "2026-11-30T22:00:14Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=oooORNJY4AE"
+   },
    {
     "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=6JSTQMEJLvQ"
-   },
-   {
-    "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
-    "game": "turf_war",
-    "published": "2026-11-27T18:00:09Z",
-    "views": 1035,
-    "likes": 15,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-11-30T22:00:00Z",
-    "game": "algo_war",
-    "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER"
-   },
    {
     "time": "2026-12-01T03:00:00Z",
     "game": "ring_battle",
@@ -128,18 +123,18 @@
   ],
   "by_game": [
    {
-    "game": "algo_war",
-    "videos": 15,
-    "views": 15824,
-    "likes": 182,
-    "avg_views": 1055
-   },
-   {
     "game": "glass_break",
     "videos": 12,
     "views": 12418,
     "likes": 79,
     "avg_views": 1035
+   },
+   {
+    "game": "algo_war",
+    "videos": 16,
+    "views": 15826,
+    "likes": 182,
+    "avg_views": 989
    },
    {
     "game": "ring_battle",
@@ -351,7 +346,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3382
+  "last_48h": 2364
  },
  "social": null,
  "social_age_h": null,
