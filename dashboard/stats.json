@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:05:01-08:00",
+ "updated": "2026-11-30T06:05:01-08:00",
  "youtube": {
   "subs": 78,
   "views": 112692,
@@ -18,7 +18,7 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 269,
+    "views": 303,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
@@ -36,8 +36,8 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 287,
-    "likes": 4,
+    "views": 298,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
    },
@@ -63,7 +63,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 1016,
+    "views": 1017,
     "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
@@ -99,7 +99,7 @@
     "title": "BOW vs FROST \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-11-27T18:00:09Z",
-    "views": 1033,
+    "views": 1035,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=t_9YKXUOgGQ"
@@ -119,7 +119,7 @@
    {
     "game": "algo_war",
     "videos": 14,
-    "views": 14728,
+    "views": 14729,
     "likes": 163,
     "avg_views": 1052
    },
@@ -189,16 +189,16 @@
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2759,
-    "likes": 37,
-    "avg_views": 552
+    "views": 2772,
+    "likes": 38,
+    "avg_views": 554
    },
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 5019,
+    "views": 5053,
     "likes": 39,
-    "avg_views": 418
+    "avg_views": 421
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4086
+  "last_48h": 4132
  },
  "social": null,
  "social_age_h": null,
