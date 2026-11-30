@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:05:02-08:00",
+ "updated": "2026-11-30T09:05:02-08:00",
  "youtube": {
   "subs": 78,
   "views": 112692,
@@ -36,8 +36,8 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 298,
-    "likes": 5,
+    "views": 360,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
    },
@@ -72,8 +72,8 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 1059,
-    "likes": 11,
+    "views": 1060,
+    "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -119,6 +119,16 @@
     "time": "2026-11-30T18:00:00Z",
     "game": "turf_war",
     "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8"
+   },
+   {
+    "time": "2026-11-30T22:00:00Z",
+    "game": "algo_war",
+    "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER"
+   },
+   {
+    "time": "2026-12-01T03:00:00Z",
+    "game": "ring_battle",
+    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6"
    }
   ],
   "by_game": [
@@ -158,18 +168,18 @@
     "avg_views": 910
    },
    {
-    "game": "paint_war",
-    "videos": 12,
-    "views": 10384,
-    "likes": 64,
-    "avg_views": 865
-   },
-   {
     "game": "ball_battle",
     "videos": 13,
     "views": 11073,
     "likes": 119,
     "avg_views": 852
+   },
+   {
+    "game": "paint_war",
+    "videos": 13,
+    "views": 10843,
+    "likes": 68,
+    "avg_views": 834
    },
    {
     "game": "ring_escape",
@@ -188,16 +198,16 @@
    {
     "game": "tournament",
     "videos": 41,
-    "views": 23644,
-    "likes": 196,
-    "avg_views": 577
+    "views": 24413,
+    "likes": 205,
+    "avg_views": 595
    },
    {
     "game": "turf_war",
     "videos": 5,
-    "views": 2778,
-    "likes": 38,
-    "avg_views": 556
+    "views": 2841,
+    "likes": 40,
+    "avg_views": 568
    },
    {
     "game": "brain_teaser",
@@ -209,9 +219,9 @@
    {
     "game": "weekly_compilation",
     "videos": 8,
-    "views": 45,
+    "views": 38,
     "likes": 0,
-    "avg_views": 6
+    "avg_views": 5
    }
   ],
   "daily": [
@@ -341,14 +351,14 @@
     "subs": 1
    }
   ],
-  "last_48h": 4210
+  "last_48h": 4273
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-11-30 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -366,7 +376,7 @@
   "Bounce Arena Daily": {
    "next": "12/1/2026 8:00:00 AM",
    "last": "11/30/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/5/2026 12:00:00 AM",
