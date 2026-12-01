@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T00:05:02-08:00",
+ "updated": "2026-12-01T01:05:02-08:00",
  "youtube": {
-  "subs": 78,
+  "subs": 79,
   "views": 114189,
   "videos": 171,
   "recent": [
@@ -9,8 +9,8 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 388,
-    "likes": 4,
+    "views": 521,
+    "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
    },
@@ -18,8 +18,8 @@
     "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
     "game": "algo_war",
     "published": "2026-11-30T22:00:14Z",
-    "views": 345,
-    "likes": 4,
+    "views": 435,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
    },
@@ -27,8 +27,8 @@
     "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-30T18:00:30Z",
-    "views": 536,
-    "likes": 2,
+    "views": 638,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QZ94vOWiVNo"
    },
@@ -36,7 +36,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-11-30T03:00:02Z",
-    "views": 601,
+    "views": 666,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
@@ -45,8 +45,8 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 458,
-    "likes": 3,
+    "views": 472,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
    },
@@ -63,8 +63,8 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 425,
-    "likes": 6,
+    "views": 434,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
    },
@@ -90,7 +90,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-11-28T22:00:13Z",
-    "views": 1026,
+    "views": 1030,
     "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=_Xueel9KfQY"
@@ -126,16 +126,23 @@
    {
     "game": "algo_war",
     "videos": 16,
-    "views": 16178,
-    "likes": 186,
-    "avg_views": 1011
+    "views": 16272,
+    "likes": 189,
+    "avg_views": 1017
    },
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6550,
+    "views": 6615,
     "likes": 43,
-    "avg_views": 936
+    "avg_views": 945
+   },
+   {
+    "game": "ring_battle",
+    "videos": 17,
+    "views": 15506,
+    "likes": 172,
+    "avg_views": 912
    },
    {
     "game": "gravity_race",
@@ -143,13 +150,6 @@
     "views": 1819,
     "likes": 6,
     "avg_views": 910
-   },
-   {
-    "game": "ring_battle",
-    "videos": 17,
-    "views": 15373,
-    "likes": 168,
-    "avg_views": 904
    },
    {
     "game": "ball_battle",
@@ -189,16 +189,16 @@
    {
     "game": "turf_war",
     "videos": 6,
-    "views": 3448,
-    "likes": 42,
-    "avg_views": 575
+    "views": 3559,
+    "likes": 45,
+    "avg_views": 593
    },
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 5211,
-    "likes": 40,
-    "avg_views": 434
+    "views": 5225,
+    "likes": 41,
+    "avg_views": 435
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2754
+  "last_48h": 3167
  },
  "social": null,
  "social_age_h": null,
@@ -462,7 +462,7 @@
  },
  "problems": [],
  "delta_24h": {
-  "yt_subs": 0,
+  "yt_subs": 1,
   "yt_views": 1497,
   "tt_views": null,
   "ig_views": null
