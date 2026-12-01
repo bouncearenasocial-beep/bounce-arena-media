@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:05:01-08:00",
+ "updated": "2026-12-01T11:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 116998,
@@ -9,7 +9,7 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
@@ -36,7 +36,7 @@
     "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-30T18:00:30Z",
-    "views": 955,
+    "views": 963,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QZ94vOWiVNo"
@@ -90,7 +90,7 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 1049,
+    "views": 1051,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
@@ -137,7 +137,7 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12426,
+    "views": 12428,
     "likes": 79,
     "avg_views": 1036
    },
@@ -200,9 +200,9 @@
    {
     "game": "turf_war",
     "videos": 7,
-    "views": 3934,
+    "views": 3943,
     "likes": 45,
-    "avg_views": 562
+    "avg_views": 563
    },
    {
     "game": "brain_teaser",
@@ -346,7 +346,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4223
+  "last_48h": 4232
  },
  "social": null,
  "social_age_h": null,
