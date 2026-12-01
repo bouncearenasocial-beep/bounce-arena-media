@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:05:02-08:00",
+ "updated": "2026-11-30T22:05:02-08:00",
  "youtube": {
   "subs": 78,
   "views": 114189,
@@ -9,8 +9,8 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 51,
-    "likes": 1,
+    "views": 113,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
    },
@@ -18,7 +18,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
     "game": "algo_war",
     "published": "2026-11-30T22:00:14Z",
-    "views": 191,
+    "views": 235,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
@@ -27,8 +27,8 @@
     "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-30T18:00:30Z",
-    "views": 236,
-    "likes": 0,
+    "views": 380,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QZ94vOWiVNo"
    },
@@ -99,8 +99,8 @@
     "title": "CANNON or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-28T18:00:00Z",
-    "views": 1063,
-    "likes": 11,
+    "views": 1064,
+    "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
    },
@@ -126,9 +126,9 @@
    {
     "game": "algo_war",
     "videos": 16,
-    "views": 16023,
+    "views": 16067,
     "likes": 185,
-    "avg_views": 1001
+    "avg_views": 1004
    },
    {
     "game": "squish_split",
@@ -147,9 +147,9 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15035,
-    "likes": 165,
-    "avg_views": 884
+    "views": 15097,
+    "likes": 166,
+    "avg_views": 888
    },
    {
     "game": "ball_battle",
@@ -189,9 +189,9 @@
    {
     "game": "turf_war",
     "videos": 6,
-    "views": 3129,
-    "likes": 39,
-    "avg_views": 522
+    "views": 3274,
+    "likes": 41,
+    "avg_views": 546
    },
    {
     "game": "brain_teaser",
@@ -340,7 +340,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1937
+  "last_48h": 2187
  },
  "social": null,
  "social_age_h": null,
@@ -468,7 +468,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1806,
+  "yt_views": 1497,
   "tt_views": null,
   "ig_views": null
  }
