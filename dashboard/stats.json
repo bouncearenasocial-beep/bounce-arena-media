@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:05:02-08:00",
+ "updated": "2026-12-01T09:05:02-08:00",
  "youtube": {
   "subs": 80,
   "views": 116998,
@@ -18,8 +18,8 @@
     "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
     "game": "algo_war",
     "published": "2026-11-30T22:00:14Z",
-    "views": 912,
-    "likes": 10,
+    "views": 940,
+    "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
    },
@@ -119,15 +119,25 @@
     "time": "2026-12-01T18:00:00Z",
     "game": "turf_war",
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?"
+   },
+   {
+    "time": "2026-12-01T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "Don't Lose the Red Ball \ud83d\udc40 Level 3 Is Brutal"
+   },
+   {
+    "time": "2026-12-02T03:00:00Z",
+    "game": "ball_battle",
+    "title": "PUFFER & GROWER vs VAMPIRE & LASER \u2694\ufe0f Which Team Wins?"
    }
   ],
   "by_game": [
    {
     "game": "algo_war",
     "videos": 16,
-    "views": 16749,
-    "likes": 192,
-    "avg_views": 1047
+    "views": 16777,
+    "likes": 191,
+    "avg_views": 1049
    },
    {
     "game": "glass_break",
@@ -341,14 +351,14 @@
     "subs": 0
    }
   ],
-  "last_48h": 4667
+  "last_48h": 4695
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-01 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -366,7 +376,7 @@
   "Bounce Arena Daily": {
    "next": "12/2/2026 8:00:00 AM",
    "last": "12/1/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/5/2026 12:00:00 AM",
