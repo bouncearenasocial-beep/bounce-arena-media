@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-01T09:05:02-08:00",
+ "updated": "2026-12-01T10:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 116998,
-  "videos": 171,
+  "videos": 172,
   "recent": [
+   {
+    "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
+    "game": "turf_war",
+    "published": "2026-12-01T18:00:01Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=DkmpiRiar7U"
+   },
    {
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 944,
+    "views": 959,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -103,23 +112,9 @@
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=vYLTQ5l8R44"
-   },
-   {
-    "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udfe3 \ud83d\udfe0 \ud83d\udfe1 \ud83d\udfe2",
-    "game": "ring_battle",
-    "published": "2026-11-28T03:00:38Z",
-    "views": 1135,
-    "likes": 12,
-    "comments": 1,
-    "url": "https://youtube.com/watch?v=BpXtF4Q2AS8"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-01T18:00:00Z",
-    "game": "turf_war",
-    "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?"
-   },
    {
     "time": "2026-12-01T22:00:00Z",
     "game": "brain_teaser",
@@ -156,9 +151,9 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15929,
+    "views": 15944,
     "likes": 174,
-    "avg_views": 937
+    "avg_views": 938
    },
    {
     "game": "gravity_race",
@@ -189,13 +184,6 @@
     "avg_views": 673
    },
    {
-    "game": "turf_war",
-    "videos": 6,
-    "views": 3934,
-    "likes": 45,
-    "avg_views": 656
-   },
-   {
     "game": "maze_race",
     "videos": 5,
     "views": 3168,
@@ -208,6 +196,13 @@
     "views": 24699,
     "likes": 210,
     "avg_views": 588
+   },
+   {
+    "game": "turf_war",
+    "videos": 7,
+    "views": 3934,
+    "likes": 45,
+    "avg_views": 562
    },
    {
     "game": "brain_teaser",
@@ -351,7 +346,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4695
+  "last_48h": 4223
  },
  "social": null,
  "social_age_h": null,
@@ -479,7 +474,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 2,
-  "yt_views": 4306,
+  "yt_views": 3512,
   "tt_views": null,
   "ig_views": null
  }
