@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:05:01-08:00",
+ "updated": "2026-12-01T12:05:02-08:00",
  "youtube": {
   "subs": 80,
   "views": 116998,
@@ -9,7 +9,7 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 1,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
@@ -18,8 +18,8 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 959,
-    "likes": 10,
+    "views": 984,
+    "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
    },
@@ -45,7 +45,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-11-30T03:00:02Z",
-    "views": 825,
+    "views": 898,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
@@ -54,7 +54,7 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 543,
+    "views": 559,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
@@ -72,7 +72,7 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 487,
+    "views": 516,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
@@ -144,16 +144,16 @@
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6774,
+    "views": 6847,
     "likes": 44,
-    "avg_views": 968
+    "avg_views": 978
    },
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15944,
-    "likes": 174,
-    "avg_views": 938
+    "views": 15969,
+    "likes": 175,
+    "avg_views": 939
    },
    {
     "game": "gravity_race",
@@ -200,16 +200,16 @@
    {
     "game": "turf_war",
     "videos": 7,
-    "views": 3943,
+    "views": 3996,
     "likes": 45,
-    "avg_views": 563
+    "avg_views": 571
    },
    {
     "game": "brain_teaser",
     "videos": 12,
-    "views": 5296,
+    "views": 5312,
     "likes": 41,
-    "avg_views": 441
+    "avg_views": 443
    },
    {
     "game": "weekly_compilation",
@@ -344,9 +344,14 @@
     "date": "2026-11-28",
     "views": 3293,
     "subs": 0
+   },
+   {
+    "date": "2026-11-29",
+    "views": 973,
+    "subs": 2
    }
   ],
-  "last_48h": 4232
+  "last_48h": 4369
  },
  "social": null,
  "social_age_h": null,
