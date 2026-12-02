@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-01T18:05:01-08:00",
+ "updated": "2026-12-01T19:05:01-08:00",
  "youtube": {
   "subs": 80,
-  "views": 116998,
-  "videos": 173,
+  "views": 117916,
+  "videos": 174,
   "recent": [
+   {
+    "title": "PUFFER & GROWER vs VAMPIRE & LASER \u2694\ufe0f Which Team Wins?",
+    "game": "ball_battle",
+    "published": "2026-12-02T03:00:00Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=FFuLg-GUaLU"
+   },
    {
     "title": "Don't Lose the Red Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-01T22:00:36Z",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=wRdbTI7bhhM"
@@ -18,8 +27,8 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 416,
-    "likes": 7,
+    "views": 468,
+    "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
    },
@@ -36,7 +45,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
     "game": "algo_war",
     "published": "2026-11-30T22:00:14Z",
-    "views": 956,
+    "views": 957,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
@@ -63,7 +72,7 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 566,
+    "views": 571,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
@@ -99,40 +108,25 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 1056,
+    "views": 1059,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
-   },
-   {
-    "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
-    "game": "algo_war",
-    "published": "2026-11-28T22:00:13Z",
-    "views": 1031,
-    "likes": 8,
-    "comments": 1,
-    "url": "https://youtube.com/watch?v=_Xueel9KfQY"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-02T03:00:00Z",
-    "game": "ball_battle",
-    "title": "PUFFER & GROWER vs VAMPIRE & LASER \u2694\ufe0f Which Team Wins?"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "algo_war",
     "videos": 16,
-    "views": 16794,
+    "views": 16795,
     "likes": 192,
     "avg_views": 1050
    },
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12433,
+    "views": 12436,
     "likes": 79,
     "avg_views": 1036
    },
@@ -146,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15976,
+    "views": 15977,
     "likes": 174,
     "avg_views": 940
    },
@@ -158,18 +152,18 @@
     "avg_views": 910
    },
    {
-    "game": "ball_battle",
-    "videos": 13,
-    "views": 11075,
-    "likes": 119,
-    "avg_views": 852
-   },
-   {
     "game": "paint_war",
     "videos": 13,
     "views": 10843,
     "likes": 68,
     "avg_views": 834
+   },
+   {
+    "game": "ball_battle",
+    "videos": 14,
+    "views": 11075,
+    "likes": 119,
+    "avg_views": 791
    },
    {
     "game": "ring_escape",
@@ -179,18 +173,18 @@
     "avg_views": 673
    },
    {
+    "game": "turf_war",
+    "videos": 7,
+    "views": 4455,
+    "likes": 54,
+    "avg_views": 636
+   },
+   {
     "game": "maze_race",
     "videos": 5,
     "views": 3168,
     "likes": 19,
     "avg_views": 634
-   },
-   {
-    "game": "turf_war",
-    "videos": 7,
-    "views": 4404,
-    "likes": 53,
-    "avg_views": 629
    },
    {
     "game": "tournament",
@@ -202,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 13,
-    "views": 5320,
+    "views": 5326,
     "likes": 41,
-    "avg_views": 409
+    "avg_views": 410
    },
    {
     "game": "weekly_compilation",
@@ -346,7 +340,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4233
+  "last_48h": 3388
  },
  "social": null,
  "social_age_h": null,
@@ -474,7 +468,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 2,
-  "yt_views": 3512,
+  "yt_views": 4430,
   "tt_views": null,
   "ig_views": null
  }
