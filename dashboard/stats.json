@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:05:01-08:00",
+ "updated": "2026-12-02T00:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 117916,
@@ -27,7 +27,7 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 684,
+    "views": 772,
     "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
@@ -166,18 +166,18 @@
     "avg_views": 795
    },
    {
+    "game": "turf_war",
+    "videos": 7,
+    "views": 4759,
+    "likes": 55,
+    "avg_views": 680
+   },
+   {
     "game": "ring_escape",
     "videos": 5,
     "views": 3367,
     "likes": 21,
     "avg_views": 673
-   },
-   {
-    "game": "turf_war",
-    "videos": 7,
-    "views": 4671,
-    "likes": 55,
-    "avg_views": 667
    },
    {
     "game": "maze_race",
@@ -209,11 +209,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-04",
-    "views": 2544,
-    "subs": 2
-   },
    {
     "date": "2026-11-05",
     "views": 3463,
@@ -340,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3669
+  "last_48h": 3757
  },
  "social": null,
  "social_age_h": null,
