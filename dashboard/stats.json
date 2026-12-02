@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:05:01-08:00",
+ "updated": "2026-12-02T06:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 117916,
@@ -27,7 +27,7 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 912,
+    "views": 935,
     "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
@@ -36,7 +36,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 998,
+    "views": 1000,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -108,7 +108,7 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 1061,
+    "views": 1064,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
@@ -119,16 +119,16 @@
    {
     "game": "algo_war",
     "videos": 16,
-    "views": 16796,
+    "views": 16799,
     "likes": 192,
     "avg_views": 1050
    },
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12438,
+    "views": 12441,
     "likes": 79,
-    "avg_views": 1036
+    "avg_views": 1037
    },
    {
     "game": "squish_split",
@@ -140,9 +140,9 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15985,
+    "views": 15989,
     "likes": 174,
-    "avg_views": 940
+    "avg_views": 941
    },
    {
     "game": "gravity_race",
@@ -168,9 +168,9 @@
    {
     "game": "turf_war",
     "videos": 7,
-    "views": 4901,
+    "views": 4924,
     "likes": 55,
-    "avg_views": 700
+    "avg_views": 703
    },
    {
     "game": "ring_escape",
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 13,
-    "views": 5334,
+    "views": 5337,
     "likes": 41,
-    "avg_views": 410
+    "avg_views": 411
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4364
+  "last_48h": 4389
  },
  "social": null,
  "social_age_h": null,
