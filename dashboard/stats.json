@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:05:01-08:00",
+ "updated": "2026-12-01T22:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 117916,
@@ -27,7 +27,7 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 581,
+    "views": 633,
     "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
@@ -36,7 +36,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 991,
+    "views": 993,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -45,7 +45,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
     "game": "algo_war",
     "published": "2026-11-30T22:00:14Z",
-    "views": 957,
+    "views": 956,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
@@ -72,7 +72,7 @@
     "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
     "game": "brain_teaser",
     "published": "2026-11-29T22:00:23Z",
-    "views": 571,
+    "views": 572,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
@@ -108,7 +108,7 @@
     "title": "Every Hit Breaks the Ball... Can They Break It All? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-11-29T03:00:05Z",
-    "views": 1059,
+    "views": 1060,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=qmIQPG4dYTM"
@@ -119,14 +119,14 @@
    {
     "game": "algo_war",
     "videos": 16,
-    "views": 16795,
+    "views": 16794,
     "likes": 192,
     "avg_views": 1050
    },
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12436,
+    "views": 12437,
     "likes": 79,
     "avg_views": 1036
    },
@@ -140,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15977,
+    "views": 15979,
     "likes": 174,
     "avg_views": 940
    },
@@ -161,9 +161,9 @@
    {
     "game": "ball_battle",
     "videos": 14,
-    "views": 11080,
+    "views": 11081,
     "likes": 119,
-    "avg_views": 791
+    "avg_views": 792
    },
    {
     "game": "ring_escape",
@@ -175,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 7,
-    "views": 4568,
+    "views": 4619,
     "likes": 54,
-    "avg_views": 653
+    "avg_views": 660
    },
    {
     "game": "maze_race",
@@ -196,7 +196,7 @@
    {
     "game": "brain_teaser",
     "videos": 13,
-    "views": 5326,
+    "views": 5327,
     "likes": 41,
     "avg_views": 410
    },
@@ -340,7 +340,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3506
+  "last_48h": 3559
  },
  "social": null,
  "social_age_h": null,
