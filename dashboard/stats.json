@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:05:01-08:00",
+ "updated": "2026-12-01T20:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 117916,
@@ -9,7 +9,7 @@
     "title": "PUFFER & GROWER vs VAMPIRE & LASER \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-12-02T03:00:00Z",
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=FFuLg-GUaLU"
@@ -27,8 +27,8 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 468,
-    "likes": 8,
+    "views": 537,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
    },
@@ -161,7 +161,7 @@
    {
     "game": "ball_battle",
     "videos": 14,
-    "views": 11075,
+    "views": 11080,
     "likes": 119,
     "avg_views": 791
    },
@@ -175,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 7,
-    "views": 4455,
-    "likes": 54,
-    "avg_views": 636
+    "views": 4524,
+    "likes": 53,
+    "avg_views": 646
    },
    {
     "game": "maze_race",
@@ -340,7 +340,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3388
+  "last_48h": 3462
  },
  "social": null,
  "social_age_h": null,
