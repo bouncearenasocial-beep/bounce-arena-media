@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:05:01-08:00",
+ "updated": "2026-12-02T02:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 117916,
@@ -45,7 +45,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
     "game": "algo_war",
     "published": "2026-11-30T22:00:14Z",
-    "views": 957,
+    "views": 958,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
@@ -54,7 +54,7 @@
     "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-30T18:00:30Z",
-    "views": 970,
+    "views": 972,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QZ94vOWiVNo"
@@ -119,7 +119,7 @@
    {
     "game": "algo_war",
     "videos": 16,
-    "views": 16795,
+    "views": 16796,
     "likes": 192,
     "avg_views": 1050
    },
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 7,
-    "views": 4773,
+    "views": 4775,
     "likes": 55,
     "avg_views": 682
    },
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3989
+  "last_48h": 3992
  },
  "social": null,
  "social_age_h": null,
@@ -462,8 +462,8 @@
  },
  "problems": [],
  "delta_24h": {
-  "yt_subs": 1,
-  "yt_views": 3727,
+  "yt_subs": 0,
+  "yt_views": 918,
   "tt_views": null,
   "ig_views": null
  }
