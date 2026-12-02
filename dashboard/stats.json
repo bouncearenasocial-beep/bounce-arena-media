@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:05:01-08:00",
+ "updated": "2026-12-02T03:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 117916,
@@ -36,7 +36,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 997,
+    "views": 998,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -140,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15983,
+    "views": 15985,
     "likes": 174,
     "avg_views": 940
    },
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3992
+  "last_48h": 3993
  },
  "social": null,
  "social_age_h": null,
