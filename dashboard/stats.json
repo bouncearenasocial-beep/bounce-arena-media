@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:05:01-08:00",
+ "updated": "2026-12-02T13:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 119073,
@@ -9,7 +9,7 @@
     "title": "CANNON vs BOOMERANG: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-02T18:00:05Z",
-    "views": 18,
+    "views": 43,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
@@ -36,8 +36,8 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 945,
-    "likes": 9,
+    "views": 938,
+    "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
    },
@@ -45,7 +45,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 1001,
+    "views": 1006,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -151,7 +151,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15992,
+    "views": 15997,
     "likes": 174,
     "avg_views": 941
    },
@@ -193,9 +193,9 @@
    {
     "game": "turf_war",
     "videos": 8,
-    "views": 4965,
-    "likes": 56,
-    "avg_views": 621
+    "views": 4983,
+    "likes": 57,
+    "avg_views": 623
    },
    {
     "game": "tournament",
@@ -351,7 +351,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3855
+  "last_48h": 3878
  },
  "social": null,
  "social_age_h": null,
