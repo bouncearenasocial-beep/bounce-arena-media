@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:05:01-08:00",
+ "updated": "2026-12-01T16:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 116998,
@@ -18,8 +18,8 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 212,
-    "likes": 2,
+    "views": 304,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
    },
@@ -27,7 +27,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 987,
+    "views": 990,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -36,7 +36,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
     "game": "algo_war",
     "published": "2026-11-30T22:00:14Z",
-    "views": 953,
+    "views": 955,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
@@ -54,7 +54,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-11-30T03:00:02Z",
-    "views": 898,
+    "views": 899,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
@@ -81,7 +81,7 @@
     "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-11-29T18:00:24Z",
-    "views": 516,
+    "views": 520,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
@@ -125,9 +125,9 @@
    {
     "game": "algo_war",
     "videos": 16,
-    "views": 16790,
+    "views": 16792,
     "likes": 192,
-    "avg_views": 1049
+    "avg_views": 1050
    },
    {
     "game": "glass_break",
@@ -139,14 +139,14 @@
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6847,
+    "views": 6848,
     "likes": 44,
     "avg_views": 978
    },
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15972,
+    "views": 15975,
     "likes": 174,
     "avg_views": 940
    },
@@ -188,9 +188,9 @@
    {
     "game": "turf_war",
     "videos": 7,
-    "views": 4187,
-    "likes": 47,
-    "avg_views": 598
+    "views": 4289,
+    "likes": 49,
+    "avg_views": 613
    },
    {
     "game": "tournament",
@@ -346,7 +346,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4018
+  "last_48h": 4116
  },
  "social": null,
  "social_age_h": null,
