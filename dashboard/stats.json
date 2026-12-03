@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:05:01-08:00",
+ "updated": "2026-12-03T09:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 119731,
@@ -9,8 +9,8 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 416,
-    "likes": 2,
+    "views": 445,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
    },
@@ -18,7 +18,7 @@
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 667,
+    "views": 717,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-12-03T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "BOMBER vs CANNON: Who Takes the Whole Board? \ud83c\udfa8"
+   },
+   {
+    "time": "2026-12-03T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "How Many Did You Count? \ud83d\udc40"
+   },
+   {
+    "time": "2026-12-04T03:00:00Z",
+    "game": "maze_race",
+    "title": "4 Squares, 1 Maze, Rising Lava \ud83d\udd25 Who Wins?"
    }
   ],
   "by_game": [
@@ -132,9 +142,9 @@
    {
     "game": "algo_war",
     "videos": 17,
-    "views": 17474,
+    "views": 17525,
     "likes": 195,
-    "avg_views": 1028
+    "avg_views": 1031
    },
    {
     "game": "squish_split",
@@ -160,16 +170,16 @@
    {
     "game": "ball_battle",
     "videos": 14,
-    "views": 12001,
+    "views": 12002,
     "likes": 119,
     "avg_views": 857
    },
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11262,
-    "likes": 70,
-    "avg_views": 804
+    "views": 11291,
+    "likes": 71,
+    "avg_views": 806
    },
    {
     "game": "turf_war",
@@ -195,7 +205,7 @@
    {
     "game": "tournament",
     "videos": 42,
-    "views": 24700,
+    "views": 24703,
     "likes": 210,
     "avg_views": 588
    },
@@ -341,14 +351,14 @@
     "subs": 0
    }
   ],
-  "last_48h": 3879
+  "last_48h": 3958
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-03 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -366,7 +376,7 @@
   "Bounce Arena Daily": {
    "next": "12/4/2026 8:00:00 AM",
    "last": "12/3/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/5/2026 12:00:00 AM",
