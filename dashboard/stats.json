@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:05:01-08:00",
+ "updated": "2026-12-03T08:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 119731,
@@ -9,7 +9,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 373,
+    "views": 416,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
@@ -18,7 +18,7 @@
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 516,
+    "views": 667,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
@@ -27,7 +27,7 @@
     "title": "CANNON vs BOOMERANG: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-02T18:00:05Z",
-    "views": 704,
+    "views": 893,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
@@ -114,7 +114,13 @@
     "url": "https://youtube.com/watch?v=p6VMmvyjvXw"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-03T18:00:00Z",
+    "game": "other",
+    "title": "BOMBER vs CANNON: Who Takes the Whole Board? \ud83c\udfa8"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
@@ -126,9 +132,9 @@
    {
     "game": "algo_war",
     "videos": 17,
-    "views": 17321,
+    "views": 17474,
     "likes": 195,
-    "avg_views": 1019
+    "avg_views": 1028
    },
    {
     "game": "squish_split",
@@ -140,7 +146,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16003,
+    "views": 16004,
     "likes": 174,
     "avg_views": 941
    },
@@ -161,16 +167,16 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11217,
+    "views": 11262,
     "likes": 70,
-    "avg_views": 801
+    "avg_views": 804
    },
    {
     "game": "turf_war",
     "videos": 8,
-    "views": 5671,
+    "views": 5860,
     "likes": 63,
-    "avg_views": 709
+    "avg_views": 732
    },
    {
     "game": "ring_escape",
@@ -335,14 +341,14 @@
     "subs": 0
    }
   ],
-  "last_48h": 3496
+  "last_48h": 3879
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-02 08:00:01",
-   "done": true,
+   "start": "2026-12-03 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -358,9 +364,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/3/2026 8:00:00 AM",
-   "last": "12/2/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/4/2026 8:00:00 AM",
+   "last": "12/3/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/5/2026 12:00:00 AM",
