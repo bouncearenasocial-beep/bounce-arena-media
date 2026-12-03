@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-03T13:05:02-08:00",
+ "updated": "2026-12-03T14:05:02-08:00",
  "youtube": {
   "subs": 80,
   "views": 121079,
-  "videos": 178,
+  "videos": 179,
   "recent": [
+   {
+    "title": "How Many Did You Count? \ud83d\udc40",
+    "game": "brain_teaser",
+    "published": "2026-12-03T22:00:23Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
+   },
    {
     "title": "BOMBER vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
@@ -36,7 +45,7 @@
     "title": "CANNON vs BOOMERANG: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-02T18:00:05Z",
-    "views": 957,
+    "views": 961,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
@@ -90,7 +99,7 @@
     "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-11-30T18:00:30Z",
-    "views": 975,
+    "views": 976,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QZ94vOWiVNo"
@@ -103,23 +112,9 @@
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
-   },
-   {
-    "title": "Only Sharp Eyes See Level 3 \ud83d\udc40 Find the Color",
-    "game": "brain_teaser",
-    "published": "2026-11-29T22:00:23Z",
-    "views": 575,
-    "likes": 4,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=xYZKOyBIBJo"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-03T22:00:00Z",
-    "game": "brain_teaser",
-    "title": "How Many Did You Count? \ud83d\udc40"
-   },
    {
     "time": "2026-12-04T03:00:00Z",
     "game": "maze_race",
@@ -186,7 +181,7 @@
    {
     "game": "turf_war",
     "videos": 9,
-    "views": 6000,
+    "views": 6005,
     "likes": 65,
     "avg_views": 667
    },
@@ -206,15 +201,15 @@
    },
    {
     "game": "brain_teaser",
-    "videos": 13,
+    "videos": 14,
     "views": 5346,
     "likes": 41,
-    "avg_views": 411
+    "avg_views": 382
    },
    {
     "game": "weekly_compilation",
     "videos": 7,
-    "views": 34,
+    "views": 36,
     "likes": 0,
     "avg_views": 5
    }
@@ -351,7 +346,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3486
+  "last_48h": 3475
  },
  "social": null,
  "social_age_h": null,
