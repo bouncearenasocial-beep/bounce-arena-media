@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T21:05:01-08:00",
+ "updated": "2026-12-02T22:05:01-08:00",
  "youtube": {
-  "subs": 81,
+  "subs": 80,
   "views": 119073,
   "videos": 177,
   "recent": [
@@ -9,7 +9,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 50,
+    "views": 77,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
@@ -27,7 +27,7 @@
     "title": "CANNON vs BOOMERANG: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-02T18:00:05Z",
-    "views": 383,
+    "views": 420,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
@@ -161,9 +161,9 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 10893,
+    "views": 10920,
     "likes": 69,
-    "avg_views": 778
+    "avg_views": 780
    },
    {
     "game": "ring_escape",
@@ -175,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 8,
-    "views": 5327,
+    "views": 5363,
     "likes": 58,
-    "avg_views": 666
+    "avg_views": 670
    },
    {
     "game": "maze_race",
@@ -340,7 +340,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2667
+  "last_48h": 2731
  },
  "social": null,
  "social_age_h": null,
@@ -467,7 +467,7 @@
  },
  "problems": [],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 0,
   "yt_views": 1157,
   "tt_views": null,
   "ig_views": null
