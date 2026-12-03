@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:05:01-08:00",
+ "updated": "2026-12-03T00:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 119073,
@@ -18,8 +18,8 @@
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 357,
-    "likes": 0,
+    "views": 438,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
    },
@@ -27,7 +27,7 @@
     "title": "CANNON vs BOOMERANG: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-02T18:00:05Z",
-    "views": 443,
+    "views": 465,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
@@ -126,9 +126,9 @@
    {
     "game": "algo_war",
     "videos": 17,
-    "views": 17162,
-    "likes": 192,
-    "avg_views": 1010
+    "views": 17243,
+    "likes": 194,
+    "avg_views": 1014
    },
    {
     "game": "squish_split",
@@ -168,9 +168,9 @@
    {
     "game": "turf_war",
     "videos": 8,
-    "views": 5386,
+    "views": 5408,
     "likes": 58,
-    "avg_views": 673
+    "avg_views": 676
    },
    {
     "game": "ring_escape",
@@ -209,11 +209,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-05",
-    "views": 3463,
-    "subs": 7
-   },
    {
     "date": "2026-11-06",
     "views": 3048,
@@ -340,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2774
+  "last_48h": 2877
  },
  "social": null,
  "social_age_h": null,
