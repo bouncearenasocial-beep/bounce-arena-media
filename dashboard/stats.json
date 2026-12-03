@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-02T17:05:01-08:00",
+ "updated": "2026-12-02T20:05:02-08:00",
  "youtube": {
-  "subs": 80,
+  "subs": 81,
   "views": 119073,
-  "videos": 176,
+  "videos": 177,
   "recent": [
+   {
+    "title": "Which Color Paints the Most? \ud83c\udfa8",
+    "game": "paint_war",
+    "published": "2026-12-03T03:00:08Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
+   },
    {
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 0,
+    "views": 240,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
@@ -18,8 +27,8 @@
     "title": "CANNON vs BOOMERANG: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-02T18:00:05Z",
-    "views": 224,
-    "likes": 0,
+    "views": 347,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
    },
@@ -45,7 +54,7 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 938,
+    "views": 941,
     "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
@@ -54,7 +63,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 1006,
+    "views": 1007,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -63,7 +72,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
     "game": "algo_war",
     "published": "2026-11-30T22:00:14Z",
-    "views": 962,
+    "views": 964,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
@@ -81,7 +90,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-11-30T03:00:02Z",
-    "views": 899,
+    "views": 896,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8IBbGYYR4XA"
@@ -103,24 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=p6VMmvyjvXw"
-   },
-   {
-    "title": "BOOMERANG vs SHURIKEN vs CANNON vs LASER \ud83c\udfa8 Pick One!",
-    "game": "turf_war",
-    "published": "2026-11-29T18:00:24Z",
-    "views": 530,
-    "likes": 7,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=NHD4zFywQ9I"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-03T03:00:00Z",
-    "game": "paint_war",
-    "title": "Which Color Paints the Most? \ud83c\udfa8"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
@@ -132,21 +126,21 @@
    {
     "game": "algo_war",
     "videos": 17,
-    "views": 16803,
+    "views": 17045,
     "likes": 192,
-    "avg_views": 988
+    "avg_views": 1003
    },
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6848,
+    "views": 6845,
     "likes": 44,
     "avg_views": 978
    },
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15997,
+    "views": 15998,
     "likes": 174,
     "avg_views": 941
    },
@@ -166,10 +160,10 @@
    },
    {
     "game": "paint_war",
-    "videos": 13,
-    "views": 10843,
+    "videos": 14,
+    "views": 10844,
     "likes": 68,
-    "avg_views": 834
+    "avg_views": 775
    },
    {
     "game": "ring_escape",
@@ -181,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 8,
-    "views": 5163,
-    "likes": 55,
-    "avg_views": 645
+    "views": 5288,
+    "likes": 58,
+    "avg_views": 661
    },
    {
     "game": "maze_race",
@@ -346,7 +340,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3099
+  "last_48h": 2460
  },
  "social": null,
  "social_age_h": null,
@@ -473,8 +467,8 @@
  },
  "problems": [],
  "delta_24h": {
-  "yt_subs": 0,
-  "yt_views": 2075,
+  "yt_subs": 1,
+  "yt_views": 1157,
   "tt_views": null,
   "ig_views": null
  }
