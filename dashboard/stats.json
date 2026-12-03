@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:05:01-08:00",
+ "updated": "2026-12-03T05:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 119731,
@@ -9,8 +9,8 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 269,
-    "likes": 1,
+    "views": 312,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
    },
@@ -18,7 +18,7 @@
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 515,
+    "views": 516,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
@@ -27,7 +27,7 @@
     "title": "CANNON vs BOOMERANG: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-02T18:00:05Z",
-    "views": 704,
+    "views": 732,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
@@ -45,7 +45,7 @@
     "title": "Don't Lose the Red Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-01T22:00:36Z",
-    "views": 15,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=wRdbTI7bhhM"
@@ -63,7 +63,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 1007,
+    "views": 1008,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -126,7 +126,7 @@
    {
     "game": "algo_war",
     "videos": 17,
-    "views": 17320,
+    "views": 17321,
     "likes": 195,
     "avg_views": 1019
    },
@@ -140,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16000,
+    "views": 16001,
     "likes": 174,
     "avg_views": 941
    },
@@ -161,16 +161,16 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11112,
-    "likes": 69,
-    "avg_views": 794
+    "views": 11155,
+    "likes": 70,
+    "avg_views": 797
    },
    {
     "game": "turf_war",
     "videos": 8,
-    "views": 5649,
+    "views": 5675,
     "likes": 63,
-    "avg_views": 706
+    "avg_views": 709
    },
    {
     "game": "ring_escape",
@@ -196,7 +196,7 @@
    {
     "game": "brain_teaser",
     "videos": 13,
-    "views": 5346,
+    "views": 5343,
     "likes": 41,
     "avg_views": 411
    },
@@ -335,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3369
+  "last_48h": 3438
  },
  "social": null,
  "social_age_h": null,
