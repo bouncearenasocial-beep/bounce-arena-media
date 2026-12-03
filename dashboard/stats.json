@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:05:01-08:00",
+ "updated": "2026-12-03T06:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 119731,
@@ -9,7 +9,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 312,
+    "views": 336,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
@@ -27,7 +27,7 @@
     "title": "CANNON vs BOOMERANG: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-02T18:00:05Z",
-    "views": 732,
+    "views": 704,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
@@ -45,7 +45,7 @@
     "title": "Don't Lose the Red Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-01T22:00:36Z",
-    "views": 12,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=wRdbTI7bhhM"
@@ -54,7 +54,7 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 943,
+    "views": 965,
     "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
@@ -119,7 +119,7 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12442,
+    "views": 12444,
     "likes": 79,
     "avg_views": 1037
    },
@@ -133,42 +133,42 @@
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6845,
+    "views": 6847,
     "likes": 44,
     "avg_views": 978
    },
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16001,
+    "views": 16003,
     "likes": 174,
     "avg_views": 941
    },
    {
     "game": "gravity_race",
     "videos": 2,
-    "views": 1819,
+    "views": 1821,
     "likes": 6,
     "avg_views": 910
    },
    {
     "game": "ball_battle",
     "videos": 14,
-    "views": 11999,
+    "views": 12002,
     "likes": 119,
     "avg_views": 857
    },
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11155,
+    "views": 11182,
     "likes": 70,
-    "avg_views": 797
+    "avg_views": 799
    },
    {
     "game": "turf_war",
     "videos": 8,
-    "views": 5675,
+    "views": 5671,
     "likes": 63,
     "avg_views": 709
    },
@@ -189,14 +189,14 @@
    {
     "game": "tournament",
     "videos": 42,
-    "views": 24699,
+    "views": 24700,
     "likes": 210,
     "avg_views": 588
    },
    {
     "game": "brain_teaser",
     "videos": 13,
-    "views": 5343,
+    "views": 5346,
     "likes": 41,
     "avg_views": 411
    },
@@ -335,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3438
+  "last_48h": 3459
  },
  "social": null,
  "social_age_h": null,
