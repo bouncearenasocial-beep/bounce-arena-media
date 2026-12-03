@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:05:01-08:00",
+ "updated": "2026-12-03T02:05:01-08:00",
  "youtube": {
   "subs": 80,
   "views": 119731,
@@ -36,7 +36,7 @@
     "title": "PUFFER & GROWER vs VAMPIRE & LASER \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-12-02T03:00:00Z",
-    "views": 922,
+    "views": 923,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=FFuLg-GUaLU"
@@ -154,7 +154,7 @@
    {
     "game": "ball_battle",
     "videos": 14,
-    "views": 11998,
+    "views": 11999,
     "likes": 119,
     "avg_views": 857
    },
@@ -335,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2892
+  "last_48h": 2893
  },
  "social": null,
  "social_age_h": null,
