@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:05:02-08:00",
+ "updated": "2026-12-04T04:05:02-08:00",
  "youtube": {
   "subs": 81,
   "views": 122309,
@@ -18,8 +18,8 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 470,
-    "likes": 0,
+    "views": 508,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
    },
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 14,
-    "views": 5816,
-    "likes": 41,
-    "avg_views": 415
+    "views": 5855,
+    "likes": 42,
+    "avg_views": 418
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4090
+  "last_48h": 4128
  },
  "social": null,
  "social_age_h": null,
