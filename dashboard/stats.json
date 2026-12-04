@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-04T13:05:02-08:00",
+ "updated": "2026-12-04T14:05:01-08:00",
  "youtube": {
   "subs": 81,
   "views": 123889,
-  "videos": 181,
+  "videos": 182,
   "recent": [
+   {
+    "title": "HUNTER vs VIRUS: Which Algorithm Wins? \ud83e\udde0",
+    "game": "algo_war",
+    "published": "2026-12-04T22:00:13Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=K4fY9EmC4rA"
+   },
    {
     "title": "BOOMERANG vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
@@ -45,7 +54,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 895,
+    "views": 892,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
@@ -103,23 +112,9 @@
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
-   },
-   {
-    "title": "Which Strategy Wins? \ud83e\udde0 PULSE vs LIGHTNING vs WORMS vs SPORES vs FLOOD vs BOMBER",
-    "game": "algo_war",
-    "published": "2026-11-30T22:00:14Z",
-    "views": 968,
-    "likes": 10,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=oooORNJY4AE"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-04T22:00:00Z",
-    "game": "algo_war",
-    "title": "HUNTER vs VIRUS: Which Algorithm Wins? \ud83e\udde0"
-   },
    {
     "time": "2026-12-05T03:00:00Z",
     "game": "ring_escape",
@@ -128,18 +123,18 @@
   ],
   "by_game": [
    {
-    "game": "algo_war",
-    "videos": 17,
-    "views": 17773,
-    "likes": 196,
-    "avg_views": 1045
-   },
-   {
     "game": "glass_break",
     "videos": 12,
     "views": 12444,
     "likes": 79,
     "avg_views": 1037
+   },
+   {
+    "game": "algo_war",
+    "videos": 18,
+    "views": 17773,
+    "likes": 196,
+    "avg_views": 987
    },
    {
     "game": "squish_split",
@@ -172,9 +167,9 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11741,
+    "views": 11738,
     "likes": 72,
-    "avg_views": 839
+    "avg_views": 838
    },
    {
     "game": "turf_war",
@@ -337,7 +332,7 @@
    },
    {
     "date": "2026-11-30",
-    "views": 2666,
+    "views": 2655,
     "subs": 0
    },
    {
@@ -351,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3656
+  "last_48h": 2693
  },
  "social": null,
  "social_age_h": null,
