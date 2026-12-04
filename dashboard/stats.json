@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:05:01-08:00",
+ "updated": "2026-12-04T15:05:01-08:00",
  "youtube": {
   "subs": 81,
   "views": 123889,
@@ -9,8 +9,8 @@
     "title": "HUNTER vs VIRUS: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-04T22:00:13Z",
-    "views": 0,
-    "likes": 0,
+    "views": 64,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=K4fY9EmC4rA"
    },
@@ -54,7 +54,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 892,
+    "views": 895,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
@@ -63,7 +63,7 @@
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 960,
+    "views": 963,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
@@ -132,9 +132,9 @@
    {
     "game": "algo_war",
     "videos": 18,
-    "views": 17773,
-    "likes": 196,
-    "avg_views": 987
+    "views": 17841,
+    "likes": 198,
+    "avg_views": 991
    },
    {
     "game": "squish_split",
@@ -167,9 +167,9 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11738,
+    "views": 11741,
     "likes": 72,
-    "avg_views": 838
+    "avg_views": 839
    },
    {
     "game": "turf_war",
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2693
+  "last_48h": 2760
  },
  "social": null,
  "social_age_h": null,
