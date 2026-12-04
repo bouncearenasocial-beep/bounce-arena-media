@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:05:03-08:00",
+ "updated": "2026-12-04T03:05:02-08:00",
  "youtube": {
   "subs": 81,
   "views": 122309,
@@ -18,7 +18,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 347,
+    "views": 470,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
@@ -36,7 +36,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 775,
+    "views": 831,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
@@ -161,16 +161,16 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11621,
+    "views": 11677,
     "likes": 72,
-    "avg_views": 830
+    "avg_views": 834
    },
    {
     "game": "turf_war",
     "videos": 9,
-    "views": 6889,
+    "views": 6891,
     "likes": 66,
-    "avg_views": 765
+    "avg_views": 766
    },
    {
     "game": "ring_escape",
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 14,
-    "views": 5693,
+    "views": 5816,
     "likes": 41,
-    "avg_views": 407
+    "avg_views": 415
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3911
+  "last_48h": 4090
  },
  "social": null,
  "social_age_h": null,
