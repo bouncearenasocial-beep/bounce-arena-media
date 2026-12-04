@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-04T09:05:01-08:00",
+ "updated": "2026-12-04T10:05:02-08:00",
  "youtube": {
   "subs": 81,
-  "views": 122309,
-  "videos": 180,
+  "views": 123889,
+  "videos": 181,
   "recent": [
+   {
+    "title": "BOOMERANG vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-12-04T18:00:23Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=dFeoNLTB0jw"
+   },
    {
     "title": "4 Squares, 1 Maze, Rising Lava \ud83d\udd25 Who Wins?",
     "game": "maze_race",
@@ -18,7 +27,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 734,
+    "views": 819,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
@@ -27,7 +36,7 @@
     "title": "BOMBER vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-03T18:00:34Z",
-    "views": 955,
+    "views": 960,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=QgXfP10ZK60"
@@ -36,7 +45,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 848,
+    "views": 892,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
@@ -63,7 +72,7 @@
     "title": "PUFFER & GROWER vs VAMPIRE & LASER \u2694\ufe0f Which Team Wins?",
     "game": "ball_battle",
     "published": "2026-12-02T03:00:00Z",
-    "views": 945,
+    "views": 940,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=FFuLg-GUaLU"
@@ -90,7 +99,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
-    "views": 1005,
+    "views": 1006,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
@@ -103,23 +112,9 @@
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oooORNJY4AE"
-   },
-   {
-    "title": "SHURIKEN or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-11-30T18:00:30Z",
-    "views": 975,
-    "likes": 5,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=QZ94vOWiVNo"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-04T18:00:00Z",
-    "game": "turf_war",
-    "title": "BOOMERANG vs CANNON: Who Takes the Whole Board? \ud83c\udfa8"
-   },
    {
     "time": "2026-12-04T22:00:00Z",
     "game": "algo_war",
@@ -135,7 +130,7 @@
    {
     "game": "algo_war",
     "videos": 17,
-    "views": 17771,
+    "views": 17772,
     "likes": 196,
     "avg_views": 1045
    },
@@ -156,7 +151,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16002,
+    "views": 16003,
     "likes": 174,
     "avg_views": 941
    },
@@ -170,23 +165,23 @@
    {
     "game": "ball_battle",
     "videos": 14,
-    "views": 12024,
+    "views": 12019,
     "likes": 118,
-    "avg_views": 859
+    "avg_views": 858
    },
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11694,
+    "views": 11738,
     "likes": 72,
-    "avg_views": 835
+    "avg_views": 838
    },
    {
     "game": "turf_war",
-    "videos": 9,
-    "views": 6910,
+    "videos": 10,
+    "views": 6915,
     "likes": 66,
-    "avg_views": 768
+    "avg_views": 692
    },
    {
     "game": "ring_escape",
@@ -212,9 +207,9 @@
    {
     "game": "brain_teaser",
     "videos": 15,
-    "views": 6329,
+    "views": 6414,
     "likes": 46,
-    "avg_views": 422
+    "avg_views": 428
    },
    {
     "game": "weekly_compilation",
@@ -351,7 +346,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4476
+  "last_48h": 3631
  },
  "social": null,
  "social_age_h": null,
@@ -479,7 +474,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 2578,
+  "yt_views": 4158,
   "tt_views": null,
   "ig_views": null
  }
