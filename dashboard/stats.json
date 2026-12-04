@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:05:02-08:00",
+ "updated": "2026-12-04T05:05:02-08:00",
  "youtube": {
   "subs": 81,
   "views": 122309,
@@ -18,8 +18,8 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 508,
-    "likes": 1,
+    "views": 512,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
    },
@@ -45,7 +45,7 @@
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 874,
+    "views": 964,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
@@ -91,7 +91,7 @@
     "game": "ring_battle",
     "published": "2026-12-01T03:00:28Z",
     "views": 1003,
-    "likes": 10,
+    "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
    },
@@ -119,9 +119,9 @@
    {
     "game": "algo_war",
     "videos": 17,
-    "views": 17685,
+    "views": 17775,
     "likes": 196,
-    "avg_views": 1040
+    "avg_views": 1046
    },
    {
     "game": "glass_break",
@@ -141,7 +141,7 @@
     "game": "ring_battle",
     "videos": 17,
     "views": 16000,
-    "likes": 173,
+    "likes": 174,
     "avg_views": 941
    },
    {
@@ -196,8 +196,8 @@
    {
     "game": "brain_teaser",
     "videos": 14,
-    "views": 5855,
-    "likes": 42,
+    "views": 5859,
+    "likes": 43,
     "avg_views": 418
    },
    {
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4128
+  "last_48h": 4222
  },
  "social": null,
  "social_age_h": null,
