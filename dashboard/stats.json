@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:05:03-08:00",
+ "updated": "2026-12-04T00:05:02-08:00",
  "youtube": {
   "subs": 81,
   "views": 122309,
@@ -18,7 +18,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 254,
+    "views": 347,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
@@ -27,7 +27,7 @@
     "title": "BOMBER vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-03T18:00:34Z",
-    "views": 591,
+    "views": 688,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=QgXfP10ZK60"
@@ -168,9 +168,9 @@
    {
     "game": "turf_war",
     "videos": 9,
-    "views": 6527,
+    "views": 6624,
     "likes": 66,
-    "avg_views": 725
+    "avg_views": 736
    },
    {
     "game": "ring_escape",
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 14,
-    "views": 5600,
+    "views": 5693,
     "likes": 41,
-    "avg_views": 400
+    "avg_views": 407
    },
    {
     "game": "weekly_compilation",
@@ -209,11 +209,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-06",
-    "views": 3048,
-    "subs": 1
-   },
    {
     "date": "2026-11-07",
     "views": 2817,
@@ -340,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3456
+  "last_48h": 3646
  },
  "social": null,
  "social_age_h": null,
@@ -468,7 +463,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 3236,
+  "yt_views": 2578,
   "tt_views": null,
   "ig_views": null
  }
