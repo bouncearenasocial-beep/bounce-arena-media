@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:05:01-08:00",
+ "updated": "2026-12-05T06:05:01-08:00",
  "youtube": {
   "subs": 82,
   "views": 124301,
@@ -9,8 +9,8 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 938,
-    "likes": 13,
+    "views": 953,
+    "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    },
@@ -27,7 +27,7 @@
     "title": "BOOMERANG vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-04T18:00:23Z",
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dFeoNLTB0jw"
@@ -54,7 +54,7 @@
     "title": "BOMBER vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-03T18:00:34Z",
-    "views": 1015,
+    "views": 1016,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=QgXfP10ZK60"
@@ -108,7 +108,7 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 972,
+    "views": 974,
     "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
@@ -174,16 +174,16 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4305,
-    "likes": 34,
-    "avg_views": 718
+    "views": 4320,
+    "likes": 35,
+    "avg_views": 720
    },
    {
     "game": "turf_war",
     "videos": 10,
-    "views": 6982,
+    "views": 6986,
     "likes": 66,
-    "avg_views": 698
+    "avg_views": 699
    },
    {
     "game": "tournament",
@@ -341,7 +341,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3067
+  "last_48h": 3084
  },
  "social": null,
  "social_age_h": null,
