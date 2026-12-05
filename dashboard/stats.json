@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:05:01-08:00",
+ "updated": "2026-12-05T07:05:01-08:00",
  "youtube": {
   "subs": 82,
   "views": 124301,
@@ -9,8 +9,8 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 953,
-    "likes": 14,
+    "views": 978,
+    "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    },
@@ -27,7 +27,7 @@
     "title": "BOOMERANG vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-04T18:00:23Z",
-    "views": 9,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dFeoNLTB0jw"
@@ -174,16 +174,16 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4320,
-    "likes": 35,
-    "avg_views": 720
+    "views": 4345,
+    "likes": 36,
+    "avg_views": 724
    },
    {
     "game": "turf_war",
     "videos": 10,
-    "views": 6986,
+    "views": 6985,
     "likes": 66,
-    "avg_views": 699
+    "avg_views": 698
    },
    {
     "game": "tournament",
@@ -341,7 +341,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3084
+  "last_48h": 3108
  },
  "social": null,
  "social_age_h": null,
