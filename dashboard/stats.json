@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-05T07:05:01-08:00",
+ "updated": "2026-12-05T08:05:01-08:00",
  "youtube": {
   "subs": 82,
-  "views": 124301,
+  "views": 125541,
   "videos": 183,
   "recent": [
    {
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 978,
+    "views": 977,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -27,7 +27,7 @@
     "title": "BOOMERANG vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-04T18:00:23Z",
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dFeoNLTB0jw"
@@ -108,13 +108,18 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 974,
+    "views": 972,
     "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
    }
   ],
   "upcoming": [
+   {
+    "time": "2026-12-05T18:00:00Z",
+    "game": "other",
+    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8"
+   },
    {
     "time": "2026-12-06T04:00:00Z",
     "game": "other",
@@ -145,10 +150,10 @@
    },
    {
     "game": "ring_battle",
-    "videos": 17,
-    "views": 16007,
-    "likes": 174,
-    "avg_views": 942
+    "videos": 18,
+    "views": 17076,
+    "likes": 194,
+    "avg_views": 949
    },
    {
     "game": "gravity_race",
@@ -166,22 +171,22 @@
    },
    {
     "game": "paint_war",
-    "videos": 15,
-    "views": 12625,
-    "likes": 77,
-    "avg_views": 842
+    "videos": 14,
+    "views": 11741,
+    "likes": 72,
+    "avg_views": 839
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4345,
+    "views": 4344,
     "likes": 36,
     "avg_views": 724
    },
    {
     "game": "turf_war",
     "videos": 10,
-    "views": 6985,
+    "views": 6984,
     "likes": 66,
     "avg_views": 698
    },
@@ -347,8 +352,8 @@
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-04 08:00:02",
-   "done": true,
+   "start": "2026-12-05 08:00:02",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -364,9 +369,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/5/2026 8:00:00 AM",
-   "last": "12/4/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/6/2026 8:00:00 AM",
+   "last": "12/5/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
@@ -469,7 +474,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1992,
+  "yt_views": 3232,
   "tt_views": null,
   "ig_views": null
  }
