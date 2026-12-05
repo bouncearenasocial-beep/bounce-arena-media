@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-05T09:05:01-08:00",
+ "updated": "2026-12-05T10:05:01-08:00",
  "youtube": {
   "subs": 82,
   "views": 125541,
-  "videos": 183,
+  "videos": 184,
   "recent": [
+   {
+    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-12-05T18:00:04Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=znwQbaHYDjM"
+   },
    {
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
@@ -27,7 +36,7 @@
     "title": "BOOMERANG vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-04T18:00:23Z",
-    "views": 9,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dFeoNLTB0jw"
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=wRdbTI7bhhM"
-   },
-   {
-    "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
-    "game": "turf_war",
-    "published": "2026-12-01T18:00:01Z",
-    "views": 974,
-    "likes": 9,
-    "comments": 1,
-    "url": "https://youtube.com/watch?v=DkmpiRiar7U"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-05T18:00:00Z",
-    "game": "turf_war",
-    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8"
-   },
    {
     "time": "2026-12-05T22:00:00Z",
     "game": "brain_teaser",
@@ -195,10 +190,10 @@
    },
    {
     "game": "turf_war",
-    "videos": 10,
-    "views": 6988,
+    "videos": 11,
+    "views": 6994,
     "likes": 66,
-    "avg_views": 699
+    "avg_views": 636
    },
    {
     "game": "tournament",
@@ -356,7 +351,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3132
+  "last_48h": 2119
  },
  "social": null,
  "social_age_h": null,
@@ -484,7 +479,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 3232,
+  "yt_views": 1652,
   "tt_views": null,
   "ig_views": null
  }
