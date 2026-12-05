@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:05:01-08:00",
+ "updated": "2026-12-05T01:05:01-08:00",
  "youtube": {
   "subs": 83,
   "views": 124301,
@@ -9,8 +9,8 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 568,
-    "likes": 7,
+    "views": 686,
+    "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    },
@@ -18,7 +18,7 @@
     "title": "HUNTER vs VIRUS: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-04T22:00:13Z",
-    "views": 87,
+    "views": 85,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=K4fY9EmC4rA"
@@ -45,7 +45,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 1011,
+    "views": 844,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
@@ -54,7 +54,7 @@
     "title": "BOMBER vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-03T18:00:34Z",
-    "views": 1009,
+    "views": 964,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=QgXfP10ZK60"
@@ -126,7 +126,7 @@
    {
     "game": "algo_war",
     "videos": 18,
-    "views": 17864,
+    "views": 17862,
     "likes": 198,
     "avg_views": 992
    },
@@ -168,16 +168,16 @@
    {
     "game": "turf_war",
     "videos": 10,
-    "views": 6973,
+    "views": 6928,
     "likes": 66,
-    "avg_views": 697
+    "avg_views": 693
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 3935,
-    "likes": 28,
-    "avg_views": 656
+    "views": 4053,
+    "likes": 31,
+    "avg_views": 676
    },
    {
     "game": "tournament",
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 15,
-    "views": 6607,
+    "views": 6440,
     "likes": 47,
-    "avg_views": 440
+    "avg_views": 429
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2681
+  "last_48h": 2585
  },
  "social": null,
  "social_age_h": null,
@@ -346,8 +346,8 @@
    "failures": 0
   },
   "sleep": {
-   "start": "2026-11-28 01:00:01",
-   "done": true,
+   "start": "2026-12-05 01:00:02",
+   "done": false,
    "failures": 0
   },
   "compilation": {
@@ -364,8 +364,8 @@
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
-   "last": "11/28/2026 1:00:00 AM",
-   "result": "0"
+   "last": "12/5/2026 1:00:00 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Compilation": {
    "next": "12/6/2026 4:00:00 AM",
