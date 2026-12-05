@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:05:01-08:00",
+ "updated": "2026-12-05T11:05:02-08:00",
  "youtube": {
   "subs": 82,
   "views": 125541,
@@ -9,7 +9,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-05T18:00:04Z",
-    "views": 0,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
@@ -54,7 +54,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 1016,
+    "views": 1014,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
@@ -191,9 +191,9 @@
    {
     "game": "turf_war",
     "videos": 11,
-    "views": 6994,
+    "views": 7014,
     "likes": 66,
-    "avg_views": 636
+    "avg_views": 638
    },
    {
     "game": "tournament",
@@ -212,9 +212,9 @@
    {
     "game": "brain_teaser",
     "videos": 14,
-    "views": 6365,
+    "views": 6363,
     "likes": 44,
-    "avg_views": 455
+    "avg_views": 454
    },
    {
     "game": "weekly_compilation",
@@ -351,7 +351,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2119
+  "last_48h": 2137
  },
  "social": null,
  "social_age_h": null,
