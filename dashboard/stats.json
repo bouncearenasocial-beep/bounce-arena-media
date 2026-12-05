@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:05:02-08:00",
+ "updated": "2026-12-05T05:05:01-08:00",
  "youtube": {
   "subs": 82,
   "views": 124301,
@@ -9,8 +9,8 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 788,
-    "likes": 11,
+    "views": 938,
+    "likes": 13,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    },
@@ -18,7 +18,7 @@
     "title": "HUNTER vs VIRUS: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-04T22:00:13Z",
-    "views": 87,
+    "views": 89,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=K4fY9EmC4rA"
@@ -132,9 +132,9 @@
    {
     "game": "algo_war",
     "videos": 18,
-    "views": 17864,
+    "views": 17866,
     "likes": 198,
-    "avg_views": 992
+    "avg_views": 993
    },
    {
     "game": "squish_split",
@@ -172,18 +172,18 @@
     "avg_views": 842
    },
    {
+    "game": "ring_escape",
+    "videos": 6,
+    "views": 4305,
+    "likes": 34,
+    "avg_views": 718
+   },
+   {
     "game": "turf_war",
     "videos": 10,
     "views": 6982,
     "likes": 66,
     "avg_views": 698
-   },
-   {
-    "game": "ring_escape",
-    "videos": 6,
-    "views": 4155,
-    "likes": 32,
-    "avg_views": 692
    },
    {
     "game": "tournament",
@@ -341,7 +341,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2915
+  "last_48h": 3067
  },
  "social": null,
  "social_age_h": null,
