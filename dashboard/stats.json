@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:05:01-08:00",
+ "updated": "2026-12-04T22:05:01-08:00",
  "youtube": {
   "subs": 83,
   "views": 124301,
@@ -9,8 +9,8 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 247,
-    "likes": 3,
+    "views": 331,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    },
@@ -45,7 +45,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 844,
+    "views": 940,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
@@ -140,9 +140,9 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16005,
+    "views": 16007,
     "likes": 174,
-    "avg_views": 941
+    "avg_views": 942
    },
    {
     "game": "gravity_race",
@@ -175,9 +175,9 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 3614,
-    "likes": 24,
-    "avg_views": 602
+    "views": 3698,
+    "likes": 25,
+    "avg_views": 616
    },
    {
     "game": "tournament",
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 15,
-    "views": 6440,
+    "views": 6536,
     "likes": 47,
-    "avg_views": 429
+    "avg_views": 436
    },
    {
     "game": "weekly_compilation",
@@ -340,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2143
+  "last_48h": 2323
  },
  "social": null,
  "social_age_h": null,
