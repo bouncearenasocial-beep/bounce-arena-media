@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-04T18:05:01-08:00",
+ "updated": "2026-12-04T19:05:01-08:00",
  "youtube": {
   "subs": 81,
-  "views": 123889,
-  "videos": 182,
+  "views": 124301,
+  "videos": 183,
   "recent": [
+   {
+    "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
+    "game": "ring_escape",
+    "published": "2026-12-05T03:00:27Z",
+    "views": 0,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
+   },
    {
     "title": "HUNTER vs VIRUS: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
@@ -99,28 +108,13 @@
     "title": "SHURIKEN vs CANNON \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-01T18:00:01Z",
-    "views": 972,
+    "views": 971,
     "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=DkmpiRiar7U"
-   },
-   {
-    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
-    "game": "ring_battle",
-    "published": "2026-12-01T03:00:28Z",
-    "views": 1008,
-    "likes": 11,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=k6yOuEbAF5g"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-05T03:00:00Z",
-    "game": "ring_escape",
-    "title": "1 Ball vs a Tower of Spinning Rings \u2b55"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
@@ -174,16 +168,9 @@
    {
     "game": "turf_war",
     "videos": 10,
-    "views": 6922,
+    "views": 6921,
     "likes": 66,
     "avg_views": 692
-   },
-   {
-    "game": "ring_escape",
-    "videos": 5,
-    "views": 3367,
-    "likes": 21,
-    "avg_views": 673
    },
    {
     "game": "tournament",
@@ -191,6 +178,13 @@
     "views": 24703,
     "likes": 210,
     "avg_views": 588
+   },
+   {
+    "game": "ring_escape",
+    "videos": 6,
+    "views": 3367,
+    "likes": 22,
+    "avg_views": 561
    },
    {
     "game": "maze_race",
@@ -346,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2781
+  "last_48h": 1886
  },
  "social": null,
  "social_age_h": null,
@@ -474,7 +468,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 2810,
+  "yt_views": 3222,
   "tt_views": null,
   "ig_views": null
  }
