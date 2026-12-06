@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T21:05:02-08:00",
+ "updated": "2026-12-06T02:05:03-08:00",
  "youtube": {
-  "subs": 82,
+  "subs": 83,
   "views": 125840,
   "videos": 187,
   "recent": [
@@ -9,8 +9,8 @@
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-06T04:00:30Z",
-    "views": 0,
-    "likes": 0,
+    "views": 2,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=T13c9P0R6s0"
    },
@@ -18,8 +18,8 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-06T03:00:22Z",
-    "views": 269,
-    "likes": 0,
+    "views": 811,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=uZyZuJsfrZU"
    },
@@ -27,7 +27,7 @@
     "title": "Count the Balls \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-05T22:00:15Z",
-    "views": 106,
+    "views": 119,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=j_hEL6PUSgo"
@@ -36,7 +36,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-05T18:00:04Z",
-    "views": 78,
+    "views": 96,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
@@ -45,7 +45,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1141,
+    "views": 1154,
     "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -54,7 +54,7 @@
     "title": "HUNTER vs VIRUS: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-04T22:00:13Z",
-    "views": 90,
+    "views": 91,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=K4fY9EmC4rA"
@@ -81,7 +81,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
-    "views": 1014,
+    "views": 1017,
     "likes": 4,
     "comments": 1,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
@@ -90,7 +90,7 @@
     "title": "BOMBER vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-03T18:00:34Z",
-    "views": 1018,
+    "views": 1023,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=QgXfP10ZK60"
@@ -99,7 +99,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-03T03:00:08Z",
-    "views": 895,
+    "views": 889,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
@@ -108,7 +108,7 @@
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 964,
+    "views": 963,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
@@ -117,18 +117,18 @@
   "upcoming": [],
   "by_game": [
    {
+    "game": "glass_break",
+    "videos": 13,
+    "views": 13255,
+    "likes": 82,
+    "avg_views": 1020
+   },
+   {
     "game": "algo_war",
     "videos": 18,
     "views": 17868,
     "likes": 198,
     "avg_views": 993
-   },
-   {
-    "game": "glass_break",
-    "videos": 13,
-    "views": 12713,
-    "likes": 79,
-    "avg_views": 978
    },
    {
     "game": "squish_split",
@@ -140,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16007,
+    "views": 16008,
     "likes": 174,
     "avg_views": 942
    },
@@ -161,21 +161,21 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11741,
+    "views": 11735,
     "likes": 72,
-    "avg_views": 839
+    "avg_views": 838
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4508,
+    "views": 4525,
     "likes": 35,
-    "avg_views": 751
+    "avg_views": 754
    },
    {
     "game": "turf_war",
     "videos": 11,
-    "views": 7082,
+    "views": 7089,
     "likes": 66,
     "avg_views": 644
    },
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 15,
-    "views": 6470,
-    "likes": 45,
-    "avg_views": 431
+    "views": 6486,
+    "likes": 44,
+    "avg_views": 432
    },
    {
     "game": "weekly_compilation",
@@ -209,11 +209,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-08",
-    "views": 3043,
-    "subs": 4
-   },
    {
     "date": "2026-11-09",
     "views": 819,
@@ -340,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 1704
+  "last_48h": 2293
  },
  "social": null,
  "social_age_h": null,
@@ -467,7 +462,7 @@
  },
  "problems": [],
  "delta_24h": {
-  "yt_subs": -1,
+  "yt_subs": 1,
   "yt_views": 1539,
   "tt_views": null,
   "ig_views": null
