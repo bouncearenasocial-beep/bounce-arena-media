@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-05T18:05:01-08:00",
+ "updated": "2026-12-05T19:05:01-08:00",
  "youtube": {
   "subs": 82,
-  "views": 125541,
-  "videos": 185,
+  "views": 125840,
+  "videos": 186,
   "recent": [
+   {
+    "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
+    "game": "glass_break",
+    "published": "2026-12-06T03:00:22Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=uZyZuJsfrZU"
+   },
    {
     "title": "Count the Balls \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
@@ -27,7 +36,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1125,
+    "views": 1141,
     "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -64,8 +73,8 @@
     "game": "brain_teaser",
     "published": "2026-12-03T22:00:23Z",
     "views": 1014,
-    "likes": 3,
-    "comments": 0,
+    "likes": 4,
+    "comments": 1,
     "url": "https://youtube.com/watch?v=nlFXWzlYd0E"
    },
    {
@@ -90,7 +99,7 @@
     "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-02T22:00:03Z",
-    "views": 963,
+    "views": 964,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
@@ -103,23 +112,9 @@
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=8jZeXg6f5dY"
-   },
-   {
-    "title": "PUFFER & GROWER vs VAMPIRE & LASER \u2694\ufe0f Which Team Wins?",
-    "game": "ball_battle",
-    "published": "2026-12-02T03:00:00Z",
-    "views": 938,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=FFuLg-GUaLU"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-06T03:00:00Z",
-    "game": "glass_break",
-    "title": "Multipliers vs a Wall of Glass \ud83d\udca5"
-   },
    {
     "time": "2026-12-06T04:00:00Z",
     "game": "other",
@@ -128,18 +123,18 @@
   ],
   "by_game": [
    {
-    "game": "glass_break",
-    "videos": 12,
-    "views": 12444,
-    "likes": 79,
-    "avg_views": 1037
-   },
-   {
     "game": "algo_war",
     "videos": 18,
-    "views": 17867,
+    "views": 17868,
     "likes": 198,
     "avg_views": 993
+   },
+   {
+    "game": "glass_break",
+    "videos": 13,
+    "views": 12445,
+    "likes": 79,
+    "avg_views": 957
    },
    {
     "game": "squish_split",
@@ -179,9 +174,9 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4492,
+    "views": 4508,
     "likes": 35,
-    "avg_views": 749
+    "avg_views": 751
    },
    {
     "game": "turf_war",
@@ -208,13 +203,13 @@
     "game": "brain_teaser",
     "videos": 15,
     "views": 6470,
-    "likes": 44,
+    "likes": 45,
     "avg_views": 431
    },
    {
     "game": "weekly_compilation",
     "videos": 7,
-    "views": 37,
+    "views": 38,
     "likes": 0,
     "avg_views": 5
    }
@@ -351,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 1403
+  "last_48h": 1419
  },
  "social": null,
  "social_age_h": null,
@@ -479,7 +474,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1652,
+  "yt_views": 1539,
   "tt_views": null,
   "ig_views": null
  }
