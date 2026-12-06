@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:05:02-08:00",
+ "updated": "2026-12-06T08:05:02-08:00",
  "youtube": {
   "subs": 83,
   "views": 125840,
@@ -9,7 +9,7 @@
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-06T04:00:30Z",
-    "views": 11,
+    "views": 12,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=T13c9P0R6s0"
@@ -36,7 +36,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-05T18:00:04Z",
-    "views": 100,
+    "views": 104,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
@@ -45,7 +45,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1179,
+    "views": 1186,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -91,7 +91,7 @@
     "game": "turf_war",
     "published": "2026-12-03T18:00:34Z",
     "views": 1023,
-    "likes": 5,
+    "likes": 6,
     "comments": 2,
     "url": "https://youtube.com/watch?v=QgXfP10ZK60"
    },
@@ -115,6 +115,11 @@
    }
   ],
   "upcoming": [
+   {
+    "time": "2026-12-06T18:00:00Z",
+    "game": "other",
+    "title": "CANNON vs DOUBLESHOT: Who Takes the Whole Board? \ud83c\udfa8"
+   },
    {
     "time": "2026-12-06T20:00:00Z",
     "game": "weekly_compilation",
@@ -174,37 +179,37 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4550,
+    "views": 4557,
     "likes": 36,
-    "avg_views": 758
+    "avg_views": 760
    },
    {
     "game": "turf_war",
     "videos": 11,
-    "views": 7093,
-    "likes": 66,
+    "views": 7097,
+    "likes": 67,
     "avg_views": 645
    },
    {
-    "game": "tournament",
-    "videos": 43,
-    "views": 24837,
-    "likes": 210,
-    "avg_views": 578
+    "game": "maze_race",
+    "videos": 5,
+    "views": 3161,
+    "likes": 19,
+    "avg_views": 632
    },
    {
-    "game": "maze_race",
-    "videos": 6,
-    "views": 3169,
-    "likes": 19,
-    "avg_views": 528
+    "game": "tournament",
+    "videos": 42,
+    "views": 24703,
+    "likes": 210,
+    "avg_views": 588
    },
    {
     "game": "brain_teaser",
-    "videos": 14,
-    "views": 5514,
-    "likes": 41,
-    "avg_views": 394
+    "videos": 15,
+    "views": 6501,
+    "likes": 44,
+    "avg_views": 433
    },
    {
     "game": "weekly_compilation",
@@ -341,14 +346,14 @@
     "subs": 1
    }
   ],
-  "last_48h": 2454
+  "last_48h": 2466
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-05 08:00:02",
-   "done": true,
+   "start": "2026-12-06 08:00:02",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -364,9 +369,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/6/2026 8:00:00 AM",
-   "last": "12/5/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/7/2026 8:00:00 AM",
+   "last": "12/6/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
