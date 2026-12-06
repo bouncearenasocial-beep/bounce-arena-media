@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:05:03-08:00",
+ "updated": "2026-12-06T03:05:02-08:00",
  "youtube": {
   "subs": 83,
   "views": 125840,
@@ -27,7 +27,7 @@
     "title": "Count the Balls \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-05T22:00:15Z",
-    "views": 119,
+    "views": 123,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=j_hEL6PUSgo"
@@ -45,8 +45,8 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1154,
-    "likes": 14,
+    "views": 1170,
+    "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    },
@@ -168,9 +168,9 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4525,
-    "likes": 35,
-    "avg_views": 754
+    "views": 4541,
+    "likes": 36,
+    "avg_views": 757
    },
    {
     "game": "turf_war",
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 15,
-    "views": 6486,
+    "views": 6490,
     "likes": 44,
-    "avg_views": 432
+    "avg_views": 433
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2293
+  "last_48h": 2313
  },
  "social": null,
  "social_age_h": null,
