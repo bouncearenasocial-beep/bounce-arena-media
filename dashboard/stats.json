@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:05:02-08:00",
+ "updated": "2026-12-06T05:05:03-08:00",
  "youtube": {
   "subs": 83,
   "views": 125840,
@@ -9,7 +9,7 @@
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-06T04:00:30Z",
-    "views": 2,
+    "views": 11,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=T13c9P0R6s0"
@@ -18,7 +18,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-06T03:00:22Z",
-    "views": 811,
+    "views": 920,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=uZyZuJsfrZU"
@@ -36,7 +36,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-05T18:00:04Z",
-    "views": 96,
+    "views": 100,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
@@ -45,7 +45,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1170,
+    "views": 1159,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -119,9 +119,9 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13255,
+    "views": 13364,
     "likes": 82,
-    "avg_views": 1020
+    "avg_views": 1028
    },
    {
     "game": "algo_war",
@@ -168,16 +168,16 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4541,
+    "views": 4530,
     "likes": 36,
-    "avg_views": 757
+    "avg_views": 755
    },
    {
     "game": "turf_war",
     "videos": 11,
-    "views": 7089,
+    "views": 7093,
     "likes": 66,
-    "avg_views": 644
+    "avg_views": 645
    },
    {
     "game": "tournament",
@@ -196,7 +196,7 @@
    {
     "game": "brain_teaser",
     "videos": 15,
-    "views": 6490,
+    "views": 6493,
     "likes": 44,
     "avg_views": 433
    },
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2313
+  "last_48h": 2424
  },
  "social": null,
  "social_age_h": null,
@@ -351,8 +351,8 @@
    "failures": 0
   },
   "compilation": {
-   "start": "2026-11-29 05:00:04",
-   "done": true,
+   "start": "2026-12-06 05:00:06",
+   "done": false,
    "failures": 0
   }
  },
@@ -369,8 +369,8 @@
   },
   "Bounce Arena Weekly Compilation": {
    "next": "12/13/2026 4:00:00 AM",
-   "last": "11/29/2026 5:00:00 AM",
-   "result": "0"
+   "last": "12/6/2026 5:00:00 AM",
+   "result": "267009"
   }
  },
  "verified": true,
