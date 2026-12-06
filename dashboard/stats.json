@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:05:02-08:00",
+ "updated": "2026-12-06T07:05:02-08:00",
  "youtube": {
   "subs": 83,
   "views": 125840,
@@ -9,7 +9,7 @@
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-06T04:00:30Z",
-    "views": 12,
+    "views": 11,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=T13c9P0R6s0"
@@ -36,7 +36,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-05T18:00:04Z",
-    "views": 104,
+    "views": 100,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
@@ -45,7 +45,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1170,
+    "views": 1179,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -174,14 +174,14 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4541,
+    "views": 4550,
     "likes": 36,
-    "avg_views": 757
+    "avg_views": 758
    },
    {
     "game": "turf_war",
     "videos": 11,
-    "views": 7097,
+    "views": 7093,
     "likes": 66,
     "avg_views": 645
    },
@@ -341,7 +341,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2450
+  "last_48h": 2454
  },
  "social": null,
  "social_age_h": null,
@@ -469,7 +469,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1539,
+  "yt_views": 299,
   "tt_views": null,
   "ig_views": null
  }
