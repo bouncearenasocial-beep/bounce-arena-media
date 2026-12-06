@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-06T09:05:03-08:00",
+ "updated": "2026-12-06T10:05:02-08:00",
  "youtube": {
   "subs": 83,
   "views": 126983,
-  "videos": 187,
+  "videos": 188,
   "recent": [
+   {
+    "title": "CANNON vs DOUBLESHOT: Who Takes the Whole Board? \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-12-06T18:00:39Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=UEh_8e-5uuU"
+   },
    {
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-06T04:00:30Z",
-    "views": 12,
+    "views": 13,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=T13c9P0R6s0"
@@ -27,7 +36,7 @@
     "title": "Count the Balls \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-05T22:00:15Z",
-    "views": 134,
+    "views": 133,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=j_hEL6PUSgo"
@@ -36,7 +45,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-05T18:00:04Z",
-    "views": 104,
+    "views": 109,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
@@ -45,7 +54,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1186,
+    "views": 1190,
     "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -72,7 +81,7 @@
     "title": "4 Squares, 1 Maze, Rising Lava \ud83d\udd25 Who Wins?",
     "game": "maze_race",
     "published": "2026-12-04T03:00:33Z",
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=6BvN4z6SWx0"
@@ -103,23 +112,9 @@
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=AcWLgrBlNCY"
-   },
-   {
-    "title": "MAZE + DFS vs RICOCHET + DIAMOND \ud83e\udde0 Which Team Wins?",
-    "game": "algo_war",
-    "published": "2026-12-02T22:00:03Z",
-    "views": 963,
-    "likes": 5,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=d-pU9qhl3h0"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-06T18:00:00Z",
-    "game": "turf_war",
-    "title": "CANNON vs DOUBLESHOT: Who Takes the Whole Board? \ud83c\udfa8"
-   },
    {
     "time": "2026-12-06T20:00:00Z",
     "game": "weekly_compilation",
@@ -189,16 +184,16 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4557,
+    "views": 4561,
     "likes": 36,
     "avg_views": 760
    },
    {
     "game": "turf_war",
-    "videos": 11,
-    "views": 7097,
+    "videos": 12,
+    "views": 7103,
     "likes": 66,
-    "avg_views": 645
+    "avg_views": 592
    },
    {
     "game": "tournament",
@@ -210,14 +205,14 @@
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 3169,
+    "views": 3168,
     "likes": 19,
     "avg_views": 528
    },
    {
     "game": "brain_teaser",
     "videos": 15,
-    "views": 6504,
+    "views": 6503,
     "likes": 44,
     "avg_views": 434
    },
@@ -347,7 +342,7 @@
    },
    {
     "date": "2026-12-02",
-    "views": 2112,
+    "views": 2043,
     "subs": 1
    },
    {
@@ -356,7 +351,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2439
+  "last_48h": 2428
  },
  "social": null,
  "social_age_h": null,
