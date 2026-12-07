@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:05:01-08:00",
+ "updated": "2026-12-06T17:05:01-08:00",
  "youtube": {
   "subs": 86,
   "views": 126983,
@@ -9,8 +9,8 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-06T22:00:34Z",
-    "views": 726,
-    "likes": 9,
+    "views": 733,
+    "likes": 11,
     "comments": 1,
     "url": "https://youtube.com/watch?v=HdaENqux9W8"
    },
@@ -72,7 +72,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1197,
+    "views": 1198,
     "likes": 16,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -132,8 +132,8 @@
    {
     "game": "algo_war",
     "videos": 19,
-    "views": 18595,
-    "likes": 207,
+    "views": 18602,
+    "likes": 209,
     "avg_views": 979
    },
    {
@@ -174,9 +174,9 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4568,
+    "views": 4569,
     "likes": 37,
-    "avg_views": 761
+    "avg_views": 762
    },
    {
     "game": "turf_war",
@@ -195,7 +195,7 @@
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 3168,
+    "views": 3169,
     "likes": 19,
     "avg_views": 528
    },
@@ -346,7 +346,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3184
+  "last_48h": 3192
  },
  "social": null,
  "social_age_h": null,
