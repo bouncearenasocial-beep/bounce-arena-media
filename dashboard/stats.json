@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:05:01-08:00",
+ "updated": "2026-12-07T12:05:01-08:00",
  "youtube": {
   "subs": 86,
   "views": 129485,
@@ -214,9 +214,9 @@
    {
     "game": "weekly_compilation",
     "videos": 8,
-    "views": 43,
+    "views": 44,
     "likes": 0,
-    "avg_views": 5
+    "avg_views": 6
    }
   ],
   "daily": [
@@ -344,6 +344,11 @@
     "date": "2026-12-04",
     "views": 1523,
     "subs": 2
+   },
+   {
+    "date": "2026-12-05",
+    "views": 1583,
+    "subs": 1
    }
   ],
   "last_48h": 3534
