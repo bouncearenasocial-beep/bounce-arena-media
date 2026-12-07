@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:05:01-08:00",
+ "updated": "2026-12-06T20:05:01-08:00",
  "youtube": {
   "subs": 86,
   "views": 126983,
@@ -9,8 +9,8 @@
     "title": "Last Ball Standing Wins \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-07T03:00:20Z",
-    "views": 1,
-    "likes": 0,
+    "views": 184,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QyZr_C9b0Vc"
    },
@@ -72,7 +72,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-05T18:00:04Z",
-    "views": 109,
+    "views": 133,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
@@ -147,9 +147,9 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16009,
-    "likes": 174,
-    "avg_views": 889
+    "views": 16192,
+    "likes": 175,
+    "avg_views": 900
    },
    {
     "game": "ball_battle",
@@ -175,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 12,
-    "views": 7286,
+    "views": 7311,
     "likes": 68,
-    "avg_views": 607
+    "avg_views": 609
    },
    {
     "game": "tournament",
@@ -340,7 +340,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2339
+  "last_48h": 2546
  },
  "social": null,
  "social_age_h": null,
