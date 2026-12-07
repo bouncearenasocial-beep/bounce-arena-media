@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T15:05:01-08:00",
+ "updated": "2026-12-06T16:05:01-08:00",
  "youtube": {
-  "subs": 83,
+  "subs": 86,
   "views": 126983,
   "videos": 190,
   "recent": [
@@ -9,16 +9,16 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-06T22:00:34Z",
-    "views": 140,
-    "likes": 2,
-    "comments": 0,
+    "views": 726,
+    "likes": 9,
+    "comments": 1,
     "url": "https://youtube.com/watch?v=HdaENqux9W8"
    },
    {
     "title": "Bounce Arena Weekly #8: 21 Battles, Races & Showdowns \ud83c\udfc6",
     "game": "weekly_compilation",
     "published": "2026-12-06T20:00:34Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=6fCvh49bLSQ"
@@ -55,7 +55,7 @@
     "game": "brain_teaser",
     "published": "2026-12-05T22:00:15Z",
     "views": 135,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=j_hEL6PUSgo"
    },
@@ -63,8 +63,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-05T18:00:04Z",
-    "views": 107,
-    "likes": 0,
+    "views": 109,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
    },
@@ -72,8 +72,8 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1192,
-    "likes": 15,
+    "views": 1197,
+    "likes": 16,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    },
@@ -130,18 +130,18 @@
     "avg_views": 1026
    },
    {
+    "game": "algo_war",
+    "videos": 19,
+    "views": 18595,
+    "likes": 207,
+    "avg_views": 979
+   },
+   {
     "game": "squish_split",
     "videos": 7,
     "views": 6846,
     "likes": 44,
     "avg_views": 978
-   },
-   {
-    "game": "algo_war",
-    "videos": 19,
-    "views": 18008,
-    "likes": 200,
-    "avg_views": 948
    },
    {
     "game": "ring_battle",
@@ -167,23 +167,23 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 11735,
+    "views": 11734,
     "likes": 72,
     "avg_views": 838
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4563,
-    "likes": 36,
-    "avg_views": 760
+    "views": 4568,
+    "likes": 37,
+    "avg_views": 761
    },
    {
     "game": "turf_war",
     "videos": 12,
-    "views": 7205,
-    "likes": 67,
-    "avg_views": 600
+    "views": 7208,
+    "likes": 68,
+    "avg_views": 601
    },
    {
     "game": "tournament",
@@ -203,15 +203,15 @@
     "game": "brain_teaser",
     "videos": 15,
     "views": 6506,
-    "likes": 44,
+    "likes": 45,
     "avg_views": 434
    },
    {
     "game": "weekly_compilation",
     "videos": 9,
-    "views": 40,
+    "views": 41,
     "likes": 0,
-    "avg_views": 4
+    "avg_views": 5
    }
   ],
   "daily": [
@@ -346,7 +346,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2590
+  "last_48h": 3184
  },
  "social": null,
  "social_age_h": null,
@@ -473,7 +473,7 @@
  },
  "problems": [],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 4,
   "yt_views": 1442,
   "tt_views": null,
   "ig_views": null
