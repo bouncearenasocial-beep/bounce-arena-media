@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-08T13:05:02-08:00",
+ "updated": "2026-12-08T14:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129958,
-  "videos": 195,
+  "videos": 196,
   "recent": [
+   {
+    "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
+    "game": "algo_war",
+    "published": "2026-12-08T22:00:03Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=urinzpgWEyw"
+   },
    {
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-08T18:00:05Z",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
@@ -36,7 +45,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 75,
+    "views": 77,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -54,7 +63,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-06T22:00:34Z",
-    "views": 1013,
+    "views": 1014,
     "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=HdaENqux9W8"
@@ -81,7 +90,7 @@
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-06T04:00:30Z",
-    "views": 21,
+    "views": 19,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=T13c9P0R6s0"
@@ -103,23 +112,9 @@
     "likes": 1,
     "comments": 3,
     "url": "https://youtube.com/watch?v=j_hEL6PUSgo"
-   },
-   {
-    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-05T18:00:04Z",
-    "views": 199,
-    "likes": 2,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=znwQbaHYDjM"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-08T22:00:00Z",
-    "game": "algo_war",
-    "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!"
-   },
    {
     "time": "2026-12-09T03:00:00Z",
     "game": "ball_battle",
@@ -135,13 +130,6 @@
     "avg_views": 1036
    },
    {
-    "game": "algo_war",
-    "videos": 19,
-    "views": 18885,
-    "likes": 208,
-    "avg_views": 994
-   },
-   {
     "game": "squish_split",
     "videos": 7,
     "views": 6846,
@@ -154,6 +142,13 @@
     "views": 17071,
     "likes": 181,
     "avg_views": 948
+   },
+   {
+    "game": "algo_war",
+    "videos": 20,
+    "views": 18886,
+    "likes": 208,
+    "avg_views": 944
    },
    {
     "game": "gravity_race",
@@ -172,9 +167,9 @@
    {
     "game": "ring_escape",
     "videos": 5,
-    "views": 4276,
+    "views": 4280,
     "likes": 39,
-    "avg_views": 855
+    "avg_views": 856
    },
    {
     "game": "paint_war",
@@ -193,7 +188,7 @@
    {
     "game": "turf_war",
     "videos": 14,
-    "views": 7644,
+    "views": 7647,
     "likes": 70,
     "avg_views": 546
    },
@@ -351,7 +346,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 2249
+  "last_48h": 1239
  },
  "social": null,
  "social_age_h": null,
