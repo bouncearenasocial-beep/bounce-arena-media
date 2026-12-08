@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:05:02-08:00",
+ "updated": "2026-12-07T20:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129485,
@@ -9,8 +9,8 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-08T03:00:39Z",
-    "views": 0,
-    "likes": 0,
+    "views": 23,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
    },
@@ -18,7 +18,7 @@
     "title": "Find All the Differences \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-07T22:00:11Z",
-    "views": 8,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Qbb_J04Tu-Q"
@@ -108,7 +108,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1229,
+    "views": 1236,
     "likes": 18,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -161,16 +161,16 @@
    {
     "game": "paint_war",
     "videos": 15,
-    "views": 11735,
-    "likes": 72,
-    "avg_views": 782
+    "views": 11758,
+    "likes": 73,
+    "avg_views": 784
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4600,
+    "views": 4607,
     "likes": 39,
-    "avg_views": 767
+    "avg_views": 768
    },
    {
     "game": "tournament",
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 16,
-    "views": 6619,
+    "views": 6635,
     "likes": 45,
-    "avg_views": 414
+    "avg_views": 415
    },
    {
     "game": "weekly_compilation",
@@ -340,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2352
+  "last_48h": 2372
  },
  "social": null,
  "social_age_h": null,
@@ -468,7 +468,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 2502,
+  "yt_views": 2364,
   "tt_views": null,
   "ig_views": null
  }
