@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:05:02-08:00",
+ "updated": "2026-12-08T05:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129664,
@@ -27,7 +27,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 56,
+    "views": 59,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -36,7 +36,7 @@
     "title": "Last Ball Standing Wins \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-07T03:00:20Z",
-    "views": 1058,
+    "views": 1062,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QyZr_C9b0Vc"
@@ -140,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 17067,
+    "views": 17071,
     "likes": 181,
     "avg_views": 948
    },
@@ -182,7 +182,7 @@
    {
     "game": "turf_war",
     "videos": 13,
-    "views": 7605,
+    "views": 7608,
     "likes": 70,
     "avg_views": 585
    },
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2548
+  "last_48h": 2555
  },
  "social": null,
  "social_age_h": null,
