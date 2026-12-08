@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:05:01-08:00",
+ "updated": "2026-12-07T16:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129485,
@@ -54,7 +54,7 @@
     "title": "CANNON vs DOUBLESHOT: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-06T18:00:39Z",
-    "views": 299,
+    "views": 300,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=UEh_8e-5uuU"
@@ -72,7 +72,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-06T03:00:22Z",
-    "views": 1023,
+    "views": 1024,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=uZyZuJsfrZU"
@@ -81,7 +81,7 @@
     "title": "Count the Balls \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-05T22:00:15Z",
-    "views": 231,
+    "views": 238,
     "likes": 1,
     "comments": 3,
     "url": "https://youtube.com/watch?v=j_hEL6PUSgo"
@@ -99,8 +99,8 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1223,
-    "likes": 17,
+    "views": 1229,
+    "likes": 18,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    },
@@ -125,7 +125,7 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 12911,
+    "views": 12912,
     "likes": 82,
     "avg_views": 1076
    },
@@ -174,9 +174,9 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4594,
-    "likes": 38,
-    "avg_views": 766
+    "views": 4600,
+    "likes": 39,
+    "avg_views": 767
    },
    {
     "game": "tournament",
@@ -188,7 +188,7 @@
    {
     "game": "turf_war",
     "videos": 13,
-    "views": 7506,
+    "views": 7507,
     "likes": 70,
     "avg_views": 577
    },
@@ -202,9 +202,9 @@
    {
     "game": "brain_teaser",
     "videos": 16,
-    "views": 6612,
+    "views": 6619,
     "likes": 45,
-    "avg_views": 413
+    "avg_views": 414
    },
    {
     "game": "weekly_compilation",
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3346
+  "last_48h": 3348
  },
  "social": null,
  "social_age_h": null,
@@ -473,7 +473,7 @@
  },
  "problems": [],
  "delta_24h": {
-  "yt_subs": 3,
+  "yt_subs": 0,
   "yt_views": 2502,
   "tt_views": null,
   "ig_views": null
