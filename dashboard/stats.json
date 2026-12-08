@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:05:02-08:00",
+ "updated": "2026-12-08T08:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129664,
@@ -9,7 +9,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-08T03:00:39Z",
-    "views": 37,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
@@ -18,7 +18,7 @@
     "title": "Find All the Differences \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-07T22:00:11Z",
-    "views": 31,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Qbb_J04Tu-Q"
@@ -27,7 +27,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 59,
+    "views": 70,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -45,7 +45,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-06T22:00:34Z",
-    "views": 1012,
+    "views": 1013,
     "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=HdaENqux9W8"
@@ -108,25 +108,31 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1248,
-    "likes": 19,
+    "views": 1263,
+    "likes": 20,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-08T18:00:00Z",
+    "game": "other",
+    "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
-    "videos": 12,
-    "views": 12916,
-    "likes": 83,
-    "avg_views": 1076
+    "videos": 13,
+    "views": 13472,
+    "likes": 85,
+    "avg_views": 1036
    },
    {
     "game": "algo_war",
     "videos": 19,
-    "views": 18884,
+    "views": 18885,
     "likes": 208,
     "avg_views": 994
    },
@@ -161,30 +167,30 @@
    {
     "game": "paint_war",
     "videos": 15,
-    "views": 11772,
+    "views": 11784,
     "likes": 72,
-    "avg_views": 785
+    "avg_views": 786
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4619,
-    "likes": 40,
-    "avg_views": 770
+    "views": 4634,
+    "likes": 41,
+    "avg_views": 772
    },
    {
     "game": "tournament",
-    "videos": 42,
-    "views": 24704,
+    "videos": 41,
+    "views": 24575,
     "likes": 210,
-    "avg_views": 588
+    "avg_views": 599
    },
    {
     "game": "turf_war",
     "videos": 13,
-    "views": 7611,
+    "views": 7622,
     "likes": 70,
-    "avg_views": 585
+    "avg_views": 586
    },
    {
     "game": "maze_race",
@@ -196,9 +202,9 @@
    {
     "game": "brain_teaser",
     "videos": 16,
-    "views": 6642,
+    "views": 6649,
     "likes": 45,
-    "avg_views": 415
+    "avg_views": 416
    },
    {
     "game": "weekly_compilation",
@@ -335,14 +341,14 @@
     "subs": 1
    }
   ],
-  "last_48h": 2558
+  "last_48h": 2589
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-07 08:00:01",
-   "done": true,
+   "start": "2026-12-08 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -358,9 +364,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/8/2026 8:00:00 AM",
-   "last": "12/7/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/9/2026 8:00:00 AM",
+   "last": "12/8/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
