@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-08T09:05:02-08:00",
+ "updated": "2026-12-08T10:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129664,
-  "videos": 194,
+  "videos": 195,
   "recent": [
+   {
+    "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-12-08T18:00:05Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=jqe08h1OS6k"
+   },
    {
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
@@ -103,23 +112,9 @@
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=znwQbaHYDjM"
-   },
-   {
-    "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
-    "game": "ring_escape",
-    "published": "2026-12-05T03:00:27Z",
-    "views": 1263,
-    "likes": 20,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-08T18:00:00Z",
-    "game": "turf_war",
-    "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8"
-   },
    {
     "time": "2026-12-08T22:00:00Z",
     "game": "algo_war",
@@ -197,10 +192,10 @@
    },
    {
     "game": "turf_war",
-    "videos": 13,
+    "videos": 14,
     "views": 7622,
     "likes": 70,
-    "avg_views": 586
+    "avg_views": 544
    },
    {
     "game": "maze_race",
@@ -351,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2589
+  "last_48h": 2237
  },
  "social": null,
  "social_age_h": null,
