@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T21:05:02-08:00",
+ "updated": "2026-12-07T22:05:02-08:00",
  "youtube": {
   "subs": 86,
-  "views": 129485,
+  "views": 129664,
   "videos": 194,
   "recent": [
    {
@@ -27,7 +27,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 31,
+    "views": 33,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -45,7 +45,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-06T22:00:34Z",
-    "views": 1006,
+    "views": 1012,
     "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=HdaENqux9W8"
@@ -63,7 +63,7 @@
     "title": "CANNON vs DOUBLESHOT: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-06T18:00:39Z",
-    "views": 310,
+    "views": 308,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=UEh_8e-5uuU"
@@ -108,7 +108,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-05T03:00:27Z",
-    "views": 1236,
+    "views": 1233,
     "likes": 18,
     "comments": 0,
     "url": "https://youtube.com/watch?v=RYHmJuACY4Q"
@@ -126,7 +126,7 @@
    {
     "game": "algo_war",
     "videos": 19,
-    "views": 18878,
+    "views": 18884,
     "likes": 208,
     "avg_views": 994
    },
@@ -168,9 +168,9 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4607,
+    "views": 4604,
     "likes": 39,
-    "avg_views": 768
+    "avg_views": 767
    },
    {
     "game": "tournament",
@@ -340,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2381
+  "last_48h": 2387
  },
  "social": null,
  "social_age_h": null,
@@ -468,7 +468,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 2364,
+  "yt_views": 2543,
   "tt_views": null,
   "ig_views": null
  }
