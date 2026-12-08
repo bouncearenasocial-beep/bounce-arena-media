@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:05:02-08:00",
+ "updated": "2026-12-08T15:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129958,
@@ -9,8 +9,8 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-08T22:00:03Z",
-    "views": 0,
-    "likes": 0,
+    "views": 51,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=urinzpgWEyw"
    },
@@ -45,7 +45,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 77,
+    "views": 79,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -54,7 +54,7 @@
     "title": "Last Ball Standing Wins \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-07T03:00:20Z",
-    "views": 1062,
+    "views": 1063,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QyZr_C9b0Vc"
@@ -63,7 +63,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-06T22:00:34Z",
-    "views": 1014,
+    "views": 1022,
     "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=HdaENqux9W8"
@@ -90,7 +90,7 @@
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-06T04:00:30Z",
-    "views": 19,
+    "views": 21,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=T13c9P0R6s0"
@@ -99,7 +99,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-06T03:00:22Z",
-    "views": 1030,
+    "views": 1031,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=uZyZuJsfrZU"
@@ -125,9 +125,9 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13474,
+    "views": 13475,
     "likes": 85,
-    "avg_views": 1036
+    "avg_views": 1037
    },
    {
     "game": "squish_split",
@@ -139,16 +139,16 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 17071,
+    "views": 17072,
     "likes": 181,
     "avg_views": 948
    },
    {
     "game": "algo_war",
     "videos": 20,
-    "views": 18886,
-    "likes": 208,
-    "avg_views": 944
+    "views": 18945,
+    "likes": 211,
+    "avg_views": 947
    },
    {
     "game": "gravity_race",
@@ -188,7 +188,7 @@
    {
     "game": "turf_war",
     "videos": 14,
-    "views": 7647,
+    "views": 7649,
     "likes": 70,
     "avg_views": 546
    },
@@ -346,7 +346,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 1239
+  "last_48h": 1293
  },
  "social": null,
  "social_age_h": null,
