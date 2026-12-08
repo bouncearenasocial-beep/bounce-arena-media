@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:05:02-08:00",
+ "updated": "2026-12-08T09:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129664,
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-12-08T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8"
+   },
+   {
+    "time": "2026-12-08T22:00:00Z",
+    "game": "algo_war",
+    "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!"
+   },
+   {
+    "time": "2026-12-09T03:00:00Z",
+    "game": "ball_battle",
+    "title": "SWORD or THUNDER? \u2694\ufe0f"
    }
   ],
   "by_game": [
@@ -165,6 +175,13 @@
     "avg_views": 859
    },
    {
+    "game": "ring_escape",
+    "videos": 5,
+    "views": 4276,
+    "likes": 39,
+    "avg_views": 855
+   },
+   {
     "game": "paint_war",
     "videos": 15,
     "views": 11784,
@@ -172,18 +189,11 @@
     "avg_views": 786
    },
    {
-    "game": "ring_escape",
-    "videos": 6,
-    "views": 4634,
-    "likes": 41,
-    "avg_views": 772
-   },
-   {
     "game": "tournament",
-    "videos": 41,
-    "views": 24575,
+    "videos": 42,
+    "views": 24704,
     "likes": 210,
-    "avg_views": 599
+    "avg_views": 588
    },
    {
     "game": "turf_war",
@@ -208,10 +218,10 @@
    },
    {
     "game": "weekly_compilation",
-    "videos": 8,
-    "views": 45,
+    "videos": 9,
+    "views": 49,
     "likes": 0,
-    "avg_views": 6
+    "avg_views": 5
    }
   ],
   "daily": [
@@ -348,7 +358,7 @@
  "runs": {
   "daily": {
    "start": "2026-12-08 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -366,7 +376,7 @@
   "Bounce Arena Daily": {
    "next": "12/9/2026 8:00:00 AM",
    "last": "12/8/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
@@ -469,7 +479,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 2543,
+  "yt_views": 179,
   "tt_views": null,
   "ig_views": null
  }
