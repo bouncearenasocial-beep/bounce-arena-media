@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:05:02-08:00",
+ "updated": "2026-12-08T17:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129958,
@@ -18,7 +18,7 @@
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-08T18:00:05Z",
-    "views": 2,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
@@ -45,7 +45,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 79,
+    "views": 80,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -188,9 +188,9 @@
    {
     "game": "turf_war",
     "videos": 14,
-    "views": 7649,
+    "views": 7656,
     "likes": 70,
-    "avg_views": 546
+    "avg_views": 547
    },
    {
     "game": "maze_race",
@@ -346,7 +346,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 1330
+  "last_48h": 1337
  },
  "social": null,
  "social_age_h": null,
