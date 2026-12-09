@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:05:02-08:00",
+ "updated": "2026-12-09T02:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 130092,
@@ -9,8 +9,8 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 52,
-    "likes": 0,
+    "views": 59,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
    },
@@ -18,7 +18,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-08T22:00:03Z",
-    "views": 107,
+    "views": 115,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=urinzpgWEyw"
@@ -36,7 +36,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-08T03:00:39Z",
-    "views": 76,
+    "views": 78,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
@@ -45,7 +45,7 @@
     "title": "Find All the Differences \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-07T22:00:11Z",
-    "views": 40,
+    "views": 41,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Qbb_J04Tu-Q"
@@ -133,9 +133,9 @@
    {
     "game": "algo_war",
     "videos": 20,
-    "views": 19003,
+    "views": 19011,
     "likes": 210,
-    "avg_views": 950
+    "avg_views": 951
    },
    {
     "game": "ring_battle",
@@ -161,16 +161,16 @@
    {
     "game": "ball_battle",
     "videos": 15,
-    "views": 12072,
-    "likes": 118,
+    "views": 12079,
+    "likes": 119,
     "avg_views": 805
    },
    {
     "game": "paint_war",
     "videos": 15,
-    "views": 11811,
+    "views": 11813,
     "likes": 72,
-    "avg_views": 787
+    "avg_views": 788
    },
    {
     "game": "tournament",
@@ -196,7 +196,7 @@
    {
     "game": "brain_teaser",
     "videos": 16,
-    "views": 6651,
+    "views": 6652,
     "likes": 45,
     "avg_views": 416
    },
@@ -335,7 +335,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 381
+  "last_48h": 399
  },
  "social": null,
  "social_age_h": null,
