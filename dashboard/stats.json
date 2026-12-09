@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:05:02-08:00",
+ "updated": "2026-12-09T12:05:03-08:00",
  "youtube": {
   "subs": 87,
   "views": 130269,
@@ -344,6 +344,11 @@
     "date": "2026-12-06",
     "views": 2566,
     "subs": 3
+   },
+   {
+    "date": "2026-12-07",
+    "views": 525,
+    "subs": 0
    }
   ],
   "last_48h": 390
@@ -474,7 +479,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 605,
+  "yt_views": 311,
   "tt_views": null,
   "ig_views": null
  }
