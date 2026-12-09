@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:05:02-08:00",
+ "updated": "2026-12-08T21:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 129958,
@@ -27,7 +27,7 @@
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-08T18:00:05Z",
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
@@ -54,7 +54,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 80,
+    "views": 87,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -63,7 +63,7 @@
     "title": "Last Ball Standing Wins \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-07T03:00:20Z",
-    "views": 1063,
+    "views": 1065,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QyZr_C9b0Vc"
@@ -72,7 +72,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-06T22:00:34Z",
-    "views": 1022,
+    "views": 1023,
     "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=HdaENqux9W8"
@@ -133,16 +133,16 @@
    {
     "game": "algo_war",
     "videos": 20,
-    "views": 18999,
+    "views": 19000,
     "likes": 210,
     "avg_views": 950
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 17072,
+    "views": 17074,
     "likes": 181,
-    "avg_views": 948
+    "avg_views": 949
    },
    {
     "game": "gravity_race",
@@ -182,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 14,
-    "views": 7656,
+    "views": 7665,
     "likes": 70,
-    "avg_views": 547
+    "avg_views": 548
    },
    {
     "game": "maze_race",
@@ -340,7 +340,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 314
+  "last_48h": 323
  },
  "social": null,
  "social_age_h": null,
