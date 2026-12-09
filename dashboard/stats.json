@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:05:03-08:00",
+ "updated": "2026-12-09T13:05:02-08:00",
  "youtube": {
   "subs": 87,
   "views": 130269,
@@ -9,7 +9,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -18,7 +18,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 80,
+    "views": 78,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -27,7 +27,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-08T22:00:03Z",
-    "views": 139,
+    "views": 145,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=urinzpgWEyw"
@@ -45,7 +45,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-08T03:00:39Z",
-    "views": 100,
+    "views": 105,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
@@ -144,7 +144,7 @@
    {
     "game": "algo_war",
     "videos": 20,
-    "views": 19040,
+    "views": 19046,
     "likes": 211,
     "avg_views": 952
    },
@@ -165,14 +165,14 @@
    {
     "game": "ball_battle",
     "videos": 15,
-    "views": 12100,
+    "views": 12098,
     "likes": 119,
     "avg_views": 807
    },
    {
     "game": "paint_war",
     "videos": 15,
-    "views": 11835,
+    "views": 11840,
     "likes": 72,
     "avg_views": 789
    },
@@ -200,7 +200,7 @@
    {
     "game": "turf_war",
     "videos": 15,
-    "views": 7686,
+    "views": 7687,
     "likes": 70,
     "avg_views": 512
    },
@@ -337,7 +337,7 @@
    },
    {
     "date": "2026-12-05",
-    "views": 1583,
+    "views": 1536,
     "subs": 1
    },
    {
@@ -351,7 +351,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 390
+  "last_48h": 400
  },
  "social": null,
  "social_age_h": null,
