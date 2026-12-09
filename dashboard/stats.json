@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-09T13:05:02-08:00",
+ "updated": "2026-12-09T14:05:02-08:00",
  "youtube": {
   "subs": 87,
   "views": 130269,
-  "videos": 198,
+  "videos": 199,
   "recent": [
+   {
+    "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
+    "game": "brain_teaser",
+    "published": "2026-12-09T22:00:31Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
+   },
    {
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
@@ -27,7 +36,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-08T22:00:03Z",
-    "views": 145,
+    "views": 152,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=urinzpgWEyw"
@@ -36,7 +45,7 @@
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-08T18:00:05Z",
-    "views": 25,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
@@ -45,7 +54,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-08T03:00:39Z",
-    "views": 105,
+    "views": 110,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
@@ -54,7 +63,7 @@
     "title": "Find All the Differences \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-07T22:00:11Z",
-    "views": 46,
+    "views": 47,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Qbb_J04Tu-Q"
@@ -103,23 +112,9 @@
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=UEh_8e-5uuU"
-   },
-   {
-    "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
-    "game": "other",
-    "published": "2026-12-06T04:00:30Z",
-    "views": 21,
-    "likes": 1,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=T13c9P0R6s0"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-09T22:00:00Z",
-    "game": "brain_teaser",
-    "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40"
-   },
    {
     "time": "2026-12-10T03:00:00Z",
     "game": "ring_battle",
@@ -144,9 +139,9 @@
    {
     "game": "algo_war",
     "videos": 20,
-    "views": 19046,
+    "views": 19053,
     "likes": 211,
-    "avg_views": 952
+    "avg_views": 953
    },
    {
     "game": "ring_battle",
@@ -172,9 +167,9 @@
    {
     "game": "paint_war",
     "videos": 15,
-    "views": 11840,
+    "views": 11845,
     "likes": 72,
-    "avg_views": 789
+    "avg_views": 790
    },
    {
     "game": "ring_escape",
@@ -200,16 +195,16 @@
    {
     "game": "turf_war",
     "videos": 15,
-    "views": 7687,
+    "views": 7691,
     "likes": 70,
-    "avg_views": 512
+    "avg_views": 513
    },
    {
     "game": "brain_teaser",
-    "videos": 16,
-    "views": 6657,
+    "videos": 17,
+    "views": 6658,
     "likes": 45,
-    "avg_views": 416
+    "avg_views": 392
    },
    {
     "game": "weekly_compilation",
@@ -351,7 +346,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 400
+  "last_48h": 370
  },
  "social": null,
  "social_age_h": null,
