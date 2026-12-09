@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:05:02-08:00",
+ "updated": "2026-12-09T09:05:02-08:00",
  "youtube": {
   "subs": 87,
   "views": 130092,
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-12-09T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!"
+   },
+   {
+    "time": "2026-12-09T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40"
+   },
+   {
+    "time": "2026-12-10T03:00:00Z",
+    "game": "ring_battle",
+    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6"
    }
   ],
   "by_game": [
@@ -348,7 +358,7 @@
  "runs": {
   "daily": {
    "start": "2026-12-09 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -366,7 +376,7 @@
   "Bounce Arena Daily": {
    "next": "12/10/2026 8:00:00 AM",
    "last": "12/9/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
