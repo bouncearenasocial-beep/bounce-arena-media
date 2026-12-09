@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:05:02-08:00",
+ "updated": "2026-12-09T01:05:02-08:00",
  "youtube": {
   "subs": 86,
   "views": 130092,
@@ -9,7 +9,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 21,
+    "views": 52,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -27,7 +27,7 @@
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-08T18:00:05Z",
-    "views": 15,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
@@ -54,7 +54,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 87,
+    "views": 88,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -63,7 +63,7 @@
     "title": "Last Ball Standing Wins \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-07T03:00:20Z",
-    "views": 1065,
+    "views": 1067,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QyZr_C9b0Vc"
@@ -140,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 17074,
+    "views": 17076,
     "likes": 181,
     "avg_views": 949
    },
@@ -161,9 +161,9 @@
    {
     "game": "ball_battle",
     "videos": 15,
-    "views": 12041,
+    "views": 12072,
     "likes": 118,
-    "avg_views": 803
+    "avg_views": 805
    },
    {
     "game": "paint_war",
@@ -182,7 +182,7 @@
    {
     "game": "turf_war",
     "videos": 14,
-    "views": 7670,
+    "views": 7674,
     "likes": 70,
     "avg_views": 548
    },
@@ -335,7 +335,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 346
+  "last_48h": 381
  },
  "social": null,
  "social_age_h": null,
