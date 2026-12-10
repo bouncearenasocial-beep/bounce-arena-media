@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:05:02-08:00",
+ "updated": "2026-12-10T09:05:02-08:00",
  "youtube": {
   "subs": 88,
   "views": 130443,
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-12-10T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!"
+   },
+   {
+    "time": "2026-12-10T22:00:00Z",
+    "game": "algo_war",
+    "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?"
+   },
+   {
+    "time": "2026-12-11T03:00:00Z",
+    "game": "glass_break",
+    "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5"
    }
   ],
   "by_game": [
@@ -158,25 +168,25 @@
     "avg_views": 910
    },
    {
-    "game": "ball_battle",
-    "videos": 15,
-    "views": 12152,
-    "likes": 119,
-    "avg_views": 810
-   },
-   {
-    "game": "paint_war",
-    "videos": 15,
-    "views": 11853,
-    "likes": 72,
-    "avg_views": 790
-   },
-   {
     "game": "ring_escape",
     "videos": 6,
     "views": 4658,
     "likes": 42,
     "avg_views": 776
+   },
+   {
+    "game": "ball_battle",
+    "videos": 14,
+    "views": 10795,
+    "likes": 94,
+    "avg_views": 771
+   },
+   {
+    "game": "paint_war",
+    "videos": 14,
+    "views": 10666,
+    "likes": 55,
+    "avg_views": 762
    },
    {
     "game": "tournament",
@@ -348,7 +358,7 @@
  "runs": {
   "daily": {
    "start": "2026-12-10 08:00:02",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -366,7 +376,7 @@
   "Bounce Arena Daily": {
    "next": "12/11/2026 8:00:00 AM",
    "last": "12/10/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
