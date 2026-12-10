@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:05:02-08:00",
+ "updated": "2026-12-10T13:05:02-08:00",
  "youtube": {
   "subs": 88,
   "views": 131709,
@@ -9,8 +9,8 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 1,
-    "likes": 0,
+    "views": 56,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
    },
@@ -27,7 +27,7 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 207,
+    "views": 216,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
@@ -36,7 +36,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 53,
+    "views": 61,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -200,16 +200,16 @@
    {
     "game": "turf_war",
     "videos": 16,
-    "views": 7832,
-    "likes": 71,
-    "avg_views": 490
+    "views": 7895,
+    "likes": 74,
+    "avg_views": 493
    },
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6868,
+    "views": 6877,
     "likes": 47,
-    "avg_views": 404
+    "avg_views": 405
    },
    {
     "game": "weekly_compilation",
@@ -351,7 +351,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1724
+  "last_48h": 1796
  },
  "social": null,
  "social_age_h": null,
