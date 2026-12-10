@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-09T18:05:02-08:00",
+ "updated": "2026-12-09T19:05:02-08:00",
  "youtube": {
   "subs": 87,
   "views": 130269,
-  "videos": 199,
+  "videos": 200,
   "recent": [
+   {
+    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
+    "game": "ring_battle",
+    "published": "2026-12-10T03:00:03Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
+   },
    {
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
@@ -18,7 +27,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 3,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -27,7 +36,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 82,
+    "views": 91,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -45,8 +54,8 @@
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-08T18:00:05Z",
-    "views": 30,
-    "likes": 1,
+    "views": 44,
+    "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
    },
@@ -54,7 +63,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-08T03:00:39Z",
-    "views": 110,
+    "views": 114,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
@@ -103,24 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=6fCvh49bLSQ"
-   },
-   {
-    "title": "CANNON vs DOUBLESHOT: Who Takes the Whole Board? \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-06T18:00:39Z",
-    "views": 369,
-    "likes": 2,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=UEh_8e-5uuU"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-10T03:00:00Z",
-    "game": "ring_battle",
-    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
@@ -144,13 +138,6 @@
     "avg_views": 954
    },
    {
-    "game": "ring_battle",
-    "videos": 18,
-    "views": 17078,
-    "likes": 181,
-    "avg_views": 949
-   },
-   {
     "game": "gravity_race",
     "videos": 2,
     "views": 1821,
@@ -158,16 +145,23 @@
     "avg_views": 910
    },
    {
+    "game": "ring_battle",
+    "videos": 19,
+    "views": 17079,
+    "likes": 181,
+    "avg_views": 899
+   },
+   {
     "game": "ball_battle",
     "videos": 15,
-    "views": 12102,
+    "views": 12111,
     "likes": 119,
     "avg_views": 807
    },
    {
     "game": "paint_war",
     "videos": 15,
-    "views": 11845,
+    "views": 11849,
     "likes": 72,
     "avg_views": 790
    },
@@ -195,9 +189,9 @@
    {
     "game": "turf_war",
     "videos": 15,
-    "views": 7694,
-    "likes": 71,
-    "avg_views": 513
+    "views": 7713,
+    "likes": 70,
+    "avg_views": 514
    },
    {
     "game": "brain_teaser",
@@ -346,7 +340,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 405
+  "last_48h": 324
  },
  "social": null,
  "social_age_h": null,
