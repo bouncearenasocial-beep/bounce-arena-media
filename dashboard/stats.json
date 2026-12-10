@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-10T13:05:02-08:00",
+ "updated": "2026-12-10T14:05:02-08:00",
  "youtube": {
   "subs": 88,
   "views": 131709,
-  "videos": 201,
+  "videos": 202,
   "recent": [
+   {
+    "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
+    "game": "algo_war",
+    "published": "2026-12-10T22:00:27Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=D9MWui1koOk"
+   },
    {
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 56,
-    "likes": 3,
+    "views": 77,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
    },
@@ -81,7 +90,7 @@
     "title": "Find All the Differences \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-07T22:00:11Z",
-    "views": 47,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Qbb_J04Tu-Q"
@@ -103,23 +112,9 @@
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QyZr_C9b0Vc"
-   },
-   {
-    "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
-    "game": "algo_war",
-    "published": "2026-12-06T22:00:34Z",
-    "views": 1029,
-    "likes": 11,
-    "comments": 1,
-    "url": "https://youtube.com/watch?v=HdaENqux9W8"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-10T22:00:00Z",
-    "game": "algo_war",
-    "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?"
-   },
    {
     "time": "2026-12-11T03:00:00Z",
     "game": "glass_break",
@@ -142,18 +137,18 @@
     "avg_views": 978
    },
    {
-    "game": "algo_war",
-    "videos": 20,
-    "views": 19193,
-    "likes": 212,
-    "avg_views": 960
-   },
-   {
     "game": "ring_battle",
     "videos": 19,
     "views": 18117,
     "likes": 188,
     "avg_views": 954
+   },
+   {
+    "game": "algo_war",
+    "videos": 21,
+    "views": 19193,
+    "likes": 212,
+    "avg_views": 914
    },
    {
     "game": "gravity_race",
@@ -200,14 +195,14 @@
    {
     "game": "turf_war",
     "videos": 16,
-    "views": 7895,
-    "likes": 74,
-    "avg_views": 493
+    "views": 7916,
+    "likes": 73,
+    "avg_views": 495
    },
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6877,
+    "views": 6879,
     "likes": 47,
     "avg_views": 405
    },
@@ -351,7 +346,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1796
+  "last_48h": 1530
  },
  "social": null,
  "social_age_h": null,
