@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:05:02-08:00",
+ "updated": "2026-12-10T03:05:02-08:00",
  "youtube": {
   "subs": 87,
   "views": 130443,
@@ -9,7 +9,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 975,
+    "views": 997,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -18,7 +18,7 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 52,
+    "views": 81,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
@@ -27,7 +27,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 17,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -36,7 +36,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 105,
+    "views": 111,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -140,9 +140,9 @@
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 18055,
+    "views": 18077,
     "likes": 188,
-    "avg_views": 950
+    "avg_views": 951
    },
    {
     "game": "gravity_race",
@@ -154,9 +154,9 @@
    {
     "game": "ball_battle",
     "videos": 15,
-    "views": 12125,
+    "views": 12131,
     "likes": 119,
-    "avg_views": 808
+    "avg_views": 809
    },
    {
     "game": "paint_war",
@@ -189,16 +189,16 @@
    {
     "game": "turf_war",
     "videos": 15,
-    "views": 7747,
+    "views": 7754,
     "likes": 70,
-    "avg_views": 516
+    "avg_views": 517
    },
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6712,
+    "views": 6741,
     "likes": 46,
-    "avg_views": 395
+    "avg_views": 397
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1415
+  "last_48h": 1479
  },
  "social": null,
  "social_age_h": null,
