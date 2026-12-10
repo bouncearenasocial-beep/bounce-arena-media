@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:05:02-08:00",
+ "updated": "2026-12-10T06:05:02-08:00",
  "youtube": {
   "subs": 87,
   "views": 130443,
@@ -9,7 +9,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 996,
+    "views": 997,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -18,8 +18,8 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 99,
-    "likes": 2,
+    "views": 81,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
    },
@@ -36,7 +36,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 108,
+    "views": 111,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -45,7 +45,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-08T22:00:03Z",
-    "views": 227,
+    "views": 228,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=urinzpgWEyw"
@@ -54,7 +54,7 @@
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-08T18:00:05Z",
-    "views": 67,
+    "views": 70,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
@@ -90,7 +90,7 @@
     "title": "Last Ball Standing Wins \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-07T03:00:20Z",
-    "views": 1075,
+    "views": 1077,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QyZr_C9b0Vc"
@@ -133,14 +133,14 @@
    {
     "game": "algo_war",
     "videos": 20,
-    "views": 19132,
+    "views": 19133,
     "likes": 211,
     "avg_views": 957
    },
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 18080,
+    "views": 18083,
     "likes": 188,
     "avg_views": 952
    },
@@ -154,7 +154,7 @@
    {
     "game": "ball_battle",
     "videos": 15,
-    "views": 12128,
+    "views": 12132,
     "likes": 119,
     "avg_views": 809
    },
@@ -189,16 +189,16 @@
    {
     "game": "turf_war",
     "videos": 15,
-    "views": 7763,
+    "views": 7767,
     "likes": 71,
     "avg_views": 518
    },
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6759,
-    "likes": 47,
-    "avg_views": 398
+    "views": 6742,
+    "likes": 46,
+    "avg_views": 397
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1521
+  "last_48h": 1511
  },
  "social": null,
  "social_age_h": null,
