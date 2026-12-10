@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:05:02-08:00",
+ "updated": "2026-12-10T11:05:03-08:00",
  "youtube": {
   "subs": 88,
   "views": 131709,
@@ -9,7 +9,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -18,7 +18,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1015,
+    "views": 1023,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -45,7 +45,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 131,
+    "views": 153,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -54,7 +54,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-08T22:00:03Z",
-    "views": 256,
+    "views": 284,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=urinzpgWEyw"
@@ -144,14 +144,14 @@
    {
     "game": "algo_war",
     "videos": 20,
-    "views": 19162,
+    "views": 19190,
     "likes": 211,
-    "avg_views": 958
+    "avg_views": 960
    },
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 18101,
+    "views": 18109,
     "likes": 188,
     "avg_views": 953
    },
@@ -172,9 +172,9 @@
    {
     "game": "ball_battle",
     "videos": 14,
-    "views": 10795,
+    "views": 10817,
     "likes": 94,
-    "avg_views": 771
+    "avg_views": 773
    },
    {
     "game": "paint_war",
@@ -200,7 +200,7 @@
    {
     "game": "turf_war",
     "videos": 16,
-    "views": 7817,
+    "views": 7818,
     "likes": 71,
     "avg_views": 489
    },
@@ -346,7 +346,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1662
+  "last_48h": 1721
  },
  "social": null,
  "social_age_h": null,
