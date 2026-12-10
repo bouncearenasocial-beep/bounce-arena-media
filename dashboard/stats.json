@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:05:02-08:00",
+ "updated": "2026-12-09T21:05:02-08:00",
  "youtube": {
   "subs": 87,
   "views": 130269,
@@ -9,8 +9,8 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 244,
-    "likes": 2,
+    "views": 712,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
    },
@@ -18,7 +18,7 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 9,
+    "views": 22,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
@@ -140,9 +140,9 @@
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 17322,
-    "likes": 183,
-    "avg_views": 912
+    "views": 17790,
+    "likes": 188,
+    "avg_views": 936
    },
    {
     "game": "gravity_race",
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6667,
+    "views": 6680,
     "likes": 46,
-    "avg_views": 392
+    "avg_views": 393
    },
    {
     "game": "weekly_compilation",
@@ -340,7 +340,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 567
+  "last_48h": 1048
  },
  "social": null,
  "social_age_h": null,
