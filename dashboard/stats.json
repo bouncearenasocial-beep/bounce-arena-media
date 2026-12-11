@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:05:02-08:00",
+ "updated": "2026-12-11T11:05:02-08:00",
  "youtube": {
   "subs": 88,
   "views": 133558,
@@ -9,7 +9,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -18,7 +18,7 @@
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 904,
+    "views": 927,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
@@ -27,8 +27,8 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 695,
-    "likes": 3,
+    "views": 776,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
    },
@@ -45,7 +45,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1042,
+    "views": 1043,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -54,7 +54,7 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 244,
+    "views": 247,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
@@ -72,7 +72,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 180,
+    "views": 181,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -90,7 +90,7 @@
     "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-08T18:00:05Z",
-    "views": 110,
+    "views": 111,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
@@ -137,9 +137,9 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13229,
+    "views": 13252,
     "likes": 82,
-    "avg_views": 1018
+    "avg_views": 1019
    },
    {
     "game": "squish_split",
@@ -151,21 +151,21 @@
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 19907,
-    "likes": 216,
-    "avg_views": 948
+    "views": 19988,
+    "likes": 217,
+    "avg_views": 952
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16901,
+    "views": 16902,
     "likes": 160,
     "avg_views": 939
    },
    {
     "game": "ball_battle",
     "videos": 15,
-    "views": 11913,
+    "views": 11914,
     "likes": 104,
     "avg_views": 794
    },
@@ -200,14 +200,14 @@
    {
     "game": "turf_war",
     "videos": 17,
-    "views": 8209,
+    "views": 8214,
     "likes": 75,
     "avg_views": 483
    },
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6913,
+    "views": 6916,
     "likes": 47,
     "avg_views": 407
    },
@@ -346,7 +346,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3226
+  "last_48h": 3338
  },
  "social": null,
  "social_age_h": null,
