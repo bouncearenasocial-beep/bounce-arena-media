@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-11T13:05:01-08:00",
+ "updated": "2026-12-11T14:05:02-08:00",
  "youtube": {
   "subs": 89,
   "views": 133558,
-  "videos": 204,
+  "videos": 205,
   "recent": [
+   {
+    "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0",
+    "game": "brain_teaser",
+    "published": "2026-12-11T22:00:03Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=ynaq_aS9Ymg"
+   },
    {
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 349,
-    "likes": 3,
+    "views": 419,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
    },
@@ -27,7 +36,7 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 807,
+    "views": 850,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
@@ -36,7 +45,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 389,
+    "views": 402,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -54,7 +63,7 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 247,
+    "views": 248,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
@@ -63,7 +72,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 74,
+    "views": 75,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
-   },
-   {
-    "title": "Find All the Differences \ud83d\udc40 Level 3 Is Brutal",
-    "game": "brain_teaser",
-    "published": "2026-12-07T22:00:11Z",
-    "views": 51,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=Qbb_J04Tu-Q"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-11T22:00:00Z",
-    "game": "brain_teaser",
-    "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0"
-   },
    {
     "time": "2026-12-12T03:00:00Z",
     "game": "squish_split",
@@ -151,9 +146,9 @@
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 20019,
+    "views": 20062,
     "likes": 217,
-    "avg_views": 953
+    "avg_views": 955
    },
    {
     "game": "ring_battle",
@@ -200,16 +195,16 @@
    {
     "game": "turf_war",
     "videos": 17,
-    "views": 8607,
-    "likes": 78,
-    "avg_views": 506
+    "views": 8691,
+    "likes": 79,
+    "avg_views": 511
    },
    {
     "game": "brain_teaser",
-    "videos": 17,
-    "views": 6916,
+    "videos": 18,
+    "views": 6917,
     "likes": 47,
-    "avg_views": 407
+    "avg_views": 384
    },
    {
     "game": "weekly_compilation",
@@ -351,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3754
+  "last_48h": 3633
  },
  "social": null,
  "social_age_h": null,
