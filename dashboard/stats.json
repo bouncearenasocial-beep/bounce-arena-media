@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:05:02-08:00",
+ "updated": "2026-12-11T15:05:01-08:00",
  "youtube": {
   "subs": 89,
   "views": 133558,
@@ -9,7 +9,7 @@
     "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-11T22:00:03Z",
-    "views": 0,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ynaq_aS9Ymg"
@@ -18,7 +18,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 419,
+    "views": 471,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -36,7 +36,7 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 850,
+    "views": 807,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
@@ -45,7 +45,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 402,
+    "views": 389,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -146,9 +146,9 @@
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 20062,
+    "views": 20019,
     "likes": 217,
-    "avg_views": 955
+    "avg_views": 953
    },
    {
     "game": "ring_battle",
@@ -195,16 +195,16 @@
    {
     "game": "turf_war",
     "videos": 17,
-    "views": 8691,
+    "views": 8730,
     "likes": 79,
-    "avg_views": 511
+    "avg_views": 514
    },
    {
     "game": "brain_teaser",
     "videos": 18,
-    "views": 6917,
+    "views": 6956,
     "likes": 47,
-    "avg_views": 384
+    "avg_views": 386
    },
    {
     "game": "weekly_compilation",
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3633
+  "last_48h": 3668
  },
  "social": null,
  "social_age_h": null,
