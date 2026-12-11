@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:05:02-08:00",
+ "updated": "2026-12-11T06:05:01-08:00",
  "youtube": {
   "subs": 88,
   "views": 132188,
@@ -18,8 +18,8 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 330,
-    "likes": 1,
+    "views": 395,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
    },
@@ -54,7 +54,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 71,
+    "views": 72,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -140,9 +140,9 @@
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 19541,
-    "likes": 214,
-    "avg_views": 931
+    "views": 19606,
+    "likes": 215,
+    "avg_views": 934
    },
    {
     "game": "gravity_race",
@@ -189,7 +189,7 @@
    {
     "game": "turf_war",
     "videos": 16,
-    "views": 8114,
+    "views": 8115,
     "likes": 74,
     "avg_views": 507
    },
@@ -335,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2721
+  "last_48h": 2787
  },
  "social": null,
  "social_age_h": null,
