@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-10T18:05:01-08:00",
+ "updated": "2026-12-10T19:05:03-08:00",
  "youtube": {
   "subs": 88,
   "views": 131709,
-  "videos": 202,
+  "videos": 203,
   "recent": [
+   {
+    "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
+    "game": "glass_break",
+    "published": "2026-12-11T03:00:33Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=cm4-5zim9YA"
+   },
    {
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 136,
-    "likes": 2,
+    "views": 147,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
    },
@@ -18,7 +27,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 104,
+    "views": 143,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -27,7 +36,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1022,
+    "views": 1024,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -103,32 +112,10 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
-   },
-   {
-    "title": "Last Ball Standing Wins \ud83c\udfc6",
-    "game": "ring_battle",
-    "published": "2026-12-07T03:00:20Z",
-    "views": 1085,
-    "likes": 8,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=QyZr_C9b0Vc"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-11T03:00:00Z",
-    "game": "glass_break",
-    "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
-   {
-    "game": "glass_break",
-    "videos": 13,
-    "views": 13476,
-    "likes": 85,
-    "avg_views": 1037
-   },
    {
     "game": "squish_split",
     "videos": 7,
@@ -137,17 +124,24 @@
     "avg_views": 978
    },
    {
+    "game": "glass_break",
+    "videos": 14,
+    "views": 13476,
+    "likes": 85,
+    "avg_views": 963
+   },
+   {
     "game": "ring_battle",
     "videos": 19,
-    "views": 18116,
+    "views": 18118,
     "likes": 189,
-    "avg_views": 953
+    "avg_views": 954
    },
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 19337,
-    "likes": 215,
+    "views": 19348,
+    "likes": 214,
     "avg_views": 921
    },
    {
@@ -195,9 +189,9 @@
    {
     "game": "turf_war",
     "videos": 16,
-    "views": 7948,
+    "views": 7987,
     "likes": 74,
-    "avg_views": 497
+    "avg_views": 499
    },
    {
     "game": "brain_teaser",
@@ -346,7 +340,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1724
+  "last_48h": 1604
  },
  "social": null,
  "social_age_h": null,
