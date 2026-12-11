@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:05:01-08:00",
+ "updated": "2026-12-11T09:05:01-08:00",
  "youtube": {
   "subs": 88,
   "views": 133558,
@@ -18,7 +18,7 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 540,
+    "views": 625,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
@@ -117,11 +117,28 @@
   "upcoming": [
    {
     "time": "2026-12-11T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8"
+   },
+   {
+    "time": "2026-12-11T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0"
+   },
+   {
+    "time": "2026-12-12T03:00:00Z",
+    "game": "squish_split",
+    "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5"
    }
   ],
   "by_game": [
+   {
+    "game": "gravity_race",
+    "videos": 1,
+    "views": 1274,
+    "likes": 3,
+    "avg_views": 1274
+   },
    {
     "game": "glass_break",
     "videos": 13,
@@ -137,25 +154,25 @@
     "avg_views": 978
    },
    {
-    "game": "ring_battle",
-    "videos": 19,
-    "views": 18139,
-    "likes": 189,
-    "avg_views": 955
-   },
-   {
     "game": "algo_war",
     "videos": 21,
-    "views": 19751,
+    "views": 19836,
     "likes": 216,
-    "avg_views": 941
+    "avg_views": 945
    },
    {
-    "game": "gravity_race",
-    "videos": 2,
-    "views": 1821,
-    "likes": 6,
-    "avg_views": 910
+    "game": "ring_battle",
+    "videos": 18,
+    "views": 16901,
+    "likes": 160,
+    "avg_views": 939
+   },
+   {
+    "game": "ball_battle",
+    "videos": 15,
+    "views": 11913,
+    "likes": 104,
+    "avg_views": 794
    },
    {
     "game": "ring_escape",
@@ -163,13 +180,6 @@
     "views": 4659,
     "likes": 42,
     "avg_views": 776
-   },
-   {
-    "game": "ball_battle",
-    "videos": 14,
-    "views": 10846,
-    "likes": 94,
-    "avg_views": 775
    },
    {
     "game": "paint_war",
@@ -341,14 +351,14 @@
     "subs": 0
    }
   ],
-  "last_48h": 3153
+  "last_48h": 3238
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-11 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -366,7 +376,7 @@
   "Bounce Arena Daily": {
    "next": "12/12/2026 8:00:00 AM",
    "last": "12/11/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
