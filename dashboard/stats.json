@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-11T09:05:01-08:00",
+ "updated": "2026-12-11T10:05:02-08:00",
  "youtube": {
   "subs": 88,
   "views": 133558,
-  "videos": 203,
+  "videos": 204,
   "recent": [
+   {
+    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-12-11T18:00:22Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=X2jry6It-AU"
+   },
    {
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 911,
-    "likes": 9,
+    "views": 904,
+    "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
    },
@@ -18,7 +27,7 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 625,
+    "views": 695,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
@@ -45,7 +54,7 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 246,
+    "views": 244,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
@@ -54,7 +63,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 73,
+    "views": 74,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -72,7 +81,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-08T22:00:03Z",
-    "views": 299,
+    "views": 300,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=urinzpgWEyw"
@@ -90,7 +99,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-08T03:00:39Z",
-    "views": 118,
+    "views": 119,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Qbb_J04Tu-Q"
-   },
-   {
-    "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-07T18:00:13Z",
-    "views": 95,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=scRj1nd2IcY"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-11T18:00:00Z",
-    "game": "turf_war",
-    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8"
-   },
    {
     "time": "2026-12-11T22:00:00Z",
     "game": "brain_teaser",
@@ -142,8 +137,8 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13236,
-    "likes": 81,
+    "views": 13229,
+    "likes": 82,
     "avg_views": 1018
    },
    {
@@ -156,9 +151,9 @@
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 19836,
+    "views": 19907,
     "likes": 216,
-    "avg_views": 945
+    "avg_views": 948
    },
    {
     "game": "ring_battle",
@@ -184,7 +179,7 @@
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 10668,
+    "views": 10669,
     "likes": 55,
     "avg_views": 762
    },
@@ -204,15 +199,15 @@
    },
    {
     "game": "turf_war",
-    "videos": 16,
-    "views": 8208,
+    "videos": 17,
+    "views": 8209,
     "likes": 75,
-    "avg_views": 513
+    "avg_views": 483
    },
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6915,
+    "views": 6913,
     "likes": 47,
     "avg_views": 407
    },
@@ -351,7 +346,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3238
+  "last_48h": 3226
  },
  "social": null,
  "social_age_h": null,
@@ -479,7 +474,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 3115,
+  "yt_views": 1849,
   "tt_views": null,
   "ig_views": null
  }
