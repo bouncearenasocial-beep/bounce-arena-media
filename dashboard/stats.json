@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-10T22:05:01-08:00",
+ "updated": "2026-12-10T23:05:01-08:00",
  "youtube": {
   "subs": 88,
-  "views": 131709,
+  "views": 132188,
   "videos": 203,
   "recent": [
    {
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 192,
-    "likes": 3,
+    "views": 315,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
    },
@@ -18,7 +18,7 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 155,
+    "views": 204,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
@@ -27,7 +27,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 143,
+    "views": 179,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -36,7 +36,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1036,
+    "views": 1037,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -45,7 +45,7 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 238,
+    "views": 241,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
@@ -117,6 +117,13 @@
   "upcoming": [],
   "by_game": [
    {
+    "game": "glass_break",
+    "videos": 14,
+    "views": 13793,
+    "likes": 91,
+    "avg_views": 985
+   },
+   {
     "game": "squish_split",
     "videos": 7,
     "views": 6846,
@@ -124,25 +131,18 @@
     "avg_views": 978
    },
    {
-    "game": "glass_break",
-    "videos": 14,
-    "views": 13670,
-    "likes": 88,
-    "avg_views": 976
-   },
-   {
     "game": "ring_battle",
     "videos": 19,
-    "views": 18133,
+    "views": 18134,
     "likes": 189,
     "avg_views": 954
    },
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 19366,
+    "views": 19415,
     "likes": 214,
-    "avg_views": 922
+    "avg_views": 925
    },
    {
     "game": "gravity_race",
@@ -189,14 +189,14 @@
    {
     "game": "turf_war",
     "videos": 16,
-    "views": 8001,
+    "views": 8041,
     "likes": 74,
-    "avg_views": 500
+    "avg_views": 503
    },
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6907,
+    "views": 6910,
     "likes": 47,
     "avg_views": 406
    },
@@ -340,7 +340,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1832
+  "last_48h": 2044
  },
  "social": null,
  "social_age_h": null,
@@ -468,7 +468,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1440,
+  "yt_views": 1745,
   "tt_views": null,
   "ig_views": null
  }
