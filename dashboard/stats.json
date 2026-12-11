@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:05:01-08:00",
+ "updated": "2026-12-11T04:05:01-08:00",
  "youtube": {
   "subs": 88,
   "views": 132188,
@@ -18,8 +18,8 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 226,
-    "likes": 2,
+    "views": 274,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
    },
@@ -140,9 +140,9 @@
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 19437,
-    "likes": 215,
-    "avg_views": 926
+    "views": 19485,
+    "likes": 214,
+    "avg_views": 928
    },
    {
     "game": "gravity_race",
@@ -335,7 +335,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2588
+  "last_48h": 2636
  },
  "social": null,
  "social_age_h": null,
