@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-11T07:05:01-08:00",
+ "updated": "2026-12-11T08:05:01-08:00",
  "youtube": {
   "subs": 88,
-  "views": 132188,
+  "views": 133558,
   "videos": 203,
   "recent": [
    {
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 901,
-    "likes": 10,
+    "views": 911,
+    "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
    },
@@ -18,8 +18,8 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 463,
-    "likes": 2,
+    "views": 540,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
    },
@@ -27,8 +27,8 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 249,
-    "likes": 3,
+    "views": 341,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
    },
@@ -36,7 +36,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1041,
+    "views": 1042,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -54,7 +54,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 72,
+    "views": 73,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -114,14 +114,20 @@
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-11T18:00:00Z",
+    "game": "other",
+    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
-    "videos": 14,
-    "views": 14379,
-    "likes": 95,
-    "avg_views": 1027
+    "videos": 13,
+    "views": 13236,
+    "likes": 81,
+    "avg_views": 1018
    },
    {
     "game": "squish_split",
@@ -133,16 +139,16 @@
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 18138,
+    "views": 18139,
     "likes": 189,
     "avg_views": 955
    },
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 19674,
-    "likes": 215,
-    "avg_views": 937
+    "views": 19751,
+    "likes": 216,
+    "avg_views": 941
    },
    {
     "game": "gravity_race",
@@ -189,9 +195,9 @@
    {
     "game": "turf_war",
     "videos": 16,
-    "views": 8115,
-    "likes": 74,
-    "avg_views": 507
+    "views": 8208,
+    "likes": 75,
+    "avg_views": 513
    },
    {
     "game": "brain_teaser",
@@ -335,14 +341,14 @@
     "subs": 0
    }
   ],
-  "last_48h": 2972
+  "last_48h": 3153
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-10 08:00:02",
-   "done": true,
+   "start": "2026-12-11 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -358,9 +364,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/11/2026 8:00:00 AM",
-   "last": "12/10/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/12/2026 8:00:00 AM",
+   "last": "12/11/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/12/2026 12:00:00 AM",
@@ -463,7 +469,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 1745,
+  "yt_views": 3115,
   "tt_views": null,
   "ig_views": null
  }
