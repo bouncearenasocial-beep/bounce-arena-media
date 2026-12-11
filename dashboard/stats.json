@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:05:02-08:00",
+ "updated": "2026-12-10T21:05:01-08:00",
  "youtube": {
   "subs": 88,
   "views": 131709,
@@ -9,8 +9,8 @@
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 4,
-    "likes": 0,
+    "views": 77,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
    },
@@ -36,7 +36,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1024,
+    "views": 1036,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -54,7 +54,7 @@
     "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-09T18:00:31Z",
-    "views": 65,
+    "views": 68,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
@@ -63,7 +63,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 172,
+    "views": 180,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -90,7 +90,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-08T03:00:39Z",
-    "views": 117,
+    "views": 118,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
@@ -99,7 +99,7 @@
     "title": "Find All the Differences \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-07T22:00:11Z",
-    "views": 49,
+    "views": 51,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Qbb_J04Tu-Q"
@@ -108,7 +108,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-07T18:00:13Z",
-    "views": 92,
+    "views": 95,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=scRj1nd2IcY"
@@ -126,14 +126,14 @@
    {
     "game": "glass_break",
     "videos": 14,
-    "views": 13482,
-    "likes": 85,
-    "avg_views": 963
+    "views": 13555,
+    "likes": 87,
+    "avg_views": 968
    },
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 18118,
+    "views": 18131,
     "likes": 189,
     "avg_views": 954
    },
@@ -154,21 +154,21 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4658,
+    "views": 4659,
     "likes": 42,
     "avg_views": 776
    },
    {
     "game": "ball_battle",
     "videos": 14,
-    "views": 10838,
+    "views": 10846,
     "likes": 94,
-    "avg_views": 774
+    "avg_views": 775
    },
    {
     "game": "paint_war",
     "videos": 14,
-    "views": 10667,
+    "views": 10668,
     "likes": 55,
     "avg_views": 762
    },
@@ -189,14 +189,14 @@
    {
     "game": "turf_war",
     "videos": 16,
-    "views": 7994,
+    "views": 8001,
     "likes": 74,
     "avg_views": 500
    },
    {
     "game": "brain_teaser",
     "videos": 17,
-    "views": 6905,
+    "views": 6907,
     "likes": 47,
     "avg_views": 406
    },
@@ -340,7 +340,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 1629
+  "last_48h": 1717
  },
  "social": null,
  "social_age_h": null,
