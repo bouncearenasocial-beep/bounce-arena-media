@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:05:02-08:00",
+ "updated": "2026-12-11T17:05:01-08:00",
  "youtube": {
   "subs": 89,
   "views": 133558,
@@ -18,8 +18,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 564,
-    "likes": 3,
+    "views": 602,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
    },
@@ -27,7 +27,7 @@
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 919,
+    "views": 926,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
@@ -132,7 +132,7 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13244,
+    "views": 13252,
     "likes": 82,
     "avg_views": 1019
    },
@@ -195,9 +195,9 @@
    {
     "game": "turf_war",
     "videos": 17,
-    "views": 8845,
-    "likes": 78,
-    "avg_views": 520
+    "views": 8883,
+    "likes": 79,
+    "avg_views": 523
    },
    {
     "game": "brain_teaser",
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3826
+  "last_48h": 3871
  },
  "social": null,
  "social_age_h": null,
