@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-11T23:05:01-08:00",
+ "updated": "2026-12-12T00:05:02-08:00",
  "youtube": {
   "subs": 89,
-  "views": 133558,
+  "views": 134915,
   "videos": 206,
   "recent": [
    {
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-12T03:00:04Z",
-    "views": 659,
+    "views": 697,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
@@ -46,7 +46,7 @@
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
     "views": 902,
-    "likes": 5,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
    },
@@ -134,8 +134,15 @@
     "game": "algo_war",
     "videos": 21,
     "views": 20114,
-    "likes": 218,
+    "likes": 219,
     "avg_views": 958
+   },
+   {
+    "game": "squish_split",
+    "videos": 8,
+    "views": 7543,
+    "likes": 54,
+    "avg_views": 943
    },
    {
     "game": "ring_battle",
@@ -143,13 +150,6 @@
     "views": 16905,
     "likes": 160,
     "avg_views": 939
-   },
-   {
-    "game": "squish_split",
-    "videos": 8,
-    "views": 7505,
-    "likes": 54,
-    "avg_views": 938
    },
    {
     "game": "ball_battle",
@@ -209,11 +209,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-14",
-    "views": 2173,
-    "subs": 2
-   },
    {
     "date": "2026-11-15",
     "views": 2294,
@@ -340,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3861
+  "last_48h": 3899
  },
  "social": null,
  "social_age_h": null,
@@ -368,7 +363,7 @@
    "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
-   "next": "12/12/2026 12:00:00 AM",
+   "next": "12/19/2026 12:00:00 AM",
    "last": "12/5/2026 1:00:00 AM",
    "result": "0"
   },
@@ -468,7 +463,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1370,
+  "yt_views": 2727,
   "tt_views": null,
   "ig_views": null
  }
