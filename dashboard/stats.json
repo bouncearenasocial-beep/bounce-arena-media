@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-12T09:05:03-08:00",
+ "updated": "2026-12-12T10:05:01-08:00",
  "youtube": {
   "subs": 89,
   "views": 136411,
-  "videos": 206,
+  "videos": 207,
   "recent": [
+   {
+    "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
+    "game": "turf_war",
+    "published": "2026-12-12T18:00:38Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=1FiQRfiddao"
+   },
    {
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-12T03:00:04Z",
-    "views": 880,
+    "views": 865,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
@@ -103,23 +112,9 @@
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=urinzpgWEyw"
-   },
-   {
-    "title": "DOUBLESHOT or SHURIKEN? Every Bounce Steals a Tile \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-08T18:00:05Z",
-    "views": 111,
-    "likes": 1,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=jqe08h1OS6k"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-12T18:00:00Z",
-    "game": "turf_war",
-    "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!"
-   },
    {
     "time": "2026-12-12T22:00:00Z",
     "game": "algo_war",
@@ -168,9 +163,9 @@
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6466,
+    "views": 6451,
     "likes": 38,
-    "avg_views": 924
+    "avg_views": 922
    },
    {
     "game": "ring_escape",
@@ -202,10 +197,10 @@
    },
    {
     "game": "turf_war",
-    "videos": 17,
+    "videos": 18,
     "views": 9294,
     "likes": 81,
-    "avg_views": 547
+    "avg_views": 516
    },
    {
     "game": "maze_race",
@@ -356,7 +351,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4219
+  "last_48h": 3678
  },
  "social": null,
  "social_age_h": null,
