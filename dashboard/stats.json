@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:05:01-08:00",
+ "updated": "2026-12-12T09:05:03-08:00",
  "youtube": {
   "subs": 89,
   "views": 136411,
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-12-12T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!"
+   },
+   {
+    "time": "2026-12-12T22:00:00Z",
+    "game": "algo_war",
+    "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0"
+   },
+   {
+    "time": "2026-12-13T03:00:00Z",
+    "game": "ring_battle",
+    "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6"
    },
    {
     "time": "2026-12-13T04:00:00Z",
@@ -137,7 +147,7 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13257,
+    "views": 13256,
     "likes": 82,
     "avg_views": 1020
    },
@@ -170,18 +180,18 @@
     "avg_views": 776
    },
    {
-    "game": "ball_battle",
-    "videos": 14,
-    "views": 10846,
-    "likes": 94,
-    "avg_views": 775
+    "game": "paint_war",
+    "videos": 15,
+    "views": 10803,
+    "likes": 55,
+    "avg_views": 720
    },
    {
-    "game": "paint_war",
-    "videos": 14,
-    "views": 10669,
-    "likes": 55,
-    "avg_views": 762
+    "game": "ball_battle",
+    "videos": 12,
+    "views": 8386,
+    "likes": 70,
+    "avg_views": 699
    },
    {
     "game": "tournament",
@@ -353,7 +363,7 @@
  "runs": {
   "daily": {
    "start": "2026-12-12 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -371,7 +381,7 @@
   "Bounce Arena Daily": {
    "next": "12/13/2026 8:00:00 AM",
    "last": "12/12/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
