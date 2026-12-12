@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:05:02-08:00",
+ "updated": "2026-12-12T01:05:02-08:00",
  "youtube": {
   "subs": 89,
   "views": 134915,
@@ -27,7 +27,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 879,
+    "views": 893,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -36,7 +36,7 @@
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 927,
+    "views": 928,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
@@ -45,8 +45,8 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 902,
-    "likes": 6,
+    "views": 940,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
    },
@@ -54,7 +54,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 454,
+    "views": 472,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -126,16 +126,16 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13253,
+    "views": 13254,
     "likes": 82,
-    "avg_views": 1019
+    "avg_views": 1020
    },
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 20114,
-    "likes": 219,
-    "avg_views": 958
+    "views": 20152,
+    "likes": 218,
+    "avg_views": 960
    },
    {
     "game": "squish_split",
@@ -182,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 17,
-    "views": 9205,
+    "views": 9237,
     "likes": 81,
-    "avg_views": 541
+    "avg_views": 543
    },
    {
     "game": "maze_race",
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3899
+  "last_48h": 3970
  },
  "social": null,
  "social_age_h": null,
@@ -346,8 +346,8 @@
    "failures": 0
   },
   "sleep": {
-   "start": "2026-12-05 01:00:02",
-   "done": true,
+   "start": "2026-12-12 01:00:01",
+   "done": false,
    "failures": 0
   },
   "compilation": {
@@ -364,8 +364,8 @@
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
-   "last": "12/5/2026 1:00:00 AM",
-   "result": "0"
+   "last": "12/12/2026 1:00:00 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Compilation": {
    "next": "12/13/2026 4:00:00 AM",
@@ -462,7 +462,7 @@
  },
  "problems": [],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 0,
   "yt_views": 2727,
   "tt_views": null,
   "ig_views": null
