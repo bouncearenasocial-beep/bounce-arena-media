@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-11T18:05:01-08:00",
+ "updated": "2026-12-11T19:05:01-08:00",
  "youtube": {
   "subs": 89,
   "views": 133558,
-  "videos": 205,
+  "videos": 206,
   "recent": [
+   {
+    "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
+    "game": "squish_split",
+    "published": "2026-12-12T03:00:04Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
+   },
    {
     "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0",
     "game": "brain_teaser",
@@ -18,8 +27,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 655,
-    "likes": 4,
+    "views": 711,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
    },
@@ -54,7 +63,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1043,
+    "views": 1045,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -63,7 +72,7 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 248,
+    "views": 249,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
@@ -81,7 +90,7 @@
     "title": "SWORD or THUNDER? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-09T03:00:33Z",
-    "views": 181,
+    "views": 180,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=d3LshOl7DiU"
@@ -103,24 +112,9 @@
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
-   },
-   {
-    "title": "Which Color Paints the Most? \ud83c\udfa8",
-    "game": "paint_war",
-    "published": "2026-12-08T03:00:39Z",
-    "views": 119,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=QJxuEaVpaqw"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-12T03:00:00Z",
-    "game": "squish_split",
-    "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "gravity_race",
@@ -137,13 +131,6 @@
     "avg_views": 1019
    },
    {
-    "game": "squish_split",
-    "videos": 7,
-    "views": 6846,
-    "likes": 44,
-    "avg_views": 978
-   },
-   {
     "game": "algo_war",
     "videos": 21,
     "views": 20114,
@@ -153,14 +140,21 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16902,
+    "views": 16904,
     "likes": 160,
     "avg_views": 939
    },
    {
+    "game": "squish_split",
+    "videos": 8,
+    "views": 6846,
+    "likes": 44,
+    "avg_views": 856
+   },
+   {
     "game": "ball_battle",
     "videos": 15,
-    "views": 11914,
+    "views": 11913,
     "likes": 104,
     "avg_views": 794
    },
@@ -186,6 +180,13 @@
     "avg_views": 588
    },
    {
+    "game": "turf_war",
+    "videos": 17,
+    "views": 8994,
+    "likes": 81,
+    "avg_views": 529
+   },
+   {
     "game": "maze_race",
     "videos": 6,
     "views": 3172,
@@ -193,16 +194,9 @@
     "avg_views": 529
    },
    {
-    "game": "turf_war",
-    "videos": 17,
-    "views": 8936,
-    "likes": 79,
-    "avg_views": 526
-   },
-   {
     "game": "brain_teaser",
     "videos": 18,
-    "views": 6958,
+    "views": 6959,
     "likes": 47,
     "avg_views": 387
    },
@@ -346,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3977
+  "last_48h": 2990
  },
  "social": null,
  "social_age_h": null,
