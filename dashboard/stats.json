@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:05:01-08:00",
+ "updated": "2026-12-11T16:05:02-08:00",
  "youtube": {
   "subs": 89,
   "views": 133558,
@@ -18,8 +18,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 471,
-    "likes": 4,
+    "views": 564,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
    },
@@ -36,7 +36,7 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 807,
+    "views": 850,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
@@ -45,7 +45,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 389,
+    "views": 411,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -146,9 +146,9 @@
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 20019,
+    "views": 20062,
     "likes": 217,
-    "avg_views": 953
+    "avg_views": 955
    },
    {
     "game": "ring_battle",
@@ -195,14 +195,14 @@
    {
     "game": "turf_war",
     "videos": 17,
-    "views": 8730,
-    "likes": 79,
-    "avg_views": 514
+    "views": 8845,
+    "likes": 78,
+    "avg_views": 520
    },
    {
     "game": "brain_teaser",
     "videos": 18,
-    "views": 6956,
+    "views": 6957,
     "likes": 47,
     "avg_views": 386
    },
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3668
+  "last_48h": 3826
  },
  "social": null,
  "social_age_h": null,
