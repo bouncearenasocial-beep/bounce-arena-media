@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:05:01-08:00",
+ "updated": "2026-12-11T20:05:02-08:00",
  "youtube": {
   "subs": 89,
   "views": 133558,
@@ -9,8 +9,8 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-12T03:00:04Z",
-    "views": 0,
-    "likes": 0,
+    "views": 29,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
    },
@@ -27,7 +27,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 711,
+    "views": 793,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -54,7 +54,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 411,
+    "views": 447,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -147,9 +147,9 @@
    {
     "game": "squish_split",
     "videos": 8,
-    "views": 6846,
-    "likes": 44,
-    "avg_views": 856
+    "views": 6875,
+    "likes": 45,
+    "avg_views": 859
    },
    {
     "game": "ball_battle",
@@ -182,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 17,
-    "views": 8994,
+    "views": 9112,
     "likes": 81,
-    "avg_views": 529
+    "avg_views": 536
    },
    {
     "game": "maze_race",
@@ -340,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2990
+  "last_48h": 3137
  },
  "social": null,
  "social_age_h": null,
