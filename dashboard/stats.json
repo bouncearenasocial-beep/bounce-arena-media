@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:05:02-08:00",
+ "updated": "2026-12-12T03:05:01-08:00",
  "youtube": {
   "subs": 89,
   "views": 134915,
@@ -114,7 +114,13 @@
     "url": "https://youtube.com/watch?v=jqe08h1OS6k"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-13T04:00:00Z",
+    "game": "other",
+    "title": "2 Hours of Glowing Calm \ud83c\udf19 Relaxing Simulation for Sleep, Study & Focus"
+   }
+  ],
   "by_game": [
    {
     "game": "gravity_race",
@@ -152,18 +158,18 @@
     "avg_views": 939
    },
    {
-    "game": "ball_battle",
-    "videos": 15,
-    "views": 11913,
-    "likes": 104,
-    "avg_views": 794
-   },
-   {
     "game": "ring_escape",
     "videos": 6,
     "views": 4659,
     "likes": 42,
     "avg_views": 776
+   },
+   {
+    "game": "ball_battle",
+    "videos": 14,
+    "views": 10846,
+    "likes": 94,
+    "avg_views": 775
    },
    {
     "game": "paint_war",
@@ -188,10 +194,10 @@
    },
    {
     "game": "maze_race",
-    "videos": 6,
-    "views": 3172,
-    "likes": 19,
-    "avg_views": 529
+    "videos": 5,
+    "views": 2029,
+    "likes": 11,
+    "avg_views": 406
    },
    {
     "game": "brain_teaser",
@@ -347,7 +353,7 @@
   },
   "sleep": {
    "start": "2026-12-12 01:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "compilation": {
@@ -365,7 +371,7 @@
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
    "last": "12/12/2026 1:00:00 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Compilation": {
    "next": "12/13/2026 4:00:00 AM",
