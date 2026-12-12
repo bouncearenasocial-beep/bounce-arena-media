@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:05:01-08:00",
+ "updated": "2026-12-12T04:05:01-08:00",
  "youtube": {
   "subs": 89,
   "views": 134915,
@@ -9,7 +9,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-12T03:00:04Z",
-    "views": 697,
+    "views": 880,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
@@ -63,7 +63,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1046,
+    "views": 1047,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -137,6 +137,13 @@
     "avg_views": 1020
    },
    {
+    "game": "squish_split",
+    "videos": 8,
+    "views": 7726,
+    "likes": 54,
+    "avg_views": 966
+   },
+   {
     "game": "algo_war",
     "videos": 21,
     "views": 20152,
@@ -144,16 +151,9 @@
     "avg_views": 960
    },
    {
-    "game": "squish_split",
-    "videos": 8,
-    "views": 7543,
-    "likes": 54,
-    "avg_views": 943
-   },
-   {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16905,
+    "views": 16906,
     "likes": 160,
     "avg_views": 939
    },
@@ -341,7 +341,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3970
+  "last_48h": 4153
  },
  "social": null,
  "social_age_h": null,
