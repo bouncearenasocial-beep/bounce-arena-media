@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:05:01-08:00",
+ "updated": "2026-12-11T18:05:01-08:00",
  "youtube": {
   "subs": 89,
   "views": 133558,
@@ -9,7 +9,7 @@
     "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-11T22:00:03Z",
-    "views": 39,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ynaq_aS9Ymg"
@@ -18,7 +18,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 602,
+    "views": 655,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -36,7 +36,7 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 850,
+    "views": 902,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
@@ -146,9 +146,9 @@
    {
     "game": "algo_war",
     "videos": 21,
-    "views": 20062,
+    "views": 20114,
     "likes": 217,
-    "avg_views": 955
+    "avg_views": 958
    },
    {
     "game": "ring_battle",
@@ -195,16 +195,16 @@
    {
     "game": "turf_war",
     "videos": 17,
-    "views": 8883,
+    "views": 8936,
     "likes": 79,
-    "avg_views": 523
+    "avg_views": 526
    },
    {
     "game": "brain_teaser",
     "videos": 18,
-    "views": 6957,
+    "views": 6958,
     "likes": 47,
-    "avg_views": 386
+    "avg_views": 387
    },
    {
     "game": "weekly_compilation",
@@ -332,7 +332,7 @@
    },
    {
     "date": "2026-12-07",
-    "views": 525,
+    "views": 522,
     "subs": 0
    },
    {
@@ -346,7 +346,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3871
+  "last_48h": 3977
  },
  "social": null,
  "social_age_h": null,
