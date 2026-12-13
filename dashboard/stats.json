@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:05:01-08:00",
+ "updated": "2026-12-13T13:05:01-08:00",
  "youtube": {
   "subs": 90,
   "views": 139089,
@@ -18,8 +18,8 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 202,
-    "likes": 1,
+    "views": 311,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
    },
@@ -27,7 +27,7 @@
     "title": "2 Hours of Glowing Calm \ud83c\udf19 Relaxing Simulation for Sleep, Study & Focus",
     "game": "other",
     "published": "2026-12-13T04:00:36Z",
-    "views": 8,
+    "views": 11,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=e7Z30NJZGhQ"
@@ -36,7 +36,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 1001,
+    "views": 995,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -45,7 +45,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 941,
+    "views": 935,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -54,8 +54,8 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 736,
-    "likes": 11,
+    "views": 742,
+    "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
    },
@@ -144,14 +144,14 @@
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 21098,
+    "views": 21092,
     "likes": 225,
     "avg_views": 959
    },
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 17915,
+    "views": 17909,
     "likes": 174,
     "avg_views": 943
    },
@@ -193,9 +193,9 @@
    {
     "game": "turf_war",
     "videos": 19,
-    "views": 10369,
-    "likes": 93,
-    "avg_views": 546
+    "views": 10484,
+    "likes": 95,
+    "avg_views": 552
    },
    {
     "game": "maze_race",
@@ -351,7 +351,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3961
+  "last_48h": 4067
  },
  "social": null,
  "social_age_h": null,
