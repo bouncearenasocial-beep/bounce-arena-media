@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:05:01-08:00",
+ "updated": "2026-12-13T01:05:01-08:00",
  "youtube": {
   "subs": 90,
   "views": 136565,
@@ -18,8 +18,8 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 921,
-    "likes": 13,
+    "views": 958,
+    "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
    },
@@ -27,7 +27,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 925,
+    "views": 834,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -36,8 +36,8 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 238,
-    "likes": 6,
+    "views": 268,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
    },
@@ -45,8 +45,8 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-12T03:00:04Z",
-    "views": 871,
-    "likes": 10,
+    "views": 999,
+    "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
    },
@@ -54,7 +54,7 @@
     "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-11T22:00:03Z",
-    "views": 39,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ynaq_aS9Ymg"
@@ -133,23 +133,23 @@
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 21082,
+    "views": 20991,
     "likes": 225,
-    "avg_views": 958
+    "avg_views": 954
    },
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 17833,
-    "likes": 173,
-    "avg_views": 939
+    "views": 17870,
+    "likes": 174,
+    "avg_views": 941
    },
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6457,
-    "likes": 38,
-    "avg_views": 922
+    "views": 6585,
+    "likes": 39,
+    "avg_views": 941
    },
    {
     "game": "ring_escape",
@@ -182,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 18,
-    "views": 9566,
-    "likes": 87,
-    "avg_views": 531
+    "views": 9596,
+    "likes": 85,
+    "avg_views": 533
    },
    {
     "game": "maze_race",
@@ -196,7 +196,7 @@
    {
     "game": "brain_teaser",
     "videos": 18,
-    "views": 6960,
+    "views": 6959,
     "likes": 47,
     "avg_views": 387
    },
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3895
+  "last_48h": 3998
  },
  "social": null,
  "social_age_h": null,
