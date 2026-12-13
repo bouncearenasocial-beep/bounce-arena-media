@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:05:02-08:00",
+ "updated": "2026-12-13T06:05:01-08:00",
  "youtube": {
   "subs": 90,
   "views": 136565,
@@ -9,7 +9,7 @@
     "title": "2 Hours of Glowing Calm \ud83c\udf19 Relaxing Simulation for Sleep, Study & Focus",
     "game": "other",
     "published": "2026-12-13T04:00:36Z",
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=e7Z30NJZGhQ"
@@ -27,7 +27,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 928,
+    "views": 938,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -63,7 +63,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 987,
+    "views": 1001,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -72,7 +72,7 @@
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 945,
+    "views": 946,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
@@ -90,7 +90,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 551,
+    "views": 553,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -99,7 +99,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1051,
+    "views": 1052,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -114,7 +114,13 @@
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-13T20:00:00Z",
+    "game": "weekly_compilation",
+    "title": "Bounce Arena Weekly #9: 21 Battles, Races & Showdowns \ud83c\udfc6"
+   }
+  ],
   "by_game": [
    {
     "game": "gravity_race",
@@ -126,16 +132,16 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13271,
+    "views": 13272,
     "likes": 82,
     "avg_views": 1021
    },
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 21085,
+    "views": 21095,
     "likes": 225,
-    "avg_views": 958
+    "avg_views": 959
    },
    {
     "game": "squish_split",
@@ -146,10 +152,10 @@
    },
    {
     "game": "ring_battle",
-    "videos": 19,
-    "views": 17897,
-    "likes": 174,
-    "avg_views": 942
+    "videos": 20,
+    "views": 18576,
+    "likes": 181,
+    "avg_views": 929
    },
    {
     "game": "ring_escape",
@@ -160,10 +166,10 @@
    },
    {
     "game": "paint_war",
-    "videos": 15,
-    "views": 10804,
-    "likes": 55,
-    "avg_views": 720
+    "videos": 13,
+    "views": 9754,
+    "likes": 49,
+    "avg_views": 750
    },
    {
     "game": "ball_battle",
@@ -181,10 +187,10 @@
    },
    {
     "game": "turf_war",
-    "videos": 18,
-    "views": 9889,
-    "likes": 90,
-    "avg_views": 549
+    "videos": 17,
+    "views": 8833,
+    "likes": 78,
+    "avg_views": 520
    },
    {
     "game": "maze_race",
@@ -335,7 +341,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4448
+  "last_48h": 4475
  },
  "social": null,
  "social_age_h": null,
@@ -352,7 +358,7 @@
   },
   "compilation": {
    "start": "2026-12-13 05:00:05",
-   "done": false,
+   "done": true,
    "failures": 0
   }
  },
@@ -370,7 +376,7 @@
   "Bounce Arena Weekly Compilation": {
    "next": "12/20/2026 4:00:00 AM",
    "last": "12/13/2026 5:00:00 AM",
-   "result": "267009"
+   "result": "0"
   }
  },
  "verified": true,
