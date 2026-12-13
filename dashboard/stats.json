@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:05:01-08:00",
+ "updated": "2026-12-13T08:05:02-08:00",
  "youtube": {
   "subs": 90,
   "views": 136565,
@@ -9,7 +9,7 @@
     "title": "2 Hours of Glowing Calm \ud83c\udf19 Relaxing Simulation for Sleep, Study & Focus",
     "game": "other",
     "published": "2026-12-13T04:00:36Z",
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=e7Z30NJZGhQ"
@@ -18,7 +18,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 986,
+    "views": 985,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -45,7 +45,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-12T03:00:04Z",
-    "views": 1034,
+    "views": 1035,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
@@ -63,7 +63,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 1000,
+    "views": 1001,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -99,7 +99,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1051,
+    "views": 1052,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -116,6 +116,11 @@
   ],
   "upcoming": [
    {
+    "time": "2026-12-13T18:00:00Z",
+    "game": "other",
+    "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8"
+   },
+   {
     "time": "2026-12-13T20:00:00Z",
     "game": "weekly_compilation",
     "title": "Bounce Arena Weekly #9: 21 Battles, Races & Showdowns \ud83c\udfc6"
@@ -131,31 +136,31 @@
    },
    {
     "game": "glass_break",
-    "videos": 13,
-    "views": 13277,
-    "likes": 82,
-    "avg_views": 1021
+    "videos": 12,
+    "views": 11969,
+    "likes": 75,
+    "avg_views": 997
    },
    {
     "game": "algo_war",
-    "videos": 22,
-    "views": 21095,
-    "likes": 225,
-    "avg_views": 959
+    "videos": 21,
+    "views": 20061,
+    "likes": 217,
+    "avg_views": 955
    },
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6620,
+    "views": 6621,
     "likes": 39,
     "avg_views": 946
    },
    {
     "game": "ring_battle",
-    "videos": 20,
-    "views": 18576,
-    "likes": 181,
-    "avg_views": 929
+    "videos": 19,
+    "views": 17898,
+    "likes": 174,
+    "avg_views": 942
    },
    {
     "game": "ring_escape",
@@ -173,24 +178,24 @@
    },
    {
     "game": "ball_battle",
-    "videos": 12,
-    "views": 8387,
-    "likes": 70,
-    "avg_views": 699
+    "videos": 13,
+    "views": 9008,
+    "likes": 77,
+    "avg_views": 693
    },
    {
     "game": "tournament",
     "videos": 42,
-    "views": 24704,
+    "views": 24706,
     "likes": 210,
     "avg_views": 588
    },
    {
     "game": "turf_war",
-    "videos": 17,
-    "views": 8936,
-    "likes": 80,
-    "avg_views": 526
+    "videos": 18,
+    "views": 10009,
+    "likes": 92,
+    "avg_views": 556
    },
    {
     "game": "maze_race",
@@ -341,14 +346,14 @@
     "subs": 1
    }
   ],
-  "last_48h": 4577
+  "last_48h": 4580
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-12 08:00:01",
-   "done": true,
+   "start": "2026-12-13 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -364,9 +369,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/13/2026 8:00:00 AM",
-   "last": "12/12/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/14/2026 8:00:00 AM",
+   "last": "12/13/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
@@ -469,7 +474,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1650,
+  "yt_views": 154,
   "tt_views": null,
   "ig_views": null
  }
