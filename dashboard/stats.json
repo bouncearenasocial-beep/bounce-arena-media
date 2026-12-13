@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-12T19:05:02-08:00",
+ "updated": "2026-12-12T20:05:02-08:00",
  "youtube": {
   "subs": 89,
   "views": 136565,
-  "videos": 209,
+  "videos": 210,
   "recent": [
+   {
+    "title": "2 Hours of Glowing Calm \ud83c\udf19 Relaxing Simulation for Sleep, Study & Focus",
+    "game": "other",
+    "published": "2026-12-13T04:00:36Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=e7Z30NJZGhQ"
+   },
    {
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 2,
-    "likes": 0,
+    "views": 116,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
    },
@@ -18,8 +27,8 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 398,
-    "likes": 5,
+    "views": 494,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
    },
@@ -27,8 +36,8 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 116,
-    "likes": 1,
+    "views": 171,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
    },
@@ -45,7 +54,7 @@
     "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-11T22:00:03Z",
-    "views": 34,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ynaq_aS9Ymg"
@@ -72,7 +81,7 @@
     "title": "SPIRAL + RANDOM + LIGHTNING vs WORMS + GREEDY + SPLITTER \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-10T22:00:27Z",
-    "views": 941,
+    "views": 942,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D9MWui1koOk"
@@ -81,7 +90,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 549,
+    "views": 551,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -99,28 +108,13 @@
     "title": "One of These Spins the Wrong Way. Find It \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-09T22:00:31Z",
-    "views": 248,
+    "views": 249,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=0DsHA8ltjNw"
-   },
-   {
-    "title": "BOW vs FROST vs THUNDER vs BOMBER \ud83c\udfa8 Pick One!",
-    "game": "turf_war",
-    "published": "2026-12-09T18:00:31Z",
-    "views": 75,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-13T04:00:00Z",
-    "game": "other",
-    "title": "2 Hours of Glowing Calm \ud83c\udf19 Relaxing Simulation for Sleep, Study & Focus"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "gravity_race",
@@ -132,16 +126,16 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13261,
+    "views": 13262,
     "likes": 82,
     "avg_views": 1020
    },
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 20552,
-    "likes": 223,
-    "avg_views": 934
+    "views": 20651,
+    "likes": 224,
+    "avg_views": 939
    },
    {
     "game": "squish_split",
@@ -153,9 +147,9 @@
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 16910,
-    "likes": 160,
-    "avg_views": 890
+    "views": 17025,
+    "likes": 163,
+    "avg_views": 896
    },
    {
     "game": "ring_escape",
@@ -174,7 +168,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 8386,
+    "views": 8387,
     "likes": 70,
     "avg_views": 699
    },
@@ -188,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 18,
-    "views": 9435,
-    "likes": 82,
-    "avg_views": 524
+    "views": 9496,
+    "likes": 83,
+    "avg_views": 528
    },
    {
     "game": "maze_race",
@@ -202,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 18,
-    "views": 6952,
+    "views": 6959,
     "likes": 47,
-    "avg_views": 386
+    "avg_views": 387
    },
    {
     "game": "weekly_compilation",
@@ -214,8 +208,139 @@
     "avg_views": 6
    }
   ],
-  "daily": [],
-  "last_48h": 2315
+  "daily": [
+   {
+    "date": "2026-11-15",
+    "views": 2294,
+    "subs": 4
+   },
+   {
+    "date": "2026-11-16",
+    "views": 4150,
+    "subs": 6
+   },
+   {
+    "date": "2026-11-17",
+    "views": 3296,
+    "subs": 3
+   },
+   {
+    "date": "2026-11-18",
+    "views": 2446,
+    "subs": 0
+   },
+   {
+    "date": "2026-11-19",
+    "views": 1643,
+    "subs": 1
+   },
+   {
+    "date": "2026-11-20",
+    "views": 612,
+    "subs": 2
+   },
+   {
+    "date": "2026-11-21",
+    "views": 2095,
+    "subs": 1
+   },
+   {
+    "date": "2026-11-22",
+    "views": 2320,
+    "subs": 2
+   },
+   {
+    "date": "2026-11-23",
+    "views": 1462,
+    "subs": 2
+   },
+   {
+    "date": "2026-11-24",
+    "views": 2147,
+    "subs": 2
+   },
+   {
+    "date": "2026-11-25",
+    "views": 371,
+    "subs": 0
+   },
+   {
+    "date": "2026-11-26",
+    "views": 2695,
+    "subs": 5
+   },
+   {
+    "date": "2026-11-27",
+    "views": 2394,
+    "subs": 1
+   },
+   {
+    "date": "2026-11-28",
+    "views": 3260,
+    "subs": 0
+   },
+   {
+    "date": "2026-11-29",
+    "views": 929,
+    "subs": 2
+   },
+   {
+    "date": "2026-11-30",
+    "views": 2655,
+    "subs": 0
+   },
+   {
+    "date": "2026-12-01",
+    "views": 2917,
+    "subs": 2
+   },
+   {
+    "date": "2026-12-02",
+    "views": 2043,
+    "subs": 1
+   },
+   {
+    "date": "2026-12-03",
+    "views": 2988,
+    "subs": 1
+   },
+   {
+    "date": "2026-12-04",
+    "views": 1509,
+    "subs": 2
+   },
+   {
+    "date": "2026-12-05",
+    "views": 1536,
+    "subs": 1
+   },
+   {
+    "date": "2026-12-06",
+    "views": 2541,
+    "subs": 3
+   },
+   {
+    "date": "2026-12-07",
+    "views": 522,
+    "subs": 0
+   },
+   {
+    "date": "2026-12-08",
+    "views": 361,
+    "subs": 0
+   },
+   {
+    "date": "2026-12-09",
+    "views": 1350,
+    "subs": 1
+   },
+   {
+    "date": "2026-12-10",
+    "views": 1548,
+    "subs": 1
+   }
+  ],
+  "last_48h": 2584
  },
  "social": null,
  "social_age_h": null,
