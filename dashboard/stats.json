@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-12T18:05:03-08:00",
+ "updated": "2026-12-12T19:05:02-08:00",
  "youtube": {
   "subs": 89,
-  "views": 136411,
-  "videos": 208,
+  "views": 136565,
+  "videos": 209,
   "recent": [
+   {
+    "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
+    "game": "ring_battle",
+    "published": "2026-12-13T03:00:24Z",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
+   },
    {
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 295,
-    "likes": 2,
+    "views": 398,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
    },
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LK9Xr993Z6k"
-   },
-   {
-    "title": "SWORD or THUNDER? \u2694\ufe0f",
-    "game": "ball_battle",
-    "published": "2026-12-09T03:00:33Z",
-    "views": 180,
-    "likes": 1,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=d3LshOl7DiU"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-13T03:00:00Z",
-    "game": "ring_battle",
-    "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6"
-   },
    {
     "time": "2026-12-13T04:00:00Z",
     "game": "other",
@@ -142,18 +137,11 @@
     "avg_views": 1020
    },
    {
-    "game": "ring_battle",
-    "videos": 18,
-    "views": 16908,
-    "likes": 160,
-    "avg_views": 939
-   },
-   {
     "game": "algo_war",
     "videos": 22,
-    "views": 20448,
-    "likes": 220,
-    "avg_views": 929
+    "views": 20552,
+    "likes": 223,
+    "avg_views": 934
    },
    {
     "game": "squish_split",
@@ -161,6 +149,13 @@
     "views": 6453,
     "likes": 38,
     "avg_views": 922
+   },
+   {
+    "game": "ring_battle",
+    "videos": 19,
+    "views": 16910,
+    "likes": 160,
+    "avg_views": 890
    },
    {
     "game": "ring_escape",
@@ -219,139 +214,8 @@
     "avg_views": 6
    }
   ],
-  "daily": [
-   {
-    "date": "2026-11-15",
-    "views": 2294,
-    "subs": 4
-   },
-   {
-    "date": "2026-11-16",
-    "views": 4150,
-    "subs": 6
-   },
-   {
-    "date": "2026-11-17",
-    "views": 3296,
-    "subs": 3
-   },
-   {
-    "date": "2026-11-18",
-    "views": 2446,
-    "subs": 0
-   },
-   {
-    "date": "2026-11-19",
-    "views": 1643,
-    "subs": 1
-   },
-   {
-    "date": "2026-11-20",
-    "views": 612,
-    "subs": 2
-   },
-   {
-    "date": "2026-11-21",
-    "views": 2095,
-    "subs": 1
-   },
-   {
-    "date": "2026-11-22",
-    "views": 2320,
-    "subs": 2
-   },
-   {
-    "date": "2026-11-23",
-    "views": 1462,
-    "subs": 2
-   },
-   {
-    "date": "2026-11-24",
-    "views": 2147,
-    "subs": 2
-   },
-   {
-    "date": "2026-11-25",
-    "views": 371,
-    "subs": 0
-   },
-   {
-    "date": "2026-11-26",
-    "views": 2695,
-    "subs": 5
-   },
-   {
-    "date": "2026-11-27",
-    "views": 2394,
-    "subs": 1
-   },
-   {
-    "date": "2026-11-28",
-    "views": 3260,
-    "subs": 0
-   },
-   {
-    "date": "2026-11-29",
-    "views": 929,
-    "subs": 2
-   },
-   {
-    "date": "2026-11-30",
-    "views": 2655,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-01",
-    "views": 2917,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-02",
-    "views": 2043,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-03",
-    "views": 2988,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-04",
-    "views": 1509,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-05",
-    "views": 1536,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-06",
-    "views": 2541,
-    "subs": 3
-   },
-   {
-    "date": "2026-12-07",
-    "views": 522,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-08",
-    "views": 361,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-09",
-    "views": 1350,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-10",
-    "views": 1548,
-    "subs": 1
-   }
-  ],
-  "last_48h": 3146
+  "daily": [],
+  "last_48h": 2315
  },
  "social": null,
  "social_age_h": null,
@@ -479,7 +343,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 2853,
+  "yt_views": 3007,
   "tt_views": null,
   "ig_views": null
  }
