@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:05:01-08:00",
+ "updated": "2026-12-13T03:05:01-08:00",
  "youtube": {
   "subs": 90,
   "views": 136565,
@@ -18,7 +18,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 958,
+    "views": 961,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -27,7 +27,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 928,
+    "views": 834,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -36,8 +36,8 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 317,
-    "likes": 6,
+    "views": 367,
+    "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
    },
@@ -45,7 +45,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-12T03:00:04Z",
-    "views": 999,
+    "views": 1023,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
@@ -63,7 +63,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 987,
+    "views": 901,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -90,7 +90,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 551,
+    "views": 553,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -133,22 +133,22 @@
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 21085,
+    "views": 20991,
     "likes": 225,
-    "avg_views": 958
-   },
-   {
-    "game": "ring_battle",
-    "videos": 19,
-    "views": 17870,
-    "likes": 174,
-    "avg_views": 941
+    "avg_views": 954
    },
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6585,
+    "views": 6609,
     "likes": 39,
+    "avg_views": 944
+   },
+   {
+    "game": "ring_battle",
+    "videos": 19,
+    "views": 17873,
+    "likes": 174,
     "avg_views": 941
    },
    {
@@ -182,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 18,
-    "views": 9731,
-    "likes": 87,
-    "avg_views": 541
+    "views": 9697,
+    "likes": 89,
+    "avg_views": 539
    },
    {
     "game": "maze_race",
@@ -335,7 +335,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4228
+  "last_48h": 4125
  },
  "social": null,
  "social_age_h": null,
