@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:05:02-08:00",
+ "updated": "2026-12-12T21:05:02-08:00",
  "youtube": {
   "subs": 89,
   "views": 136565,
@@ -18,8 +18,8 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 116,
-    "likes": 3,
+    "views": 343,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
    },
@@ -27,7 +27,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 494,
+    "views": 605,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -36,8 +36,8 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 171,
-    "likes": 2,
+    "views": 190,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
    },
@@ -45,7 +45,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-12T03:00:04Z",
-    "views": 867,
+    "views": 869,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
@@ -63,7 +63,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-11T18:00:22Z",
-    "views": 898,
+    "views": 899,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=X2jry6It-AU"
@@ -72,7 +72,7 @@
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 936,
+    "views": 938,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
@@ -90,7 +90,7 @@
     "title": "BOOMERANG vs SHURIKEN vs DOUBLESHOT vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-10T18:00:12Z",
-    "views": 551,
+    "views": 549,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=YxZqGtiz7rg"
@@ -99,7 +99,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-10T03:00:03Z",
-    "views": 1049,
+    "views": 1050,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=LdR6Ni8HmCk"
@@ -126,30 +126,30 @@
    {
     "game": "glass_break",
     "videos": 13,
-    "views": 13262,
+    "views": 13264,
     "likes": 82,
     "avg_views": 1020
    },
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 20651,
+    "views": 20762,
     "likes": 224,
-    "avg_views": 939
+    "avg_views": 944
    },
    {
     "game": "squish_split",
     "videos": 7,
-    "views": 6453,
+    "views": 6455,
     "likes": 38,
     "avg_views": 922
    },
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 17025,
-    "likes": 163,
-    "avg_views": 896
+    "views": 17254,
+    "likes": 167,
+    "avg_views": 908
    },
    {
     "game": "ring_escape",
@@ -161,7 +161,7 @@
    {
     "game": "paint_war",
     "videos": 15,
-    "views": 10803,
+    "views": 10804,
     "likes": 55,
     "avg_views": 720
    },
@@ -182,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 18,
-    "views": 9496,
-    "likes": 83,
-    "avg_views": 528
+    "views": 9514,
+    "likes": 84,
+    "avg_views": 529
    },
    {
     "game": "maze_race",
@@ -340,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2584
+  "last_48h": 2944
  },
  "social": null,
  "social_age_h": null,
