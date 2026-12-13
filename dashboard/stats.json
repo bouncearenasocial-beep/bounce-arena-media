@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:05:02-08:00",
+ "updated": "2026-12-12T23:05:02-08:00",
  "youtube": {
   "subs": 89,
   "views": 136565,
@@ -18,17 +18,17 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 343,
-    "likes": 7,
-    "comments": 0,
+    "views": 685,
+    "likes": 13,
+    "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
    },
    {
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 605,
-    "likes": 6,
+    "views": 809,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
    },
@@ -36,8 +36,8 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 190,
-    "likes": 3,
+    "views": 207,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
    },
@@ -133,9 +133,16 @@
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 20762,
-    "likes": 224,
-    "avg_views": 944
+    "views": 20966,
+    "likes": 225,
+    "avg_views": 953
+   },
+   {
+    "game": "ring_battle",
+    "videos": 19,
+    "views": 17596,
+    "likes": 173,
+    "avg_views": 926
    },
    {
     "game": "squish_split",
@@ -143,13 +150,6 @@
     "views": 6455,
     "likes": 38,
     "avg_views": 922
-   },
-   {
-    "game": "ring_battle",
-    "videos": 19,
-    "views": 17254,
-    "likes": 167,
-    "avg_views": 908
    },
    {
     "game": "ring_escape",
@@ -182,9 +182,9 @@
    {
     "game": "turf_war",
     "videos": 18,
-    "views": 9514,
-    "likes": 84,
-    "avg_views": 529
+    "views": 9531,
+    "likes": 86,
+    "avg_views": 530
    },
    {
     "game": "maze_race",
@@ -340,7 +340,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2944
+  "last_48h": 3507
  },
  "social": null,
  "social_age_h": null,
@@ -468,7 +468,7 @@
  "problems": [],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 3007,
+  "yt_views": 1650,
   "tt_views": null,
   "ig_views": null
  }
