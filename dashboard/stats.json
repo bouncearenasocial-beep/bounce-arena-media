@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-14T08:05:02-08:00",
+ "updated": "2026-12-14T09:05:03-08:00",
  "youtube": {
   "subs": 91,
-  "views": 140029,
+  "views": 141845,
   "videos": 214,
   "recent": [
    {
     "title": "SWORD or SHURIKEN? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-14T03:00:03Z",
-    "views": 886,
+    "views": 892,
     "likes": 7,
     "comments": 1,
     "url": "https://youtube.com/watch?v=-L0HiVLkdxo"
@@ -18,7 +18,7 @@
     "title": "Follow the Gold Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-13T22:00:25Z",
-    "views": 876,
+    "views": 870,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
@@ -36,7 +36,7 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 927,
+    "views": 923,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
@@ -54,7 +54,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 1006,
+    "views": 1007,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -63,7 +63,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 1050,
+    "views": 1051,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -72,7 +72,7 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 855,
+    "views": 899,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
@@ -117,18 +117,21 @@
   "upcoming": [
    {
     "time": "2026-12-14T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "DOUBLESHOT vs BOW \ud83c\udfa8 Total Takeover or Photo Finish?"
+   },
+   {
+    "time": "2026-12-14T22:00:00Z",
+    "game": "algo_war",
+    "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!"
+   },
+   {
+    "time": "2026-12-15T03:00:00Z",
+    "game": "paint_war",
+    "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8"
    }
   ],
   "by_game": [
-   {
-    "game": "gravity_race",
-    "videos": 1,
-    "views": 1274,
-    "likes": 3,
-    "avg_views": 1274
-   },
    {
     "game": "glass_break",
     "videos": 12,
@@ -139,16 +142,9 @@
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 21207,
+    "views": 21208,
     "likes": 225,
     "avg_views": 964
-   },
-   {
-    "game": "ring_battle",
-    "videos": 19,
-    "views": 17920,
-    "likes": 174,
-    "avg_views": 943
    },
    {
     "game": "squish_split",
@@ -156,6 +152,13 @@
     "views": 5612,
     "likes": 35,
     "avg_views": 935
+   },
+   {
+    "game": "ring_battle",
+    "videos": 17,
+    "views": 15538,
+    "likes": 154,
+    "avg_views": 914
    },
    {
     "game": "ring_escape",
@@ -174,28 +177,28 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 9273,
+    "views": 9279,
     "likes": 77,
-    "avg_views": 713
+    "avg_views": 714
    },
    {
     "game": "turf_war",
-    "videos": 18,
-    "views": 10681,
-    "likes": 87,
-    "avg_views": 593
+    "videos": 19,
+    "views": 11253,
+    "likes": 94,
+    "avg_views": 592
    },
    {
     "game": "tournament",
     "videos": 40,
-    "views": 22549,
-    "likes": 200,
-    "avg_views": 564
+    "views": 23062,
+    "likes": 197,
+    "avg_views": 577
    },
    {
     "game": "brain_teaser",
     "videos": 19,
-    "views": 7836,
+    "views": 7830,
     "likes": 52,
     "avg_views": 412
    },
@@ -208,10 +211,10 @@
    },
    {
     "game": "weekly_compilation",
-    "videos": 10,
-    "views": 52,
+    "videos": 9,
+    "views": 50,
     "likes": 0,
-    "avg_views": 5
+    "avg_views": 6
    }
   ],
   "daily": [
@@ -341,15 +344,15 @@
     "subs": 2
    }
   ],
-  "last_48h": 5614
+  "last_48h": 5656
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-14 08:00:01",
-   "done": false,
-   "failures": 0
+   "done": true,
+   "failures": 1
   },
   "sleep": {
    "start": "2026-12-12 01:00:01",
@@ -366,7 +369,7 @@
   "Bounce Arena Daily": {
    "next": "12/15/2026 8:00:00 AM",
    "last": "12/14/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
@@ -466,10 +469,12 @@
    }
   ]
  },
- "problems": [],
+ "problems": [
+  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
+ ],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 3464,
+  "yt_views": 2756,
   "tt_views": null,
   "ig_views": null
  }
