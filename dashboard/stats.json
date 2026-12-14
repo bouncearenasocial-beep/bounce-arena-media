@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:05:02-08:00",
+ "updated": "2026-12-14T02:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 140029,
@@ -9,8 +9,8 @@
     "title": "SWORD or SHURIKEN? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-14T03:00:03Z",
-    "views": 351,
-    "likes": 4,
+    "views": 428,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-L0HiVLkdxo"
    },
@@ -18,8 +18,8 @@
     "title": "Follow the Gold Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-13T22:00:25Z",
-    "views": 564,
-    "likes": 3,
+    "views": 621,
+    "likes": 4,
     "comments": 2,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
    },
@@ -36,7 +36,7 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 926,
+    "views": 927,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
@@ -63,7 +63,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 1048,
+    "views": 1039,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -133,9 +133,9 @@
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 21205,
+    "views": 21196,
     "likes": 225,
-    "avg_views": 964
+    "avg_views": 963
    },
    {
     "game": "ring_battle",
@@ -168,14 +168,14 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 8738,
-    "likes": 74,
-    "avg_views": 672
+    "views": 8815,
+    "likes": 76,
+    "avg_views": 678
    },
    {
     "game": "turf_war",
     "videos": 19,
-    "views": 11187,
+    "views": 11188,
     "likes": 94,
     "avg_views": 589
    },
@@ -196,9 +196,9 @@
    {
     "game": "brain_teaser",
     "videos": 19,
-    "views": 7524,
-    "likes": 50,
-    "avg_views": 396
+    "views": 7581,
+    "likes": 51,
+    "avg_views": 399
    },
    {
     "game": "weekly_compilation",
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4738
+  "last_48h": 4864
  },
  "social": null,
  "social_age_h": null,
