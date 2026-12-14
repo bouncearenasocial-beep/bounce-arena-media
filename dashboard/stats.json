@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:05:02-08:00",
+ "updated": "2026-12-14T01:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 140029,
@@ -9,8 +9,8 @@
     "title": "SWORD or SHURIKEN? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-14T03:00:03Z",
-    "views": 292,
-    "likes": 3,
+    "views": 351,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-L0HiVLkdxo"
    },
@@ -18,7 +18,7 @@
     "title": "Follow the Gold Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-13T22:00:25Z",
-    "views": 561,
+    "views": 564,
     "likes": 3,
     "comments": 2,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
@@ -36,7 +36,7 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 924,
+    "views": 926,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
@@ -63,7 +63,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 1039,
+    "views": 1048,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -72,7 +72,7 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 806,
+    "views": 830,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
@@ -133,9 +133,9 @@
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 21196,
+    "views": 21205,
     "likes": 225,
-    "avg_views": 963
+    "avg_views": 964
    },
    {
     "game": "ring_battle",
@@ -168,9 +168,16 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 8679,
-    "likes": 73,
-    "avg_views": 668
+    "views": 8738,
+    "likes": 74,
+    "avg_views": 672
+   },
+   {
+    "game": "turf_war",
+    "videos": 19,
+    "views": 11187,
+    "likes": 94,
+    "avg_views": 589
    },
    {
     "game": "tournament",
@@ -178,13 +185,6 @@
     "views": 24706,
     "likes": 210,
     "avg_views": 588
-   },
-   {
-    "game": "turf_war",
-    "videos": 19,
-    "views": 11161,
-    "likes": 94,
-    "avg_views": 587
    },
    {
     "game": "maze_race",
@@ -196,7 +196,7 @@
    {
     "game": "brain_teaser",
     "videos": 19,
-    "views": 7521,
+    "views": 7524,
     "likes": 50,
     "avg_views": 396
    },
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4641
+  "last_48h": 4738
  },
  "social": null,
  "social_age_h": null,
