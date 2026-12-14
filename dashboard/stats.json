@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:05:02-08:00",
+ "updated": "2026-12-14T08:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 140029,
@@ -18,7 +18,7 @@
     "title": "Follow the Gold Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-13T22:00:25Z",
-    "views": 674,
+    "views": 876,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
@@ -72,7 +72,7 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 859,
+    "views": 855,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
@@ -114,7 +114,13 @@
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-14T18:00:00Z",
+    "game": "other",
+    "title": "DOUBLESHOT vs BOW \ud83c\udfa8 Total Takeover or Photo Finish?"
+   }
+  ],
   "by_game": [
    {
     "game": "gravity_race",
@@ -174,17 +180,24 @@
    },
    {
     "game": "turf_war",
-    "videos": 19,
-    "views": 11217,
-    "likes": 94,
-    "avg_views": 590
+    "videos": 18,
+    "views": 10681,
+    "likes": 87,
+    "avg_views": 593
    },
    {
     "game": "tournament",
-    "videos": 42,
-    "views": 24706,
-    "likes": 210,
-    "avg_views": 588
+    "videos": 40,
+    "views": 22549,
+    "likes": 200,
+    "avg_views": 564
+   },
+   {
+    "game": "brain_teaser",
+    "videos": 19,
+    "views": 7836,
+    "likes": 52,
+    "avg_views": 412
    },
    {
     "game": "maze_race",
@@ -194,18 +207,11 @@
     "avg_views": 406
    },
    {
-    "game": "brain_teaser",
-    "videos": 19,
-    "views": 7634,
-    "likes": 52,
-    "avg_views": 402
-   },
-   {
     "game": "weekly_compilation",
-    "videos": 9,
-    "views": 50,
+    "videos": 10,
+    "views": 52,
     "likes": 0,
-    "avg_views": 6
+    "avg_views": 5
    }
   ],
   "daily": [
@@ -335,14 +341,14 @@
     "subs": 2
    }
   ],
-  "last_48h": 5416
+  "last_48h": 5614
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-13 08:00:01",
-   "done": true,
+   "start": "2026-12-14 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -358,9 +364,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/14/2026 8:00:00 AM",
-   "last": "12/13/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/15/2026 8:00:00 AM",
+   "last": "12/14/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
