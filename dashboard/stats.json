@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-14T13:05:02-08:00",
+ "updated": "2026-12-14T14:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 141845,
-  "videos": 215,
+  "videos": 216,
   "recent": [
+   {
+    "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
+    "game": "algo_war",
+    "published": "2026-12-14T22:00:26Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=QgF0fdRXPFA"
+   },
    {
     "title": "DOUBLESHOT vs BOW \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
@@ -27,7 +36,7 @@
     "title": "Follow the Gold Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-13T22:00:25Z",
-    "views": 870,
+    "views": 873,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
@@ -45,7 +54,7 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 923,
+    "views": 924,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
@@ -63,7 +72,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 1007,
+    "views": 1012,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -72,7 +81,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 1051,
+    "views": 1052,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -81,7 +90,7 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 899,
+    "views": 920,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ynaq_aS9Ymg"
-   },
-   {
-    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-11T18:00:22Z",
-    "views": 1002,
-    "likes": 6,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=X2jry6It-AU"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-14T22:00:00Z",
-    "game": "algo_war",
-    "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!"
-   },
    {
     "time": "2026-12-15T03:00:00Z",
     "game": "paint_war",
@@ -135,13 +130,6 @@
     "avg_views": 998
    },
    {
-    "game": "algo_war",
-    "videos": 22,
-    "views": 21208,
-    "likes": 225,
-    "avg_views": 964
-   },
-   {
     "game": "squish_split",
     "videos": 6,
     "views": 5612,
@@ -149,9 +137,16 @@
     "avg_views": 935
    },
    {
+    "game": "algo_war",
+    "videos": 23,
+    "views": 21209,
+    "likes": 225,
+    "avg_views": 922
+   },
+   {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15538,
+    "views": 15543,
     "likes": 154,
     "avg_views": 914
    },
@@ -186,14 +181,14 @@
    {
     "game": "turf_war",
     "videos": 20,
-    "views": 11253,
+    "views": 11275,
     "likes": 94,
-    "avg_views": 563
+    "avg_views": 564
    },
    {
     "game": "brain_teaser",
     "videos": 19,
-    "views": 7830,
+    "views": 7833,
     "likes": 52,
     "avg_views": 412
    },
@@ -344,7 +339,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4758
+  "last_48h": 3716
  },
  "social": null,
  "social_age_h": null,
