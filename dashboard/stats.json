@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:05:01-08:00",
+ "updated": "2026-12-13T16:05:02-08:00",
  "youtube": {
   "subs": 90,
   "views": 139089,
@@ -9,9 +9,9 @@
     "title": "Follow the Gold Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-13T22:00:25Z",
-    "views": 10,
-    "likes": 0,
-    "comments": 0,
+    "views": 207,
+    "likes": 2,
+    "comments": 1,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
    },
    {
@@ -27,8 +27,8 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 524,
-    "likes": 1,
+    "views": 634,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
    },
@@ -54,7 +54,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 936,
+    "views": 935,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -139,7 +139,7 @@
    {
     "game": "algo_war",
     "videos": 22,
-    "views": 21094,
+    "views": 21093,
     "likes": 225,
     "avg_views": 959
    },
@@ -188,9 +188,9 @@
    {
     "game": "turf_war",
     "videos": 19,
-    "views": 10713,
-    "likes": 93,
-    "avg_views": 564
+    "views": 10823,
+    "likes": 94,
+    "avg_views": 570
    },
    {
     "game": "maze_race",
@@ -202,9 +202,9 @@
    {
     "game": "brain_teaser",
     "videos": 19,
-    "views": 6971,
-    "likes": 47,
-    "avg_views": 367
+    "views": 7167,
+    "likes": 49,
+    "avg_views": 377
    },
    {
     "game": "weekly_compilation",
@@ -346,7 +346,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4271
+  "last_48h": 4577
  },
  "social": null,
  "social_age_h": null,
