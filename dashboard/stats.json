@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:05:02-08:00",
+ "updated": "2026-12-14T07:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 140029,
@@ -9,7 +9,7 @@
     "title": "SWORD or SHURIKEN? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-14T03:00:03Z",
-    "views": 800,
+    "views": 886,
     "likes": 7,
     "comments": 1,
     "url": "https://youtube.com/watch?v=-L0HiVLkdxo"
@@ -54,7 +54,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 1005,
+    "views": 1006,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -72,7 +72,7 @@
     "title": "DOUBLESHOT vs SHURIKEN vs BOOMERANG vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-12T18:00:38Z",
-    "views": 832,
+    "views": 859,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=1FiQRfiddao"
@@ -108,7 +108,7 @@
     "title": "Can the Balls Break 1,356 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-11T03:00:33Z",
-    "views": 951,
+    "views": 952,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=cm4-5zim9YA"
@@ -126,7 +126,7 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11975,
+    "views": 11976,
     "likes": 75,
     "avg_views": 998
    },
@@ -140,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 19,
-    "views": 17919,
+    "views": 17920,
     "likes": 174,
     "avg_views": 943
    },
@@ -168,16 +168,16 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 9187,
+    "views": 9273,
     "likes": 77,
-    "avg_views": 707
+    "avg_views": 713
    },
    {
     "game": "turf_war",
     "videos": 19,
-    "views": 11190,
+    "views": 11217,
     "likes": 94,
-    "avg_views": 589
+    "avg_views": 590
    },
    {
     "game": "tournament",
@@ -335,7 +335,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 5302
+  "last_48h": 5416
  },
  "social": null,
  "social_age_h": null,
