@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:05:02-08:00",
+ "updated": "2026-12-15T09:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 142476,
@@ -117,24 +117,34 @@
   "upcoming": [
    {
     "time": "2026-12-15T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "SHURIKEN vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?"
+   },
+   {
+    "time": "2026-12-15T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "Find the Odd One Out \ud83d\udc40 3 Levels"
+   },
+   {
+    "time": "2026-12-16T03:00:00Z",
+    "game": "maze_race",
+    "title": "Who Escapes the Lava Maze First? \ud83d\udd25"
    }
   ],
   "by_game": [
    {
     "game": "glass_break",
-    "videos": 12,
-    "views": 11977,
-    "likes": 75,
-    "avg_views": 998
+    "videos": 11,
+    "views": 11225,
+    "likes": 73,
+    "avg_views": 1020
    },
    {
     "game": "algo_war",
-    "videos": 22,
-    "views": 21085,
-    "likes": 214,
-    "avg_views": 958
+    "videos": 23,
+    "views": 22177,
+    "likes": 233,
+    "avg_views": 964
    },
    {
     "game": "squish_split",
@@ -166,10 +176,10 @@
    },
    {
     "game": "paint_war",
-    "videos": 13,
-    "views": 8662,
-    "likes": 45,
-    "avg_views": 666
+    "videos": 12,
+    "views": 7624,
+    "likes": 41,
+    "avg_views": 635
    },
    {
     "game": "tournament",
@@ -341,8 +351,8 @@
  "runs": {
   "daily": {
    "start": "2026-12-15 08:00:02",
-   "done": false,
-   "failures": 0
+   "done": true,
+   "failures": 1
   },
   "sleep": {
    "start": "2026-12-12 01:00:01",
@@ -359,7 +369,7 @@
   "Bounce Arena Daily": {
    "next": "12/16/2026 8:00:00 AM",
    "last": "12/15/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
@@ -459,10 +469,12 @@
    }
   ]
  },
- "problems": [],
+ "problems": [
+  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
+ ],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 2447,
+  "yt_views": 631,
   "tt_views": null,
   "ig_views": null
  }
