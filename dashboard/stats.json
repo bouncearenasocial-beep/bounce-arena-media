@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:05:02-08:00",
+ "updated": "2026-12-14T18:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 141845,
@@ -9,7 +9,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-14T22:00:26Z",
-    "views": 578,
+    "views": 712,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QgF0fdRXPFA"
@@ -54,7 +54,7 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 925,
+    "views": 924,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
@@ -125,16 +125,16 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11977,
+    "views": 11976,
     "likes": 75,
     "avg_views": 998
    },
    {
     "game": "algo_war",
     "videos": 23,
-    "views": 21787,
+    "views": 21921,
     "likes": 234,
-    "avg_views": 947
+    "avg_views": 953
    },
    {
     "game": "squish_split",
@@ -181,7 +181,7 @@
    {
     "game": "turf_war",
     "videos": 20,
-    "views": 11278,
+    "views": 11277,
     "likes": 94,
     "avg_views": 564
    },
@@ -339,7 +339,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4300
+  "last_48h": 4433
  },
  "social": null,
  "social_age_h": null,
