@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-14T18:05:02-08:00",
+ "updated": "2026-12-14T20:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 141845,
-  "videos": 216,
+  "videos": 217,
   "recent": [
+   {
+    "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
+    "game": "paint_war",
+    "published": "2026-12-15T03:00:02Z",
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=CK2uE9pFolg"
+   },
    {
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-14T22:00:26Z",
-    "views": 712,
-    "likes": 9,
+    "views": 950,
+    "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QgF0fdRXPFA"
    },
@@ -18,7 +27,7 @@
     "title": "DOUBLESHOT vs BOW \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-14T18:00:14Z",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=UMA0y0XXG5k"
@@ -36,7 +45,7 @@
     "title": "Follow the Gold Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-13T22:00:25Z",
-    "views": 876,
+    "views": 877,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
@@ -54,7 +63,7 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 924,
+    "views": 925,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
@@ -72,7 +81,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 1012,
+    "views": 1016,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -81,7 +90,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 1052,
+    "views": 1053,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -103,38 +112,23 @@
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
-   },
-   {
-    "title": "Can You Find These 4 Shapes in Order? \ud83e\udde0",
-    "game": "brain_teaser",
-    "published": "2026-12-11T22:00:03Z",
-    "views": 40,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=ynaq_aS9Ymg"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-15T03:00:00Z",
-    "game": "paint_war",
-    "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11976,
+    "views": 11977,
     "likes": 75,
     "avg_views": 998
    },
    {
     "game": "algo_war",
     "videos": 23,
-    "views": 21921,
-    "likes": 234,
-    "avg_views": 953
+    "views": 22160,
+    "likes": 233,
+    "avg_views": 963
    },
    {
     "game": "squish_split",
@@ -146,9 +140,9 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15543,
+    "views": 15548,
     "likes": 154,
-    "avg_views": 914
+    "avg_views": 915
    },
    {
     "game": "ring_escape",
@@ -158,18 +152,18 @@
     "avg_views": 776
    },
    {
-    "game": "paint_war",
-    "videos": 12,
-    "views": 8578,
-    "likes": 45,
-    "avg_views": 715
-   },
-   {
     "game": "ball_battle",
     "videos": 13,
     "views": 9281,
     "likes": 77,
     "avg_views": 714
+   },
+   {
+    "game": "paint_war",
+    "videos": 13,
+    "views": 8582,
+    "likes": 45,
+    "avg_views": 660
    },
    {
     "game": "tournament",
@@ -181,14 +175,14 @@
    {
     "game": "turf_war",
     "videos": 20,
-    "views": 11277,
+    "views": 11279,
     "likes": 94,
     "avg_views": 564
    },
    {
     "game": "brain_teaser",
     "videos": 19,
-    "views": 7836,
+    "views": 7837,
     "likes": 52,
     "avg_views": 412
    },
@@ -339,7 +333,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4433
+  "last_48h": 3655
  },
  "social": null,
  "social_age_h": null,
@@ -469,7 +463,7 @@
  ],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 2756,
+  "yt_views": 1816,
   "tt_views": null,
   "ig_views": null
  }
