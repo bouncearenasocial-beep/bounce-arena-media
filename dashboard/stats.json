@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:05:02-08:00",
+ "updated": "2026-12-15T08:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 142476,
@@ -9,7 +9,7 @@
     "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-15T03:00:02Z",
-    "views": 78,
+    "views": 84,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CK2uE9pFolg"
@@ -114,7 +114,13 @@
     "url": "https://youtube.com/watch?v=BY3ALQLwOTA"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-15T18:00:00Z",
+    "game": "other",
+    "title": "SHURIKEN vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
@@ -125,10 +131,10 @@
    },
    {
     "game": "algo_war",
-    "videos": 23,
-    "views": 22177,
-    "likes": 233,
-    "avg_views": 964
+    "videos": 22,
+    "views": 21085,
+    "likes": 214,
+    "avg_views": 958
    },
    {
     "game": "squish_split",
@@ -139,10 +145,10 @@
    },
    {
     "game": "ring_battle",
-    "videos": 17,
-    "views": 15548,
-    "likes": 154,
-    "avg_views": 915
+    "videos": 18,
+    "views": 16643,
+    "likes": 163,
+    "avg_views": 925
    },
    {
     "game": "ring_escape",
@@ -161,16 +167,16 @@
    {
     "game": "paint_war",
     "videos": 13,
-    "views": 8656,
+    "views": 8662,
     "likes": 45,
     "avg_views": 666
    },
    {
     "game": "tournament",
     "videos": 40,
-    "views": 23062,
-    "likes": 197,
-    "avg_views": 577
+    "views": 23112,
+    "likes": 204,
+    "avg_views": 578
    },
    {
     "game": "turf_war",
@@ -328,15 +334,15 @@
     "subs": 0
    }
   ],
-  "last_48h": 4052
+  "last_48h": 4058
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-14 08:00:01",
-   "done": true,
-   "failures": 1
+   "start": "2026-12-15 08:00:02",
+   "done": false,
+   "failures": 0
   },
   "sleep": {
    "start": "2026-12-12 01:00:01",
@@ -351,9 +357,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/15/2026 8:00:00 AM",
-   "last": "12/14/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/16/2026 8:00:00 AM",
+   "last": "12/15/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
@@ -453,9 +459,7 @@
    }
   ]
  },
- "problems": [
-  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
- ],
+ "problems": [],
  "delta_24h": {
   "yt_subs": 0,
   "yt_views": 2447,
