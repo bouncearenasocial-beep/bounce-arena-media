@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T22:05:02-08:00",
+ "updated": "2026-12-14T23:05:02-08:00",
  "youtube": {
   "subs": 91,
-  "views": 141845,
+  "views": 142476,
   "videos": 217,
   "recent": [
    {
@@ -18,7 +18,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-14T22:00:26Z",
-    "views": 950,
+    "views": 961,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QgF0fdRXPFA"
@@ -126,9 +126,9 @@
    {
     "game": "algo_war",
     "videos": 23,
-    "views": 22160,
+    "views": 22171,
     "likes": 233,
-    "avg_views": 963
+    "avg_views": 964
    },
    {
     "game": "squish_split",
@@ -333,7 +333,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3692
+  "last_48h": 3703
  },
  "social": null,
  "social_age_h": null,
@@ -462,8 +462,8 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 1,
-  "yt_views": 1816,
+  "yt_subs": 0,
+  "yt_views": 2447,
   "tt_views": null,
   "ig_views": null
  }
