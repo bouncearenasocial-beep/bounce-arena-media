@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-15T18:25:24-08:00",
+ "updated": "2026-12-15T19:05:02-08:00",
  "youtube": {
   "subs": 91,
-  "views": 143847,
-  "videos": 219,
+  "views": 143896,
+  "videos": 220,
   "recent": [
+   {
+    "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
+    "game": "maze_race",
+    "published": "2026-12-16T03:00:14Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=dI-s5h7UYtg"
+   },
    {
     "title": "Find the Odd One Out \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-15T22:00:31Z",
-    "views": 261,
+    "views": 296,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=MYxsoL3N-24"
@@ -103,24 +112,9 @@
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
-   },
-   {
-    "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
-    "game": "algo_war",
-    "published": "2026-12-12T22:00:08Z",
-    "views": 1053,
-    "likes": 7,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-16T03:00:00Z",
-    "game": "maze_race",
-    "title": "Who Escapes the Lava Maze First? \ud83d\udd25"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
@@ -188,16 +182,16 @@
    {
     "game": "brain_teaser",
     "videos": 20,
-    "views": 8240,
+    "views": 8275,
     "likes": 54,
-    "avg_views": 412
+    "avg_views": 414
    },
    {
     "game": "maze_race",
-    "videos": 5,
+    "videos": 6,
     "views": 2029,
     "likes": 11,
-    "avg_views": 406
+    "avg_views": 338
    },
    {
     "game": "weekly_compilation",
@@ -339,7 +333,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2326
+  "last_48h": 1421
  },
  "social": null,
  "social_age_h": null,
@@ -469,7 +463,7 @@
  ],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 2002,
+  "yt_views": 2051,
   "tt_views": null,
   "ig_views": null
  }
