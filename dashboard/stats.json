@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-16T09:05:01-08:00",
+ "updated": "2026-12-16T10:05:01-08:00",
  "youtube": {
   "subs": 92,
   "views": 145644,
-  "videos": 220,
+  "videos": 221,
   "recent": [
+   {
+    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-12-16T18:00:24Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
+   },
    {
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
@@ -18,7 +27,7 @@
     "title": "Find the Odd One Out \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-15T22:00:31Z",
-    "views": 843,
+    "views": 846,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=MYxsoL3N-24"
@@ -27,7 +36,7 @@
     "title": "SHURIKEN vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-15T18:00:20Z",
-    "views": 949,
+    "views": 946,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oF7LbK5U-0I"
@@ -36,7 +45,7 @@
     "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-15T03:00:02Z",
-    "views": 98,
+    "views": 102,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CK2uE9pFolg"
@@ -103,23 +112,9 @@
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=e7Z30NJZGhQ"
-   },
-   {
-    "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
-    "game": "ring_battle",
-    "published": "2026-12-13T03:00:24Z",
-    "views": 1022,
-    "likes": 14,
-    "comments": 1,
-    "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-16T18:00:00Z",
-    "game": "turf_war",
-    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8"
-   },
    {
     "time": "2026-12-16T22:00:00Z",
     "game": "algo_war",
@@ -149,7 +144,7 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16649,
+    "views": 16650,
     "likes": 163,
     "avg_views": 925
    },
@@ -177,16 +172,9 @@
    {
     "game": "paint_war",
     "videos": 12,
-    "views": 7638,
+    "views": 7642,
     "likes": 41,
-    "avg_views": 636
-   },
-   {
-    "game": "turf_war",
-    "videos": 21,
-    "views": 12351,
-    "likes": 104,
-    "avg_views": 588
+    "avg_views": 637
    },
    {
     "game": "tournament",
@@ -194,6 +182,13 @@
     "views": 22700,
     "likes": 204,
     "avg_views": 582
+   },
+   {
+    "game": "turf_war",
+    "videos": 22,
+    "views": 12348,
+    "likes": 104,
+    "avg_views": 561
    },
    {
     "game": "maze_race",
@@ -205,7 +200,7 @@
    {
     "game": "brain_teaser",
     "videos": 20,
-    "views": 8824,
+    "views": 8827,
     "likes": 59,
     "avg_views": 441
    },
@@ -474,7 +469,7 @@
  ],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 3168,
+  "yt_views": 1797,
   "tt_views": null,
   "ig_views": null
  }
