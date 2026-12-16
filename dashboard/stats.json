@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:05:02-08:00",
+ "updated": "2026-12-16T13:05:01-08:00",
  "youtube": {
   "subs": 92,
   "views": 145644,
@@ -9,8 +9,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 2,
-    "likes": 0,
+    "views": 92,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
    },
@@ -18,7 +18,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-16T03:00:14Z",
-    "views": 1041,
+    "views": 1059,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dI-s5h7UYtg"
@@ -27,7 +27,7 @@
     "title": "Find the Odd One Out \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-15T22:00:31Z",
-    "views": 856,
+    "views": 860,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=MYxsoL3N-24"
@@ -45,7 +45,7 @@
     "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-15T03:00:02Z",
-    "views": 103,
+    "views": 107,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CK2uE9pFolg"
@@ -72,7 +72,7 @@
     "title": "SWORD or SHURIKEN? \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-14T03:00:03Z",
-    "views": 944,
+    "views": 946,
     "likes": 7,
     "comments": 1,
     "url": "https://youtube.com/watch?v=-L0HiVLkdxo"
@@ -81,7 +81,7 @@
     "title": "Follow the Gold Ball \ud83d\udc40 Level 3 Is Brutal",
     "game": "brain_teaser",
     "published": "2026-12-13T22:00:25Z",
-    "views": 1020,
+    "views": 1021,
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
@@ -165,14 +165,14 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 9331,
+    "views": 9333,
     "likes": 77,
     "avg_views": 718
    },
    {
     "game": "paint_war",
     "videos": 12,
-    "views": 7643,
+    "views": 7647,
     "likes": 41,
     "avg_views": 637
    },
@@ -186,21 +186,21 @@
    {
     "game": "turf_war",
     "videos": 22,
-    "views": 12359,
-    "likes": 104,
-    "avg_views": 562
+    "views": 12449,
+    "likes": 105,
+    "avg_views": 566
    },
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 3070,
+    "views": 3088,
     "likes": 21,
-    "avg_views": 512
+    "avg_views": 515
    },
    {
     "game": "brain_teaser",
     "videos": 20,
-    "views": 8837,
+    "views": 8842,
     "likes": 59,
     "avg_views": 442
    },
@@ -344,7 +344,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3976
+  "last_48h": 4092
  },
  "social": null,
  "social_age_h": null,
