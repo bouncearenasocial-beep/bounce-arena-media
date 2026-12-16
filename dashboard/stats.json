@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:05:01-08:00",
+ "updated": "2026-12-15T17:05:02-08:00",
  "youtube": {
   "subs": 91,
   "views": 143847,
@@ -9,8 +9,8 @@
     "title": "Find the Odd One Out \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-15T22:00:31Z",
-    "views": 205,
-    "likes": 1,
+    "views": 234,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=MYxsoL3N-24"
    },
@@ -18,7 +18,7 @@
     "title": "SHURIKEN vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-15T18:00:20Z",
-    "views": 54,
+    "views": 68,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oF7LbK5U-0I"
@@ -27,7 +27,7 @@
     "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-15T03:00:02Z",
-    "views": 91,
+    "views": 90,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CK2uE9pFolg"
@@ -167,7 +167,7 @@
    {
     "game": "paint_war",
     "videos": 12,
-    "views": 7631,
+    "views": 7630,
     "likes": 41,
     "avg_views": 636
    },
@@ -181,16 +181,16 @@
    {
     "game": "turf_war",
     "videos": 21,
-    "views": 11453,
+    "views": 11467,
     "likes": 97,
-    "avg_views": 545
+    "avg_views": 546
    },
    {
     "game": "brain_teaser",
     "videos": 20,
-    "views": 8184,
-    "likes": 53,
-    "avg_views": 409
+    "views": 8213,
+    "likes": 54,
+    "avg_views": 411
    },
    {
     "game": "maze_race",
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2255
+  "last_48h": 2297
  },
  "social": null,
  "social_age_h": null,
