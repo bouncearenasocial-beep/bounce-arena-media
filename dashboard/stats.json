@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T05:05:01-08:00",
+ "updated": "2026-12-16T06:05:01-08:00",
  "youtube": {
-  "subs": 92,
+  "subs": 91,
   "views": 143896,
   "videos": 220,
   "recent": [
@@ -9,8 +9,8 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-16T03:00:14Z",
-    "views": 1006,
-    "likes": 9,
+    "views": 1026,
+    "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dI-s5h7UYtg"
    },
@@ -27,8 +27,8 @@
     "title": "SHURIKEN vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-15T18:00:20Z",
-    "views": 479,
-    "likes": 10,
+    "views": 603,
+    "likes": 13,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oF7LbK5U-0I"
    },
@@ -36,7 +36,7 @@
     "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-15T03:00:02Z",
-    "views": 92,
+    "views": 98,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CK2uE9pFolg"
@@ -108,7 +108,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 1021,
+    "views": 1022,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -126,9 +126,9 @@
    {
     "game": "algo_war",
     "videos": 23,
-    "views": 22225,
+    "views": 22231,
     "likes": 235,
-    "avg_views": 966
+    "avg_views": 967
    },
    {
     "game": "squish_split",
@@ -140,7 +140,7 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16648,
+    "views": 16649,
     "likes": 163,
     "avg_views": 925
    },
@@ -161,7 +161,7 @@
    {
     "game": "paint_war",
     "videos": 12,
-    "views": 7632,
+    "views": 7638,
     "likes": 41,
     "avg_views": 636
    },
@@ -175,16 +175,16 @@
    {
     "game": "turf_war",
     "videos": 21,
-    "views": 11880,
-    "likes": 106,
-    "avg_views": 566
+    "views": 12005,
+    "likes": 109,
+    "avg_views": 572
    },
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 3035,
-    "likes": 20,
-    "avg_views": 506
+    "views": 3055,
+    "likes": 21,
+    "avg_views": 509
    },
    {
     "game": "brain_teaser",
@@ -328,7 +328,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3076
+  "last_48h": 3226
  },
  "social": null,
  "social_age_h": null,
@@ -457,7 +457,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 0,
   "yt_views": 1420,
   "tt_views": null,
   "ig_views": null
