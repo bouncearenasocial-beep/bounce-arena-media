@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:05:01-08:00",
+ "updated": "2026-12-16T04:05:01-08:00",
  "youtube": {
   "subs": 91,
   "views": 143896,
@@ -9,8 +9,8 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-16T03:00:14Z",
-    "views": 791,
-    "likes": 10,
+    "views": 1006,
+    "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dI-s5h7UYtg"
    },
@@ -27,8 +27,8 @@
     "title": "SHURIKEN vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-15T18:00:20Z",
-    "views": 270,
-    "likes": 3,
+    "views": 311,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oF7LbK5U-0I"
    },
@@ -90,7 +90,7 @@
     "title": "BOMBER or THUNDER? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-13T18:00:37Z",
-    "views": 1044,
+    "views": 1045,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SXuVvcZNl30"
@@ -175,16 +175,16 @@
    {
     "game": "turf_war",
     "videos": 21,
-    "views": 11670,
-    "likes": 99,
-    "avg_views": 556
+    "views": 11712,
+    "likes": 100,
+    "avg_views": 558
    },
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 2820,
-    "likes": 21,
-    "avg_views": 470
+    "views": 3035,
+    "likes": 20,
+    "avg_views": 506
    },
    {
     "game": "brain_teaser",
@@ -328,7 +328,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2652
+  "last_48h": 2908
  },
  "social": null,
  "social_age_h": null,
