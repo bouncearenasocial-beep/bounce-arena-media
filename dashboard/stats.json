@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:05:02-08:00",
+ "updated": "2026-12-15T18:25:24-08:00",
  "youtube": {
   "subs": 91,
   "views": 143847,
@@ -9,7 +9,7 @@
     "title": "Find the Odd One Out \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-15T22:00:31Z",
-    "views": 234,
+    "views": 261,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=MYxsoL3N-24"
@@ -27,7 +27,7 @@
     "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-15T03:00:02Z",
-    "views": 90,
+    "views": 91,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CK2uE9pFolg"
@@ -36,7 +36,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-14T22:00:26Z",
-    "views": 962,
+    "views": 963,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QgF0fdRXPFA"
@@ -99,7 +99,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-13T03:00:24Z",
-    "views": 1018,
+    "views": 1021,
     "likes": 14,
     "comments": 1,
     "url": "https://youtube.com/watch?v=sXLRRUkbwXc"
@@ -108,7 +108,7 @@
     "title": "BOMBER vs SPORES: Which Algorithm Wins? \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-12T22:00:08Z",
-    "views": 1052,
+    "views": 1053,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SnlCGvB3SNQ"
@@ -132,7 +132,7 @@
    {
     "game": "algo_war",
     "videos": 23,
-    "views": 22171,
+    "views": 22173,
     "likes": 234,
     "avg_views": 964
    },
@@ -146,7 +146,7 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16645,
+    "views": 16648,
     "likes": 163,
     "avg_views": 925
    },
@@ -167,7 +167,7 @@
    {
     "game": "paint_war",
     "videos": 12,
-    "views": 7630,
+    "views": 7631,
     "likes": 41,
     "avg_views": 636
    },
@@ -188,9 +188,9 @@
    {
     "game": "brain_teaser",
     "videos": 20,
-    "views": 8213,
+    "views": 8240,
     "likes": 54,
-    "avg_views": 411
+    "avg_views": 412
    },
    {
     "game": "maze_race",
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2297
+  "last_48h": 2326
  },
  "social": null,
  "social_age_h": null,
