@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:05:02-08:00",
+ "updated": "2026-12-17T09:05:02-08:00",
  "youtube": {
   "subs": 92,
   "views": 147001,
@@ -27,7 +27,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 445,
+    "views": 391,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-12-17T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8"
+   },
+   {
+    "time": "2026-12-17T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels"
+   },
+   {
+    "time": "2026-12-18T03:00:00Z",
+    "game": "glass_break",
+    "title": "Multipliers vs a Wall of Glass \ud83d\udca5"
    }
   ],
   "by_game": [
@@ -130,18 +140,18 @@
     "avg_views": 1021
    },
    {
+    "game": "ring_battle",
+    "videos": 17,
+    "views": 15841,
+    "likes": 158,
+    "avg_views": 932
+   },
+   {
     "game": "algo_war",
     "videos": 24,
     "views": 22315,
     "likes": 237,
     "avg_views": 930
-   },
-   {
-    "game": "ring_battle",
-    "videos": 18,
-    "views": 16653,
-    "likes": 162,
-    "avg_views": 925
    },
    {
     "game": "squish_split",
@@ -172,18 +182,18 @@
     "avg_views": 638
    },
    {
-    "game": "turf_war",
-    "videos": 22,
-    "views": 12808,
-    "likes": 107,
-    "avg_views": 582
+    "game": "tournament",
+    "videos": 38,
+    "views": 22141,
+    "likes": 203,
+    "avg_views": 583
    },
    {
-    "game": "tournament",
-    "videos": 39,
-    "views": 22700,
-    "likes": 204,
-    "avg_views": 582
+    "game": "turf_war",
+    "videos": 22,
+    "views": 12754,
+    "likes": 107,
+    "avg_views": 580
    },
    {
     "game": "maze_race",
@@ -334,15 +344,15 @@
     "subs": 0
    }
   ],
-  "last_48h": 4458
+  "last_48h": 4404
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-17 08:00:02",
-   "done": false,
-   "failures": 0
+   "done": true,
+   "failures": 1
   },
   "sleep": {
    "start": "2026-12-12 01:00:01",
@@ -359,7 +369,7 @@
   "Bounce Arena Daily": {
    "next": "12/18/2026 8:00:00 AM",
    "last": "12/17/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
@@ -459,10 +469,12 @@
    }
   ]
  },
- "problems": [],
+ "problems": [
+  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
+ ],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 3105,
+  "yt_views": 1357,
   "tt_views": null,
   "ig_views": null
  }
