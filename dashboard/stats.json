@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:05:01-08:00",
+ "updated": "2026-12-16T20:05:02-08:00",
  "youtube": {
   "subs": 92,
   "views": 147001,
@@ -9,7 +9,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-17T03:00:03Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Y5xba-VusW0"
@@ -18,7 +18,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-16T22:00:26Z",
-    "views": 21,
+    "views": 28,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R-HH3LLclpg"
@@ -63,7 +63,7 @@
     "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-15T03:00:02Z",
-    "views": 116,
+    "views": 115,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CK2uE9pFolg"
@@ -126,7 +126,7 @@
    {
     "game": "algo_war",
     "videos": 24,
-    "views": 22260,
+    "views": 22267,
     "likes": 237,
     "avg_views": 928
    },
@@ -154,14 +154,14 @@
    {
     "game": "ring_escape",
     "videos": 7,
-    "views": 4659,
+    "views": 4660,
     "likes": 42,
     "avg_views": 666
    },
    {
     "game": "paint_war",
     "videos": 12,
-    "views": 7656,
+    "views": 7655,
     "likes": 41,
     "avg_views": 638
    },
@@ -333,7 +333,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3081
+  "last_48h": 3089
  },
  "social": null,
  "social_age_h": null,
