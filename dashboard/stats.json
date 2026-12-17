@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-17T09:05:02-08:00",
+ "updated": "2026-12-17T10:05:02-08:00",
  "youtube": {
   "subs": 92,
-  "views": 147001,
-  "videos": 223,
+  "views": 148305,
+  "videos": 224,
   "recent": [
+   {
+    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-12-17T18:00:17Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
+   },
    {
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
@@ -27,8 +36,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 391,
-    "likes": 3,
+    "views": 464,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
    },
@@ -103,23 +112,9 @@
     "likes": 5,
     "comments": 2,
     "url": "https://youtube.com/watch?v=WUh2Zum5xd8"
-   },
-   {
-    "title": "Bounce Arena Weekly #9: 21 Battles, Races & Showdowns \ud83c\udfc6",
-    "game": "weekly_compilation",
-    "published": "2026-12-13T20:00:23Z",
-    "views": 3,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=phOAOb7FAF4"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-17T18:00:00Z",
-    "game": "turf_war",
-    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8"
-   },
    {
     "time": "2026-12-17T22:00:00Z",
     "game": "brain_teaser",
@@ -190,10 +185,10 @@
    },
    {
     "game": "turf_war",
-    "videos": 22,
-    "views": 12754,
-    "likes": 107,
-    "avg_views": 580
+    "videos": 23,
+    "views": 12827,
+    "likes": 108,
+    "avg_views": 558
    },
    {
     "game": "maze_race",
@@ -344,7 +339,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4404
+  "last_48h": 3517
  },
  "social": null,
  "social_age_h": null,
@@ -474,7 +469,7 @@
  ],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 1357,
+  "yt_views": 2661,
   "tt_views": null,
   "ig_views": null
  }
