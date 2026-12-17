@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:05:01-08:00",
+ "updated": "2026-12-16T18:05:01-08:00",
  "youtube": {
   "subs": 92,
   "views": 145644,
@@ -9,8 +9,8 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-16T22:00:26Z",
-    "views": 2,
-    "likes": 0,
+    "views": 28,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R-HH3LLclpg"
    },
@@ -18,7 +18,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 130,
+    "views": 178,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
@@ -132,9 +132,9 @@
    {
     "game": "algo_war",
     "videos": 24,
-    "views": 22241,
-    "likes": 235,
-    "avg_views": 927
+    "views": 22267,
+    "likes": 237,
+    "avg_views": 928
    },
    {
     "game": "ring_battle",
@@ -181,9 +181,9 @@
    {
     "game": "turf_war",
     "videos": 22,
-    "views": 12488,
+    "views": 12536,
     "likes": 105,
-    "avg_views": 568
+    "avg_views": 570
    },
    {
     "game": "maze_race",
@@ -339,7 +339,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3127
+  "last_48h": 3201
  },
  "social": null,
  "social_age_h": null,
