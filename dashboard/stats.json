@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:05:01-08:00",
+ "updated": "2026-12-16T23:05:02-08:00",
  "youtube": {
   "subs": 92,
   "views": 147001,
@@ -9,9 +9,9 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-17T03:00:03Z",
-    "views": 393,
-    "likes": 4,
-    "comments": 0,
+    "views": 571,
+    "likes": 5,
+    "comments": 1,
     "url": "https://youtube.com/watch?v=Y5xba-VusW0"
    },
    {
@@ -147,9 +147,9 @@
    {
     "game": "ring_escape",
     "videos": 7,
-    "views": 5052,
-    "likes": 46,
-    "avg_views": 722
+    "views": 5230,
+    "likes": 47,
+    "avg_views": 747
    },
    {
     "game": "ball_battle",
@@ -333,7 +333,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3623
+  "last_48h": 3801
  },
  "social": null,
  "social_age_h": null,
