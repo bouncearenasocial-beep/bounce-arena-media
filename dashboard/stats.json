@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:05:02-08:00",
+ "updated": "2026-12-18T09:05:01-08:00",
  "youtube": {
   "subs": 93,
   "views": 149640,
@@ -9,7 +9,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 374,
+    "views": 422,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
@@ -27,7 +27,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-17T18:00:17Z",
-    "views": 247,
+    "views": 357,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
@@ -45,7 +45,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-16T22:00:26Z",
-    "views": 96,
+    "views": 99,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R-HH3LLclpg"
@@ -81,7 +81,7 @@
     "title": "SHURIKEN vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-15T18:00:20Z",
-    "views": 962,
+    "views": 961,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oF7LbK5U-0I"
@@ -99,7 +99,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-14T22:00:26Z",
-    "views": 1031,
+    "views": 1030,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QgF0fdRXPFA"
@@ -117,17 +117,27 @@
   "upcoming": [
    {
     "time": "2026-12-18T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?"
+   },
+   {
+    "time": "2026-12-18T22:00:00Z",
+    "game": "algo_war",
+    "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0"
+   },
+   {
+    "time": "2026-12-19T03:00:00Z",
+    "game": "ring_battle",
+    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6"
    }
   ],
   "by_game": [
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11602,
+    "views": 11650,
     "likes": 74,
-    "avg_views": 967
+    "avg_views": 971
    },
    {
     "game": "ring_battle",
@@ -139,7 +149,7 @@
    {
     "game": "algo_war",
     "videos": 24,
-    "views": 22345,
+    "views": 22347,
     "likes": 237,
     "avg_views": 931
    },
@@ -166,24 +176,24 @@
    },
    {
     "game": "paint_war",
-    "videos": 12,
-    "views": 7655,
-    "likes": 41,
-    "avg_views": 638
+    "videos": 11,
+    "views": 6644,
+    "likes": 40,
+    "avg_views": 604
    },
    {
     "game": "tournament",
-    "videos": 38,
-    "views": 22141,
+    "videos": 37,
+    "views": 21769,
     "likes": 203,
-    "avg_views": 583
+    "avg_views": 588
    },
    {
     "game": "turf_war",
     "videos": 23,
-    "views": 13282,
+    "views": 13391,
     "likes": 109,
-    "avg_views": 577
+    "avg_views": 582
    },
    {
     "game": "maze_race",
@@ -334,15 +344,15 @@
     "subs": 0
    }
   ],
-  "last_48h": 2940
+  "last_48h": 3101
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-18 08:00:01",
-   "done": false,
-   "failures": 0
+   "done": true,
+   "failures": 1
   },
   "sleep": {
    "start": "2026-12-12 01:00:01",
@@ -359,7 +369,7 @@
   "Bounce Arena Daily": {
    "next": "12/19/2026 8:00:00 AM",
    "last": "12/18/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/19/2026 12:00:00 AM",
@@ -459,7 +469,9 @@
    }
   ]
  },
- "problems": [],
+ "problems": [
+  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
+ ],
  "delta_24h": {
   "yt_subs": 1,
   "yt_views": 2639,
