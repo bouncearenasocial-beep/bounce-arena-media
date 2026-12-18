@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:05:02-08:00",
+ "updated": "2026-12-18T07:05:02-08:00",
  "youtube": {
   "subs": 93,
   "views": 148591,
@@ -9,7 +9,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 300,
+    "views": 338,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
@@ -18,7 +18,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 567,
+    "views": 615,
     "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -27,7 +27,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-17T18:00:17Z",
-    "views": 247,
+    "views": 272,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
@@ -45,7 +45,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-16T22:00:26Z",
-    "views": 96,
+    "views": 97,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R-HH3LLclpg"
@@ -54,8 +54,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 671,
-    "likes": 4,
+    "views": 664,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
    },
@@ -99,7 +99,7 @@
     "title": "12 Algorithms, 1 Board: Who Takes It All? \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-14T22:00:26Z",
-    "views": 1031,
+    "views": 1030,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QgF0fdRXPFA"
@@ -119,9 +119,9 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11528,
+    "views": 11566,
     "likes": 74,
-    "avg_views": 961
+    "avg_views": 964
    },
    {
     "game": "ring_battle",
@@ -175,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 23,
-    "views": 13282,
-    "likes": 109,
-    "avg_views": 577
+    "views": 13300,
+    "likes": 110,
+    "avg_views": 578
    },
    {
     "game": "maze_race",
@@ -189,9 +189,9 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9512,
+    "views": 9560,
     "likes": 69,
-    "avg_views": 453
+    "avg_views": 455
    },
    {
     "game": "weekly_compilation",
@@ -328,7 +328,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2818
+  "last_48h": 2923
  },
  "social": null,
  "social_age_h": null,
