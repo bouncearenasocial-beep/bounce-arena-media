@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:05:02-08:00",
+ "updated": "2026-12-18T03:05:02-08:00",
  "youtube": {
   "subs": 92,
   "views": 148591,
@@ -18,8 +18,8 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 391,
-    "likes": 7,
+    "views": 451,
+    "likes": 8,
     "comments": 1,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
    },
@@ -119,7 +119,7 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11403,
+    "views": 11404,
     "likes": 74,
     "avg_views": 950
    },
@@ -189,9 +189,9 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9336,
-    "likes": 66,
-    "avg_views": 445
+    "views": 9396,
+    "likes": 67,
+    "avg_views": 447
    },
    {
     "game": "weekly_compilation",
@@ -328,7 +328,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2413
+  "last_48h": 2473
  },
  "social": null,
  "social_age_h": null,
