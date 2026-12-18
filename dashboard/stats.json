@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:05:01-08:00",
+ "updated": "2026-12-18T15:05:01-08:00",
  "youtube": {
   "subs": 93,
   "views": 149640,
@@ -9,8 +9,8 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 0,
-    "likes": 0,
+    "views": 1,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
    },
@@ -36,7 +36,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 809,
+    "views": 840,
     "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -146,8 +146,8 @@
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 22349,
-    "likes": 237,
+    "views": 22350,
+    "likes": 238,
     "avg_views": 894
    },
    {
@@ -195,9 +195,9 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9754,
+    "views": 9785,
     "likes": 69,
-    "avg_views": 464
+    "avg_views": 466
    },
    {
     "game": "weekly_compilation",
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2695
+  "last_48h": 2727
  },
  "social": null,
  "social_age_h": null,
