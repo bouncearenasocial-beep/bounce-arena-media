@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-18T09:05:01-08:00",
+ "updated": "2026-12-18T10:05:02-08:00",
  "youtube": {
   "subs": 93,
   "views": 149640,
-  "videos": 226,
+  "videos": 227,
   "recent": [
+   {
+    "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
+    "game": "turf_war",
+    "published": "2026-12-18T18:00:12Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=hr5MZriuicc"
+   },
    {
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 422,
+    "views": 439,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
@@ -54,8 +63,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 671,
-    "likes": 4,
+    "views": 734,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
    },
@@ -103,23 +112,9 @@
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=QgF0fdRXPFA"
-   },
-   {
-    "title": "DOUBLESHOT vs BOW \ud83c\udfa8 Total Takeover or Photo Finish?",
-    "game": "turf_war",
-    "published": "2026-12-14T18:00:14Z",
-    "views": 5,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=UMA0y0XXG5k"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-18T18:00:00Z",
-    "game": "turf_war",
-    "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?"
-   },
    {
     "time": "2026-12-18T22:00:00Z",
     "game": "algo_war",
@@ -135,9 +130,9 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11650,
+    "views": 11667,
     "likes": 74,
-    "avg_views": 971
+    "avg_views": 972
    },
    {
     "game": "ring_battle",
@@ -190,10 +185,10 @@
    },
    {
     "game": "turf_war",
-    "videos": 23,
-    "views": 13391,
-    "likes": 109,
-    "avg_views": 582
+    "videos": 24,
+    "views": 13454,
+    "likes": 110,
+    "avg_views": 561
    },
    {
     "game": "maze_race",
@@ -344,7 +339,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3101
+  "last_48h": 2447
  },
  "social": null,
  "social_age_h": null,
@@ -474,7 +469,7 @@
  ],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 2639,
+  "yt_views": 1335,
   "tt_views": null,
   "ig_views": null
  }
