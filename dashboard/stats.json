@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:05:02-08:00",
+ "updated": "2026-12-18T02:05:02-08:00",
  "youtube": {
   "subs": 92,
   "views": 148591,
@@ -18,7 +18,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 355,
+    "views": 391,
     "likes": 7,
     "comments": 1,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -54,7 +54,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 582,
+    "views": 624,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
@@ -119,7 +119,7 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11404,
+    "views": 11403,
     "likes": 74,
     "avg_views": 950
    },
@@ -175,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 23,
-    "views": 13141,
+    "views": 13183,
     "likes": 109,
-    "avg_views": 571
+    "avg_views": 573
    },
    {
     "game": "maze_race",
@@ -189,9 +189,9 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9300,
+    "views": 9336,
     "likes": 66,
-    "avg_views": 443
+    "avg_views": 445
    },
    {
     "game": "weekly_compilation",
@@ -328,7 +328,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2335
+  "last_48h": 2413
  },
  "social": null,
  "social_age_h": null,
