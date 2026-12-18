@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:05:02-08:00",
+ "updated": "2026-12-18T05:05:02-08:00",
  "youtube": {
   "subs": 93,
   "views": 148591,
@@ -9,7 +9,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 176,
+    "views": 265,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
@@ -18,7 +18,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 491,
+    "views": 497,
     "likes": 9,
     "comments": 1,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -36,7 +36,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-17T03:00:03Z",
-    "views": 935,
+    "views": 937,
     "likes": 5,
     "comments": 1,
     "url": "https://youtube.com/watch?v=Y5xba-VusW0"
@@ -54,7 +54,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 624,
+    "views": 654,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
@@ -119,9 +119,9 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11404,
+    "views": 11493,
     "likes": 74,
-    "avg_views": 950
+    "avg_views": 958
    },
    {
     "game": "ring_battle",
@@ -147,7 +147,7 @@
    {
     "game": "ring_escape",
     "videos": 7,
-    "views": 5594,
+    "views": 5596,
     "likes": 47,
     "avg_views": 799
    },
@@ -175,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 23,
-    "views": 13235,
+    "views": 13265,
     "likes": 109,
-    "avg_views": 575
+    "avg_views": 577
    },
    {
     "game": "maze_race",
@@ -189,9 +189,9 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9436,
+    "views": 9442,
     "likes": 68,
-    "avg_views": 449
+    "avg_views": 450
    },
    {
     "game": "weekly_compilation",
@@ -328,7 +328,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2569
+  "last_48h": 2696
  },
  "social": null,
  "social_age_h": null,
