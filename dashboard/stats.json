@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:05:02-08:00",
+ "updated": "2026-12-18T11:05:01-08:00",
  "youtube": {
   "subs": 93,
   "views": 149640,
@@ -9,7 +9,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -27,7 +27,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 615,
+    "views": 797,
     "likes": 10,
     "comments": 1,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -36,7 +36,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-17T18:00:17Z",
-    "views": 357,
+    "views": 375,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
@@ -54,7 +54,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-16T22:00:26Z",
-    "views": 99,
+    "views": 100,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R-HH3LLclpg"
@@ -63,7 +63,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 734,
+    "views": 695,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
@@ -144,7 +144,7 @@
    {
     "game": "algo_war",
     "videos": 24,
-    "views": 22347,
+    "views": 22348,
     "likes": 237,
     "avg_views": 931
    },
@@ -186,9 +186,9 @@
    {
     "game": "turf_war",
     "videos": 24,
-    "views": 13454,
+    "views": 13434,
     "likes": 110,
-    "avg_views": 561
+    "avg_views": 560
    },
    {
     "game": "maze_race",
@@ -200,9 +200,9 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9560,
+    "views": 9742,
     "likes": 69,
-    "avg_views": 455
+    "avg_views": 464
    },
    {
     "game": "weekly_compilation",
@@ -330,7 +330,7 @@
    },
    {
     "date": "2026-12-14",
-    "views": 2119,
+    "views": 2099,
     "subs": 0
    },
    {
@@ -339,7 +339,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 2447
+  "last_48h": 2649
  },
  "social": null,
  "social_age_h": null,
