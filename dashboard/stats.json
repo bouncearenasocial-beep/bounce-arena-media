@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T08:05:01-08:00",
+ "updated": "2026-12-19T09:05:03-08:00",
  "youtube": {
   "subs": 94,
-  "views": 150599,
+  "views": 153220,
   "videos": 229,
   "recent": [
    {
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
-    "views": 906,
+    "views": 902,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
@@ -18,7 +18,7 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 762,
+    "views": 821,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -27,7 +27,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 860,
+    "views": 871,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-12-19T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8"
+   },
+   {
+    "time": "2026-12-19T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "How Many Did You Count? \ud83d\udc40"
+   },
+   {
+    "time": "2026-12-20T03:00:00Z",
+    "game": "paint_war",
+    "title": "Which Color Paints the Most? \ud83c\udfa8"
    },
    {
     "time": "2026-12-20T04:00:00Z",
@@ -137,16 +147,16 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16747,
+    "views": 16743,
     "likes": 166,
     "avg_views": 930
    },
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23115,
+    "views": 23174,
     "likes": 244,
-    "avg_views": 925
+    "avg_views": 927
    },
    {
     "game": "squish_split",
@@ -172,7 +182,7 @@
    {
     "game": "turf_war",
     "videos": 24,
-    "views": 14561,
+    "views": 14572,
     "likes": 120,
     "avg_views": 607
    },
@@ -185,24 +195,24 @@
    },
    {
     "game": "tournament",
-    "videos": 37,
-    "views": 21769,
+    "videos": 36,
+    "views": 21573,
     "likes": 203,
-    "avg_views": 588
-   },
-   {
-    "game": "maze_race",
-    "videos": 6,
-    "views": 3116,
-    "likes": 21,
-    "avg_views": 519
+    "avg_views": 599
    },
    {
     "game": "brain_teaser",
-    "videos": 21,
-    "views": 9993,
-    "likes": 71,
-    "avg_views": 476
+    "videos": 22,
+    "views": 10240,
+    "likes": 74,
+    "avg_views": 465
+   },
+   {
+    "game": "maze_race",
+    "videos": 5,
+    "views": 1965,
+    "likes": 20,
+    "avg_views": 393
    },
    {
     "game": "weekly_compilation",
@@ -339,15 +349,15 @@
     "subs": 2
    }
   ],
-  "last_48h": 5013
+  "last_48h": 5079
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-19 08:00:01",
-   "done": false,
-   "failures": 0
+   "done": true,
+   "failures": 1
   },
   "sleep": {
    "start": "2026-12-19 01:00:01",
@@ -364,7 +374,7 @@
   "Bounce Arena Daily": {
    "next": "12/20/2026 8:00:00 AM",
    "last": "12/19/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/26/2026 12:00:00 AM",
@@ -464,10 +474,12 @@
    }
   ]
  },
- "problems": [],
+ "problems": [
+  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
+ ],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 959,
+  "yt_views": 3580,
   "tt_views": null,
   "ig_views": null
  }
