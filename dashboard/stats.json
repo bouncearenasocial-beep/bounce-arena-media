@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-18T18:05:01-08:00",
+ "updated": "2026-12-18T19:05:01-08:00",
  "youtube": {
   "subs": 93,
   "views": 149640,
-  "videos": 228,
+  "videos": 229,
   "recent": [
+   {
+    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
+    "game": "ring_battle",
+    "published": "2026-12-19T03:00:06Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
+   },
    {
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 151,
+    "views": 183,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -18,8 +27,8 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 179,
-    "likes": 1,
+    "views": 253,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
    },
@@ -27,8 +36,8 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 560,
-    "likes": 1,
+    "views": 610,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
    },
@@ -36,8 +45,8 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 856,
-    "likes": 12,
+    "views": 879,
+    "likes": 11,
     "comments": 1,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
    },
@@ -103,38 +112,16 @@
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oF7LbK5U-0I"
-   },
-   {
-    "title": "4 Colors, 30 Seconds: Who Wins? \ud83c\udfa8",
-    "game": "paint_war",
-    "published": "2026-12-15T03:00:02Z",
-    "views": 115,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=CK2uE9pFolg"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-19T03:00:00Z",
-    "game": "ring_battle",
-    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11788,
-    "likes": 74,
-    "avg_views": 982
-   },
-   {
-    "game": "ring_battle",
-    "videos": 17,
-    "views": 15841,
-    "likes": 158,
-    "avg_views": 932
+    "views": 11838,
+    "likes": 75,
+    "avg_views": 986
    },
    {
     "game": "squish_split",
@@ -146,9 +133,16 @@
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 22500,
+    "views": 22532,
     "likes": 241,
-    "avg_views": 900
+    "avg_views": 901
+   },
+   {
+    "game": "ring_battle",
+    "videos": 18,
+    "views": 15841,
+    "likes": 158,
+    "avg_views": 880
    },
    {
     "game": "ring_escape",
@@ -181,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 24,
-    "views": 13725,
-    "likes": 112,
-    "avg_views": 572
+    "views": 13799,
+    "likes": 113,
+    "avg_views": 575
    },
    {
     "game": "maze_race",
@@ -195,9 +189,9 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9801,
-    "likes": 71,
-    "avg_views": 467
+    "views": 9824,
+    "likes": 70,
+    "avg_views": 468
    },
    {
     "game": "weekly_compilation",
@@ -339,7 +333,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3116
+  "last_48h": 2357
  },
  "social": null,
  "social_age_h": null,
@@ -469,7 +463,7 @@
  ],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 1335,
+  "yt_views": 1049,
   "tt_views": null,
   "ig_views": null
  }
