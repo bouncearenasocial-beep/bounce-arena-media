@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:05:01-08:00",
+ "updated": "2026-12-19T00:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 150599,
@@ -9,8 +9,8 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
-    "views": 272,
-    "likes": 3,
+    "views": 362,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
    },
@@ -18,8 +18,8 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 226,
-    "likes": 5,
+    "views": 296,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
    },
@@ -27,7 +27,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 439,
+    "views": 503,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -45,7 +45,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 880,
+    "views": 1045,
     "likes": 12,
     "comments": 2,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -54,7 +54,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-17T18:00:17Z",
-    "views": 485,
+    "views": 529,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
@@ -63,7 +63,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-17T03:00:03Z",
-    "views": 938,
+    "views": 939,
     "likes": 5,
     "comments": 1,
     "url": "https://youtube.com/watch?v=Y5xba-VusW0"
@@ -72,7 +72,7 @@
     "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-16T22:00:26Z",
-    "views": 101,
+    "views": 102,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R-HH3LLclpg"
@@ -81,7 +81,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 751,
+    "views": 752,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
@@ -90,7 +90,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-16T03:00:14Z",
-    "views": 1086,
+    "views": 1087,
     "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dI-s5h7UYtg"
@@ -108,7 +108,7 @@
     "title": "SHURIKEN vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-15T18:00:20Z",
-    "views": 961,
+    "views": 962,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=oF7LbK5U-0I"
@@ -133,21 +133,21 @@
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 22575,
-    "likes": 242,
-    "avg_views": 903
+    "views": 22647,
+    "likes": 243,
+    "avg_views": 906
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16113,
-    "likes": 161,
-    "avg_views": 895
+    "views": 16203,
+    "likes": 164,
+    "avg_views": 900
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4554,
+    "views": 4555,
     "likes": 45,
     "avg_views": 759
    },
@@ -161,9 +161,16 @@
    {
     "game": "paint_war",
     "videos": 11,
-    "views": 6644,
+    "views": 6645,
     "likes": 40,
     "avg_views": 604
+   },
+   {
+    "game": "turf_war",
+    "videos": 24,
+    "views": 14148,
+    "likes": 117,
+    "avg_views": 590
    },
    {
     "game": "tournament",
@@ -173,25 +180,18 @@
     "avg_views": 588
    },
    {
-    "game": "turf_war",
-    "videos": 24,
-    "views": 14038,
-    "likes": 117,
-    "avg_views": 585
-   },
-   {
     "game": "maze_race",
     "videos": 6,
-    "views": 3115,
+    "views": 3116,
     "likes": 21,
     "avg_views": 519
    },
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9825,
+    "views": 9990,
     "likes": 71,
-    "avg_views": 468
+    "avg_views": 476
    },
    {
     "game": "weekly_compilation",
@@ -202,11 +202,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-21",
-    "views": 2095,
-    "subs": 1
-   },
    {
     "date": "2026-11-22",
     "views": 2320,
@@ -333,7 +328,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2995
+  "last_48h": 3428
  },
  "social": null,
  "social_age_h": null,
@@ -361,7 +356,7 @@
    "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
-   "next": "12/19/2026 12:00:00 AM",
+   "next": "12/26/2026 12:00:00 AM",
    "last": "12/12/2026 1:00:00 AM",
    "result": "0"
   },
