@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:05:01-08:00",
+ "updated": "2026-12-19T08:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 150599,
@@ -18,8 +18,8 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 704,
-    "likes": 8,
+    "views": 762,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
    },
@@ -36,7 +36,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 770,
+    "views": 854,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
@@ -45,7 +45,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 1046,
+    "views": 1047,
     "likes": 12,
     "comments": 2,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -54,8 +54,8 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-17T18:00:17Z",
-    "views": 558,
-    "likes": 3,
+    "views": 584,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
    },
@@ -63,7 +63,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-17T03:00:03Z",
-    "views": 939,
+    "views": 940,
     "likes": 5,
     "comments": 1,
     "url": "https://youtube.com/watch?v=Y5xba-VusW0"
@@ -116,6 +116,11 @@
   ],
   "upcoming": [
    {
+    "time": "2026-12-19T18:00:00Z",
+    "game": "other",
+    "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8"
+   },
+   {
     "time": "2026-12-20T04:00:00Z",
     "game": "other",
     "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep"
@@ -124,10 +129,10 @@
   "by_game": [
    {
     "game": "glass_break",
-    "videos": 12,
-    "views": 11998,
-    "likes": 76,
-    "avg_views": 1000
+    "videos": 11,
+    "views": 11076,
+    "likes": 74,
+    "avg_views": 1007
    },
    {
     "game": "ring_battle",
@@ -139,9 +144,9 @@
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23055,
-    "likes": 245,
-    "avg_views": 922
+    "views": 23115,
+    "likes": 244,
+    "avg_views": 925
    },
    {
     "game": "squish_split",
@@ -153,7 +158,7 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4555,
+    "views": 4556,
     "likes": 45,
     "avg_views": 759
    },
@@ -167,9 +172,9 @@
    {
     "game": "turf_war",
     "videos": 24,
-    "views": 14535,
-    "likes": 118,
-    "avg_views": 606
+    "views": 14561,
+    "likes": 120,
+    "avg_views": 607
    },
    {
     "game": "paint_war",
@@ -195,7 +200,7 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9992,
+    "views": 9993,
     "likes": 71,
     "avg_views": 476
    },
@@ -334,15 +339,15 @@
     "subs": 2
    }
   ],
-  "last_48h": 4844
+  "last_48h": 5013
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-18 08:00:01",
-   "done": true,
-   "failures": 1
+   "start": "2026-12-19 08:00:01",
+   "done": false,
+   "failures": 0
   },
   "sleep": {
    "start": "2026-12-19 01:00:01",
@@ -357,9 +362,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/19/2026 8:00:00 AM",
-   "last": "12/18/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/20/2026 8:00:00 AM",
+   "last": "12/19/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/26/2026 12:00:00 AM",
@@ -459,12 +464,10 @@
    }
   ]
  },
- "problems": [
-  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
- ],
+ "problems": [],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 2008,
+  "yt_views": 959,
   "tt_views": null,
   "ig_views": null
  }
