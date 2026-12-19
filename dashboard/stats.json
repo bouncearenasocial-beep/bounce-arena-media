@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:05:01-08:00",
+ "updated": "2026-12-19T04:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 150599,
@@ -9,7 +9,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
-    "views": 703,
+    "views": 859,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
@@ -18,7 +18,7 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 481,
+    "views": 535,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -27,7 +27,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 671,
+    "views": 739,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -36,8 +36,8 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 745,
-    "likes": 2,
+    "views": 770,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
    },
@@ -45,7 +45,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 1045,
+    "views": 1046,
     "likes": 12,
     "comments": 2,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -54,7 +54,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-17T18:00:17Z",
-    "views": 529,
+    "views": 558,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
@@ -81,7 +81,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 752,
+    "views": 753,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
@@ -125,9 +125,16 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11973,
-    "likes": 75,
-    "avg_views": 998
+    "views": 11998,
+    "likes": 76,
+    "avg_views": 1000
+   },
+   {
+    "game": "ring_battle",
+    "videos": 18,
+    "views": 16700,
+    "likes": 167,
+    "avg_views": 928
    },
    {
     "game": "squish_split",
@@ -137,18 +144,11 @@
     "avg_views": 921
    },
    {
-    "game": "ring_battle",
-    "videos": 18,
-    "views": 16544,
-    "likes": 167,
-    "avg_views": 919
-   },
-   {
     "game": "algo_war",
     "videos": 25,
-    "views": 22832,
+    "views": 22886,
     "likes": 242,
-    "avg_views": 913
+    "avg_views": 915
    },
    {
     "game": "ring_escape",
@@ -174,9 +174,9 @@
    {
     "game": "turf_war",
     "videos": 24,
-    "views": 14316,
+    "views": 14414,
     "likes": 118,
-    "avg_views": 596
+    "avg_views": 601
    },
    {
     "game": "tournament",
@@ -195,7 +195,7 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9991,
+    "views": 9992,
     "likes": 71,
     "avg_views": 476
    },
@@ -334,7 +334,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4174
+  "last_48h": 4507
  },
  "social": null,
  "social_age_h": null,
@@ -463,7 +463,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 2,
+  "yt_subs": 1,
   "yt_views": 2008,
   "tt_views": null,
   "ig_views": null
