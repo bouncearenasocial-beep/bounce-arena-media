@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:05:01-08:00",
+ "updated": "2026-12-19T03:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 150599,
@@ -9,8 +9,8 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
-    "views": 584,
-    "likes": 8,
+    "views": 703,
+    "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
    },
@@ -18,7 +18,7 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 405,
+    "views": 481,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -27,7 +27,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 618,
+    "views": 671,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -36,7 +36,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 717,
+    "views": 745,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
@@ -45,7 +45,7 @@
     "title": "Keep Your Eye on the Red Ball \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-17T22:00:29Z",
-    "views": 880,
+    "views": 1045,
     "likes": 12,
     "comments": 2,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
@@ -54,7 +54,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-17T18:00:17Z",
-    "views": 540,
+    "views": 529,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
@@ -81,7 +81,7 @@
     "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-16T18:00:24Z",
-    "views": 753,
+    "views": 752,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=Vo13lo8bDeo"
@@ -114,14 +114,20 @@
     "url": "https://youtube.com/watch?v=oF7LbK5U-0I"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-20T04:00:00Z",
+    "game": "other",
+    "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11945,
+    "views": 11973,
     "likes": 75,
-    "avg_views": 995
+    "avg_views": 998
    },
    {
     "game": "squish_split",
@@ -133,16 +139,16 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16425,
-    "likes": 166,
-    "avg_views": 912
+    "views": 16544,
+    "likes": 167,
+    "avg_views": 919
    },
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 22756,
+    "views": 22832,
     "likes": 242,
-    "avg_views": 910
+    "avg_views": 913
    },
    {
     "game": "ring_escape",
@@ -153,10 +159,10 @@
    },
    {
     "game": "ball_battle",
-    "videos": 13,
-    "views": 9338,
-    "likes": 77,
-    "avg_views": 718
+    "videos": 12,
+    "views": 8305,
+    "likes": 74,
+    "avg_views": 692
    },
    {
     "game": "paint_war",
@@ -168,9 +174,9 @@
    {
     "game": "turf_war",
     "videos": 24,
-    "views": 14275,
+    "views": 14316,
     "likes": 118,
-    "avg_views": 595
+    "avg_views": 596
    },
    {
     "game": "tournament",
@@ -189,9 +195,9 @@
    {
     "game": "brain_teaser",
     "videos": 21,
-    "views": 9826,
+    "views": 9991,
     "likes": 71,
-    "avg_views": 468
+    "avg_views": 476
    },
    {
     "game": "weekly_compilation",
@@ -328,7 +334,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 3744
+  "last_48h": 4174
  },
  "social": null,
  "social_age_h": null,
@@ -340,7 +346,7 @@
   },
   "sleep": {
    "start": "2026-12-19 01:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "compilation": {
@@ -358,7 +364,7 @@
   "Bounce Arena Weekly Sleep": {
    "next": "12/26/2026 12:00:00 AM",
    "last": "12/19/2026 1:00:00 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Compilation": {
    "next": "12/20/2026 4:00:00 AM",
