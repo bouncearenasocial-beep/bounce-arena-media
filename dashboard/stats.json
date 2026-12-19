@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:05:02-08:00",
+ "updated": "2026-12-18T23:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 150599,
@@ -9,8 +9,8 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
-    "views": 226,
-    "likes": 2,
+    "views": 272,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
    },
@@ -27,8 +27,8 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 390,
-    "likes": 4,
+    "views": 439,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
    },
@@ -140,9 +140,9 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16067,
-    "likes": 160,
-    "avg_views": 893
+    "views": 16113,
+    "likes": 161,
+    "avg_views": 895
    },
    {
     "game": "ring_escape",
@@ -175,9 +175,9 @@
    {
     "game": "turf_war",
     "videos": 24,
-    "views": 13989,
-    "likes": 116,
-    "avg_views": 583
+    "views": 14038,
+    "likes": 117,
+    "avg_views": 585
    },
    {
     "game": "maze_race",
@@ -333,7 +333,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2900
+  "last_48h": 2995
  },
  "social": null,
  "social_age_h": null,
