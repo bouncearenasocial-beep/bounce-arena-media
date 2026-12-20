@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:05:02-08:00",
+ "updated": "2026-12-20T06:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 154171,
@@ -18,7 +18,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-20T03:00:27Z",
-    "views": 679,
+    "views": 675,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=kTWnTXubko4"
@@ -36,8 +36,8 @@
     "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-19T18:00:38Z",
-    "views": 479,
-    "likes": 6,
+    "views": 532,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ib-364-_NpY"
    },
@@ -114,7 +114,13 @@
     "url": "https://youtube.com/watch?v=R-HH3LLclpg"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-20T20:00:00Z",
+    "game": "weekly_compilation",
+    "title": "Bounce Arena Weekly #10: 21 Battles, Races & Showdowns \ud83c\udfc6"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
@@ -124,18 +130,18 @@
     "avg_views": 1013
    },
    {
-    "game": "ring_battle",
-    "videos": 18,
-    "views": 16957,
-    "likes": 167,
-    "avg_views": 942
-   },
-   {
     "game": "algo_war",
     "videos": 25,
     "views": 23299,
     "likes": 244,
     "avg_views": 932
+   },
+   {
+    "game": "ring_battle",
+    "videos": 17,
+    "views": 15793,
+    "likes": 161,
+    "avg_views": 929
    },
    {
     "game": "squish_split",
@@ -159,18 +165,18 @@
     "avg_views": 692
    },
    {
-    "game": "turf_war",
-    "videos": 25,
-    "views": 15295,
-    "likes": 126,
-    "avg_views": 612
+    "game": "paint_war",
+    "videos": 13,
+    "views": 8206,
+    "likes": 47,
+    "avg_views": 631
    },
    {
-    "game": "paint_war",
-    "videos": 12,
-    "views": 7326,
-    "likes": 42,
-    "avg_views": 610
+    "game": "turf_war",
+    "videos": 24,
+    "views": 15146,
+    "likes": 125,
+    "avg_views": 631
    },
    {
     "game": "tournament",
@@ -181,10 +187,10 @@
    },
    {
     "game": "brain_teaser",
-    "videos": 23,
-    "views": 10760,
-    "likes": 75,
-    "avg_views": 468
+    "videos": 22,
+    "views": 10513,
+    "likes": 72,
+    "avg_views": 478
    },
    {
     "game": "maze_race",
@@ -328,7 +334,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 4756
+  "last_48h": 4805
  },
  "social": null,
  "social_age_h": null,
@@ -345,7 +351,7 @@
   },
   "compilation": {
    "start": "2026-12-20 05:00:03",
-   "done": false,
+   "done": true,
    "failures": 0
   }
  },
@@ -363,7 +369,7 @@
   "Bounce Arena Weekly Compilation": {
    "next": "12/27/2026 4:00:00 AM",
    "last": "12/20/2026 5:00:00 AM",
-   "result": "267009"
+   "result": "0"
   }
  },
  "verified": true,
