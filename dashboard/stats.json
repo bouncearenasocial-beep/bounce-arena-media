@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:05:02-08:00",
+ "updated": "2026-12-19T23:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 153220,
@@ -27,8 +27,8 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-19T22:00:40Z",
-    "views": 255,
-    "likes": 0,
+    "views": 286,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=gHulfWGGGN0"
    },
@@ -36,7 +36,7 @@
     "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-19T18:00:38Z",
-    "views": 277,
+    "views": 292,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ib-364-_NpY"
@@ -159,18 +159,18 @@
     "avg_views": 692
    },
    {
+    "game": "turf_war",
+    "videos": 25,
+    "views": 14964,
+    "likes": 122,
+    "avg_views": 599
+   },
+   {
     "game": "tournament",
     "videos": 36,
     "views": 21574,
     "likes": 203,
     "avg_views": 599
-   },
-   {
-    "game": "turf_war",
-    "videos": 25,
-    "views": 14949,
-    "likes": 122,
-    "avg_views": 598
    },
    {
     "game": "paint_war",
@@ -182,9 +182,9 @@
    {
     "game": "brain_teaser",
     "videos": 23,
-    "views": 10494,
-    "likes": 74,
-    "avg_views": 456
+    "views": 10525,
+    "likes": 76,
+    "avg_views": 458
    },
    {
     "game": "maze_race",
@@ -333,7 +333,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3523
+  "last_48h": 3569
  },
  "social": null,
  "social_age_h": null,
