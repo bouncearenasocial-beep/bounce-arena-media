@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-20T13:05:01-08:00",
+ "updated": "2026-12-20T14:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 156212,
-  "videos": 235,
+  "videos": 236,
   "recent": [
+   {
+    "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
+    "game": "algo_war",
+    "published": "2026-12-20T22:00:38Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
+   },
    {
     "title": "Bounce Arena Weekly #10: 21 Battles, Races & Showdowns \ud83c\udfc6",
     "game": "weekly_compilation",
@@ -18,7 +27,7 @@
     "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-20T18:00:06Z",
-    "views": 382,
+    "views": 540,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=XhTA-9I80Q0"
@@ -36,7 +45,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-20T03:00:27Z",
-    "views": 814,
+    "views": 810,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=kTWnTXubko4"
@@ -54,7 +63,7 @@
     "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-19T18:00:38Z",
-    "views": 923,
+    "views": 926,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ib-364-_NpY"
@@ -72,7 +81,7 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 952,
+    "views": 951,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -103,23 +112,9 @@
     "likes": 12,
     "comments": 2,
     "url": "https://youtube.com/watch?v=ceXIscc_DM0"
-   },
-   {
-    "title": "Every Bounce Steals a Tile... Who Owns the Board? \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-17T18:00:17Z",
-    "views": 685,
-    "likes": 5,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=TxKvSH7ohU4"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-20T22:00:00Z",
-    "game": "algo_war",
-    "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!"
-   },
    {
     "time": "2026-12-21T03:00:00Z",
     "game": "ball_battle",
@@ -135,13 +130,6 @@
     "avg_views": 1013
    },
    {
-    "game": "algo_war",
-    "videos": 25,
-    "views": 23311,
-    "likes": 243,
-    "avg_views": 932
-   },
-   {
     "game": "ring_battle",
     "videos": 17,
     "views": 15792,
@@ -154,6 +142,13 @@
     "views": 4603,
     "likes": 31,
     "avg_views": 921
+   },
+   {
+    "game": "algo_war",
+    "videos": 26,
+    "views": 23310,
+    "likes": 243,
+    "avg_views": 897
    },
    {
     "game": "ring_escape",
@@ -172,9 +167,9 @@
    {
     "game": "turf_war",
     "videos": 26,
-    "views": 16120,
+    "views": 16281,
     "likes": 128,
-    "avg_views": 620
+    "avg_views": 626
    },
    {
     "game": "tournament",
@@ -186,7 +181,7 @@
    {
     "game": "paint_war",
     "videos": 11,
-    "views": 6458,
+    "views": 6454,
     "likes": 32,
     "avg_views": 587
    },
@@ -344,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 5060
+  "last_48h": 4265
  },
  "social": null,
  "social_age_h": null,
