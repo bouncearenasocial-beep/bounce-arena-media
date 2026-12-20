@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:05:01-08:00",
+ "updated": "2026-12-19T22:05:02-08:00",
  "youtube": {
   "subs": 94,
   "views": 153220,
@@ -18,8 +18,8 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-20T03:00:27Z",
-    "views": 336,
-    "likes": 2,
+    "views": 348,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=kTWnTXubko4"
    },
@@ -27,8 +27,8 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-19T22:00:40Z",
-    "views": 205,
-    "likes": 1,
+    "views": 255,
+    "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=gHulfWGGGN0"
    },
@@ -36,7 +36,7 @@
     "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-19T18:00:38Z",
-    "views": 243,
+    "views": 277,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ib-364-_NpY"
@@ -46,7 +46,7 @@
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
     "views": 910,
-    "likes": 8,
+    "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
    },
@@ -54,7 +54,7 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 859,
+    "views": 861,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -127,15 +127,15 @@
     "game": "ring_battle",
     "videos": 18,
     "views": 16751,
-    "likes": 166,
+    "likes": 168,
     "avg_views": 931
    },
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23212,
+    "views": 23214,
     "likes": 244,
-    "avg_views": 928
+    "avg_views": 929
    },
    {
     "game": "squish_split",
@@ -168,23 +168,23 @@
    {
     "game": "turf_war",
     "videos": 25,
-    "views": 14915,
+    "views": 14949,
     "likes": 122,
-    "avg_views": 597
+    "avg_views": 598
    },
    {
     "game": "paint_war",
     "videos": 12,
-    "views": 6981,
-    "likes": 42,
-    "avg_views": 582
+    "views": 6993,
+    "likes": 43,
+    "avg_views": 583
    },
    {
     "game": "brain_teaser",
     "videos": 23,
-    "views": 10444,
-    "likes": 75,
-    "avg_views": 454
+    "views": 10494,
+    "likes": 74,
+    "avg_views": 456
    },
    {
     "game": "maze_race",
@@ -333,7 +333,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3425
+  "last_48h": 3523
  },
  "social": null,
  "social_age_h": null,
