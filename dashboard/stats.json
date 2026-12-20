@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T01:05:01-08:00",
+ "updated": "2026-12-20T02:05:01-08:00",
  "youtube": {
-  "subs": 94,
+  "subs": 95,
   "views": 154171,
   "videos": 233,
   "recent": [
@@ -18,8 +18,8 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-20T03:00:27Z",
-    "views": 440,
-    "likes": 3,
+    "views": 523,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=kTWnTXubko4"
    },
@@ -27,7 +27,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-19T22:00:40Z",
-    "views": 339,
+    "views": 409,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=gHulfWGGGN0"
@@ -36,7 +36,7 @@
     "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-19T18:00:38Z",
-    "views": 343,
+    "views": 372,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ib-364-_NpY"
@@ -45,7 +45,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
-    "views": 910,
+    "views": 1066,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
@@ -63,7 +63,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 899,
+    "views": 1011,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -99,7 +99,7 @@
     "title": "1 Ball vs a Tower of Spinning Rings \u2b55",
     "game": "ring_escape",
     "published": "2026-12-17T03:00:03Z",
-    "views": 940,
+    "views": 941,
     "likes": 5,
     "comments": 1,
     "url": "https://youtube.com/watch?v=Y5xba-VusW0"
@@ -126,9 +126,9 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16751,
+    "views": 16907,
     "likes": 167,
-    "avg_views": 931
+    "avg_views": 939
    },
    {
     "game": "algo_war",
@@ -147,9 +147,9 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4556,
+    "views": 4557,
     "likes": 45,
-    "avg_views": 759
+    "avg_views": 760
    },
    {
     "game": "ball_battle",
@@ -161,9 +161,9 @@
    {
     "game": "turf_war",
     "videos": 25,
-    "views": 15042,
+    "views": 15183,
     "likes": 122,
-    "avg_views": 602
+    "avg_views": 607
    },
    {
     "game": "tournament",
@@ -175,16 +175,16 @@
    {
     "game": "paint_war",
     "videos": 12,
-    "views": 7085,
-    "likes": 43,
-    "avg_views": 590
+    "views": 7168,
+    "likes": 42,
+    "avg_views": 597
    },
    {
     "game": "brain_teaser",
     "videos": 23,
-    "views": 10578,
+    "views": 10648,
     "likes": 75,
-    "avg_views": 460
+    "avg_views": 463
    },
    {
     "game": "maze_race",
@@ -328,7 +328,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3794
+  "last_48h": 4244
  },
  "social": null,
  "social_age_h": null,
@@ -457,7 +457,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 0,
+  "yt_subs": 1,
   "yt_views": 3572,
   "tt_views": null,
   "ig_views": null
