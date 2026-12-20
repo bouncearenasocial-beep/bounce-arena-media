@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-20T09:05:01-08:00",
+ "updated": "2026-12-20T10:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 156212,
-  "videos": 233,
+  "videos": 234,
   "recent": [
+   {
+    "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?",
+    "game": "turf_war",
+    "published": "2026-12-20T18:00:06Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=XhTA-9I80Q0"
+   },
    {
     "title": "Drift Off \ud83c\udf19 2 Hours of Soft Glowing Lights & Ambient Music for Sleep",
     "game": "other",
     "published": "2026-12-20T04:00:16Z",
-    "views": 8,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=6tprW_5VmEo"
@@ -18,7 +27,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-20T03:00:27Z",
-    "views": 800,
+    "views": 806,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=kTWnTXubko4"
@@ -36,7 +45,7 @@
     "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-19T18:00:38Z",
-    "views": 772,
+    "views": 903,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ib-364-_NpY"
@@ -45,7 +54,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
-    "views": 1116,
+    "views": 1115,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
@@ -54,7 +63,7 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 945,
+    "views": 950,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -63,7 +72,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 1011,
+    "views": 1010,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -72,7 +81,7 @@
     "title": "Multipliers vs a Wall of Glass \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-18T03:00:12Z",
-    "views": 925,
+    "views": 923,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=nTYRzLGEc6w"
@@ -103,23 +112,9 @@
     "likes": 5,
     "comments": 1,
     "url": "https://youtube.com/watch?v=Y5xba-VusW0"
-   },
-   {
-    "title": "4 Algorithms Fight for the Board \ud83e\udde0 Pick One!",
-    "game": "algo_war",
-    "published": "2026-12-16T22:00:26Z",
-    "views": 104,
-    "likes": 2,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=R-HH3LLclpg"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-20T18:00:00Z",
-    "game": "turf_war",
-    "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?"
-   },
    {
     "time": "2026-12-20T20:00:00Z",
     "game": "weekly_compilation",
@@ -140,21 +135,21 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11147,
+    "views": 11145,
     "likes": 74,
     "avg_views": 1013
    },
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23300,
+    "views": 23305,
     "likes": 244,
     "avg_views": 932
    },
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 15793,
+    "views": 15792,
     "likes": 161,
     "avg_views": 929
    },
@@ -180,13 +175,6 @@
     "avg_views": 692
    },
    {
-    "game": "turf_war",
-    "videos": 25,
-    "views": 15588,
-    "likes": 127,
-    "avg_views": 624
-   },
-   {
     "game": "tournament",
     "videos": 34,
     "views": 20607,
@@ -194,9 +182,16 @@
     "avg_views": 606
    },
    {
+    "game": "turf_war",
+    "videos": 26,
+    "views": 15718,
+    "likes": 127,
+    "avg_views": 605
+   },
+   {
     "game": "paint_war",
     "videos": 11,
-    "views": 6444,
+    "views": 6450,
     "likes": 32,
     "avg_views": 586
    },
@@ -349,7 +344,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 5514
+  "last_48h": 4647
  },
  "social": null,
  "social_age_h": null,
