@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T23:05:01-08:00",
+ "updated": "2026-12-20T00:05:01-08:00",
  "youtube": {
-  "subs": 94,
-  "views": 153220,
+  "subs": 95,
+  "views": 154171,
   "videos": 233,
   "recent": [
    {
@@ -19,7 +19,7 @@
     "game": "paint_war",
     "published": "2026-12-20T03:00:27Z",
     "views": 348,
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=kTWnTXubko4"
    },
@@ -27,8 +27,8 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-19T22:00:40Z",
-    "views": 286,
-    "likes": 2,
+    "views": 307,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=gHulfWGGGN0"
    },
@@ -36,7 +36,7 @@
     "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-19T18:00:38Z",
-    "views": 292,
+    "views": 310,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ib-364-_NpY"
@@ -46,7 +46,7 @@
     "game": "ring_battle",
     "published": "2026-12-19T03:00:06Z",
     "views": 910,
-    "likes": 10,
+    "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=CnOhdWL8iyM"
    },
@@ -54,7 +54,7 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 861,
+    "views": 862,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -63,7 +63,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 872,
+    "views": 899,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -127,13 +127,13 @@
     "game": "ring_battle",
     "videos": 18,
     "views": 16751,
-    "likes": 168,
+    "likes": 167,
     "avg_views": 931
    },
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23214,
+    "views": 23215,
     "likes": 244,
     "avg_views": 929
    },
@@ -161,9 +161,9 @@
    {
     "game": "turf_war",
     "videos": 25,
-    "views": 14964,
+    "views": 15009,
     "likes": 122,
-    "avg_views": 599
+    "avg_views": 600
    },
    {
     "game": "tournament",
@@ -176,15 +176,15 @@
     "game": "paint_war",
     "videos": 12,
     "views": 6993,
-    "likes": 43,
+    "likes": 44,
     "avg_views": 583
    },
    {
     "game": "brain_teaser",
     "videos": 23,
-    "views": 10525,
-    "likes": 76,
-    "avg_views": 458
+    "views": 10546,
+    "likes": 77,
+    "avg_views": 459
    },
    {
     "game": "maze_race",
@@ -202,11 +202,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-22",
-    "views": 2320,
-    "subs": 2
-   },
    {
     "date": "2026-11-23",
     "views": 1462,
@@ -333,7 +328,7 @@
     "subs": 0
    }
   ],
-  "last_48h": 3569
+  "last_48h": 3636
  },
  "social": null,
  "social_age_h": null,
@@ -462,8 +457,8 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 0,
-  "yt_views": 2621,
+  "yt_subs": 1,
+  "yt_views": 3572,
   "tt_views": null,
   "ig_views": null
  }
