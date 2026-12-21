@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T22:05:01-08:00",
+ "updated": "2026-12-20T23:05:01-08:00",
  "youtube": {
-  "subs": 94,
+  "subs": 95,
   "views": 157958,
   "videos": 237,
   "recent": [
@@ -9,7 +9,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 0,
+    "views": 127,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -18,8 +18,8 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 662,
-    "likes": 4,
+    "views": 707,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
    },
@@ -133,9 +133,9 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23975,
-    "likes": 247,
-    "avg_views": 922
+    "views": 24020,
+    "likes": 248,
+    "avg_views": 924
    },
    {
     "game": "squish_split",
@@ -152,18 +152,18 @@
     "avg_views": 760
    },
    {
+    "game": "ball_battle",
+    "videos": 13,
+    "views": 8432,
+    "likes": 74,
+    "avg_views": 649
+   },
+   {
     "game": "turf_war",
     "videos": 26,
     "views": 16686,
     "likes": 128,
     "avg_views": 642
-   },
-   {
-    "game": "ball_battle",
-    "videos": 13,
-    "views": 8305,
-    "likes": 74,
-    "avg_views": 639
    },
    {
     "game": "tournament",
@@ -333,7 +333,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4224
+  "last_48h": 4396
  },
  "social": null,
  "social_age_h": null,
@@ -463,7 +463,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 0,
+  "yt_subs": 1,
   "yt_views": 4738,
   "tt_views": null,
   "ig_views": null
