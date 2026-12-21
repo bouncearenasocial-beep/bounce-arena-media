@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:05:01-08:00",
+ "updated": "2026-12-20T17:05:01-08:00",
  "youtube": {
   "subs": 94,
   "views": 156212,
@@ -9,7 +9,7 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 105,
+    "views": 298,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
@@ -27,7 +27,7 @@
     "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-20T18:00:06Z",
-    "views": 785,
+    "views": 931,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=XhTA-9I80Q0"
@@ -45,7 +45,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-20T03:00:27Z",
-    "views": 814,
+    "views": 815,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=kTWnTXubko4"
@@ -54,7 +54,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-19T22:00:40Z",
-    "views": 863,
+    "views": 866,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=gHulfWGGGN0"
@@ -81,7 +81,7 @@
     "title": "Algorithm Teams: VIRUS + SCANNER vs RICOCHET + RADAR \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-18T22:00:29Z",
-    "views": 952,
+    "views": 953,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=NL05W_Zedhs"
@@ -90,7 +90,7 @@
     "title": "CANNON vs LASER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-18T18:00:12Z",
-    "views": 1010,
+    "views": 1013,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hr5MZriuicc"
@@ -146,9 +146,9 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23416,
+    "views": 23610,
     "likes": 245,
-    "avg_views": 901
+    "avg_views": 908
    },
    {
     "game": "ring_escape",
@@ -167,9 +167,9 @@
    {
     "game": "turf_war",
     "videos": 26,
-    "views": 16529,
+    "views": 16678,
     "likes": 128,
-    "avg_views": 636
+    "avg_views": 641
    },
    {
     "game": "tournament",
@@ -181,14 +181,14 @@
    {
     "game": "paint_war",
     "videos": 11,
-    "views": 6458,
+    "views": 6459,
     "likes": 32,
     "avg_views": 587
    },
    {
     "game": "brain_teaser",
     "videos": 22,
-    "views": 10857,
+    "views": 10860,
     "likes": 72,
     "avg_views": 494
    },
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 4621
+  "last_48h": 4964
  },
  "social": null,
  "social_age_h": null,
