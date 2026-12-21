@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:05:01-08:00",
+ "updated": "2026-12-21T03:05:01-08:00",
  "youtube": {
   "subs": 96,
   "views": 157958,
@@ -458,7 +458,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 2,
   "yt_views": 3787,
   "tt_views": null,
   "ig_views": null
