@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:05:02-08:00",
+ "updated": "2026-12-21T22:05:02-08:00",
  "youtube": {
   "subs": 97,
   "views": 159480,
@@ -9,8 +9,8 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 91,
-    "likes": 2,
+    "views": 189,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
    },
@@ -27,7 +27,7 @@
     "title": "SHURIKEN vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-21T18:00:22Z",
-    "views": 75,
+    "views": 105,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=sTGkUq2gmO0"
@@ -36,7 +36,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 712,
+    "views": 711,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -133,16 +133,16 @@
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23281,
+    "views": 23280,
     "likes": 250,
     "avg_views": 931
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 15888,
-    "likes": 163,
-    "avg_views": 883
+    "views": 15986,
+    "likes": 164,
+    "avg_views": 888
    },
    {
     "game": "ring_escape",
@@ -154,7 +154,7 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 9018,
+    "views": 9017,
     "likes": 81,
     "avg_views": 694
    },
@@ -168,9 +168,9 @@
    {
     "game": "turf_war",
     "videos": 27,
-    "views": 16801,
+    "views": 16832,
     "likes": 130,
-    "avg_views": 622
+    "avg_views": 623
    },
    {
     "game": "paint_war",
@@ -333,7 +333,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2806
+  "last_48h": 2933
  },
  "social": null,
  "social_age_h": null,
@@ -463,7 +463,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 3,
+  "yt_subs": 2,
   "yt_views": 1522,
   "tt_views": null,
   "ig_views": null
