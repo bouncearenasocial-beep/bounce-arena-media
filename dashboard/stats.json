@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:05:02-08:00",
+ "updated": "2026-12-22T02:05:02-08:00",
  "youtube": {
   "subs": 97,
   "views": 159983,
@@ -9,7 +9,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 402,
+    "views": 479,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -36,7 +36,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 741,
+    "views": 763,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -63,7 +63,7 @@
     "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-20T18:00:06Z",
-    "views": 939,
+    "views": 1032,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=XhTA-9I80Q0"
@@ -133,16 +133,16 @@
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23284,
+    "views": 23286,
     "likes": 250,
     "avg_views": 931
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16199,
+    "views": 16276,
     "likes": 168,
-    "avg_views": 900
+    "avg_views": 904
    },
    {
     "game": "ring_escape",
@@ -154,9 +154,9 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 9047,
+    "views": 9069,
     "likes": 81,
-    "avg_views": 696
+    "avg_views": 698
    },
    {
     "game": "tournament",
@@ -168,9 +168,9 @@
    {
     "game": "turf_war",
     "videos": 27,
-    "views": 16853,
+    "views": 16946,
     "likes": 131,
-    "avg_views": 624
+    "avg_views": 628
    },
    {
     "game": "paint_war",
@@ -328,7 +328,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3199
+  "last_48h": 3391
  },
  "social": null,
  "social_age_h": null,
