@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:05:02-08:00",
+ "updated": "2026-12-22T13:05:02-08:00",
  "youtube": {
   "subs": 97,
   "views": 160898,
@@ -9,7 +9,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 41,
+    "views": 50,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -18,7 +18,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 495,
+    "views": 494,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -45,7 +45,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 780,
+    "views": 781,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -54,7 +54,7 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 992,
+    "views": 991,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
@@ -72,7 +72,7 @@
     "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-20T18:00:06Z",
-    "views": 1029,
+    "views": 1030,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=XhTA-9I80Q0"
@@ -137,21 +137,21 @@
    {
     "game": "squish_split",
     "videos": 4,
-    "views": 3826,
+    "views": 3827,
     "likes": 28,
-    "avg_views": 956
+    "avg_views": 957
    },
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23288,
+    "views": 23287,
     "likes": 250,
-    "avg_views": 932
+    "avg_views": 931
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16293,
+    "views": 16292,
     "likes": 170,
     "avg_views": 905
    },
@@ -165,7 +165,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 8946,
+    "views": 8947,
     "likes": 80,
     "avg_views": 746
    },
@@ -179,7 +179,7 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17027,
+    "views": 17037,
     "likes": 131,
     "avg_views": 608
    },
@@ -344,7 +344,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2474
+  "last_48h": 2482
  },
  "social": null,
  "social_age_h": null,
