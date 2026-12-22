@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:05:02-08:00",
+ "updated": "2026-12-22T15:05:31-08:00",
  "youtube": {
   "subs": 97,
   "views": 160898,
@@ -9,7 +9,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 0,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -18,7 +18,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 41,
+    "views": 51,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -27,7 +27,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 495,
+    "views": 503,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -63,8 +63,8 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 992,
-    "likes": 7,
+    "views": 993,
+    "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
    },
@@ -139,16 +139,16 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16293,
+    "views": 16301,
     "likes": 170,
-    "avg_views": 905
+    "avg_views": 906
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23288,
-    "likes": 250,
-    "avg_views": 896
+    "views": 23313,
+    "likes": 251,
+    "avg_views": 897
    },
    {
     "game": "ring_escape",
@@ -174,7 +174,7 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17028,
+    "views": 17038,
     "likes": 131,
     "avg_views": 608
    },
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1486
+  "last_48h": 1528
  },
  "social": null,
  "social_age_h": null,
