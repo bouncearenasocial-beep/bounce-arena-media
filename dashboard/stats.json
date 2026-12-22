@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:05:02-08:00",
+ "updated": "2026-12-21T20:05:02-08:00",
  "youtube": {
   "subs": 97,
   "views": 159480,
@@ -9,7 +9,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 0,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -45,7 +45,7 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 897,
+    "views": 931,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
@@ -133,16 +133,16 @@
    {
     "game": "algo_war",
     "videos": 25,
-    "views": 23189,
+    "views": 23223,
     "likes": 251,
-    "avg_views": 928
+    "avg_views": 929
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 15797,
+    "views": 15846,
     "likes": 161,
-    "avg_views": 878
+    "avg_views": 880
    },
    {
     "game": "ring_escape",
@@ -182,7 +182,7 @@
    {
     "game": "brain_teaser",
     "videos": 23,
-    "views": 10915,
+    "views": 10916,
     "likes": 72,
     "avg_views": 475
    },
@@ -333,7 +333,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2638
+  "last_48h": 2705
  },
  "social": null,
  "social_age_h": null,
