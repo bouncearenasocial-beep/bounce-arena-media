@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-22T13:05:02-08:00",
+ "updated": "2026-12-22T14:05:02-08:00",
  "youtube": {
   "subs": 97,
   "views": 160898,
-  "videos": 241,
+  "videos": 242,
   "recent": [
+   {
+    "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
+    "game": "algo_war",
+    "published": "2026-12-22T22:00:31Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
+   },
    {
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 50,
+    "views": 41,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -18,7 +27,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 494,
+    "views": 495,
     "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -45,7 +54,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 781,
+    "views": 784,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -54,7 +63,7 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 991,
+    "views": 992,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
@@ -103,23 +112,9 @@
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=gHulfWGGGN0"
-   },
-   {
-    "title": "FROST vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-19T18:00:38Z",
-    "views": 964,
-    "likes": 7,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=ib-364-_NpY"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-22T22:00:00Z",
-    "game": "algo_war",
-    "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0"
-   },
    {
     "time": "2026-12-23T03:00:00Z",
     "game": "glass_break",
@@ -142,18 +137,18 @@
     "avg_views": 957
    },
    {
-    "game": "algo_war",
-    "videos": 25,
-    "views": 23287,
-    "likes": 250,
-    "avg_views": 931
-   },
-   {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16292,
+    "views": 16293,
     "likes": 170,
     "avg_views": 905
+   },
+   {
+    "game": "algo_war",
+    "videos": 26,
+    "views": 23288,
+    "likes": 250,
+    "avg_views": 896
    },
    {
     "game": "ring_escape",
@@ -165,7 +160,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 8947,
+    "views": 8950,
     "likes": 80,
     "avg_views": 746
    },
@@ -179,7 +174,7 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17037,
+    "views": 17028,
     "likes": 131,
     "avg_views": 608
    },
@@ -344,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2482
+  "last_48h": 1486
  },
  "social": null,
  "social_age_h": null,
