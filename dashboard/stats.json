@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T16:05:02-08:00",
+ "updated": "2026-12-22T17:05:02-08:00",
  "youtube": {
-  "subs": 97,
+  "subs": 98,
   "views": 160898,
   "videos": 242,
   "recent": [
@@ -9,7 +9,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 50,
+    "views": 52,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -18,7 +18,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 56,
+    "views": 51,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -27,8 +27,8 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 511,
-    "likes": 11,
+    "views": 537,
+    "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
    },
@@ -54,7 +54,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 785,
+    "views": 787,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -63,8 +63,8 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 993,
-    "likes": 8,
+    "views": 994,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
    },
@@ -81,7 +81,7 @@
     "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-20T18:00:06Z",
-    "views": 1030,
+    "views": 1031,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=XhTA-9I80Q0"
@@ -108,7 +108,7 @@
     "title": "How Many Did You Count? \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-19T22:00:40Z",
-    "views": 919,
+    "views": 918,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=gHulfWGGGN0"
@@ -139,15 +139,15 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16309,
-    "likes": 172,
-    "avg_views": 906
+    "views": 16335,
+    "likes": 173,
+    "avg_views": 908
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23339,
-    "likes": 251,
+    "views": 23343,
+    "likes": 250,
     "avg_views": 898
    },
    {
@@ -160,7 +160,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 8951,
+    "views": 8953,
     "likes": 80,
     "avg_views": 746
    },
@@ -174,9 +174,9 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17043,
+    "views": 17038,
     "likes": 131,
-    "avg_views": 609
+    "avg_views": 608
    },
    {
     "game": "paint_war",
@@ -188,7 +188,7 @@
    {
     "game": "brain_teaser",
     "videos": 23,
-    "views": 10918,
+    "views": 10917,
     "likes": 72,
     "avg_views": 475
    },
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1568
+  "last_48h": 1593
  },
  "social": null,
  "social_age_h": null,
@@ -469,7 +469,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 2,
   "yt_views": 1418,
   "tt_views": null,
   "ig_views": null
