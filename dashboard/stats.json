@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:05:02-08:00",
+ "updated": "2026-12-22T18:05:01-08:00",
  "youtube": {
   "subs": 98,
   "views": 160898,
@@ -18,7 +18,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 51,
+    "views": 60,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -27,7 +27,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 537,
+    "views": 675,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -139,9 +139,9 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16335,
+    "views": 16473,
     "likes": 173,
-    "avg_views": 908
+    "avg_views": 915
    },
    {
     "game": "algo_war",
@@ -174,9 +174,9 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17038,
+    "views": 17047,
     "likes": 131,
-    "avg_views": 608
+    "avg_views": 609
    },
    {
     "game": "paint_war",
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1593
+  "last_48h": 1740
  },
  "social": null,
  "social_age_h": null,
