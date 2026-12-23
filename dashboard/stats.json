@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:05:01-08:00",
+ "updated": "2026-12-23T05:05:01-08:00",
  "youtube": {
   "subs": 100,
   "views": 161011,
@@ -9,8 +9,8 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 119,
-    "likes": 1,
+    "views": 161,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
@@ -18,7 +18,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 87,
+    "views": 90,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -27,7 +27,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 68,
+    "views": 70,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -126,9 +126,9 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11266,
-    "likes": 75,
-    "avg_views": 939
+    "views": 11308,
+    "likes": 76,
+    "avg_views": 942
    },
    {
     "game": "ring_battle",
@@ -140,7 +140,7 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23382,
+    "views": 23385,
     "likes": 250,
     "avg_views": 899
    },
@@ -161,7 +161,7 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17798,
+    "views": 17800,
     "likes": 135,
     "avg_views": 636
    },
@@ -328,7 +328,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2148
+  "last_48h": 2195
  },
  "social": null,
  "social_age_h": null,
