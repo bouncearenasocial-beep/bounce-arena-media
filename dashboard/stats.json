@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:05:02-08:00",
+ "updated": "2026-12-23T02:05:01-08:00",
  "youtube": {
   "subs": 100,
   "views": 161011,
@@ -18,7 +18,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 85,
+    "views": 87,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -140,7 +140,7 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23379,
+    "views": 23381,
     "likes": 250,
     "avg_views": 899
    },
@@ -328,7 +328,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1962
+  "last_48h": 1964
  },
  "social": null,
  "social_age_h": null,
