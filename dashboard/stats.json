@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:05:01-08:00",
+ "updated": "2026-12-23T01:05:02-08:00",
  "youtube": {
   "subs": 100,
   "views": 161011,
@@ -9,7 +9,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 94,
+    "views": 119,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
@@ -27,7 +27,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 64,
+    "views": 68,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -126,9 +126,9 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11241,
+    "views": 11266,
     "likes": 75,
-    "avg_views": 937
+    "avg_views": 939
    },
    {
     "game": "ring_battle",
@@ -161,7 +161,7 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17609,
+    "views": 17614,
     "likes": 135,
     "avg_views": 629
    },
@@ -328,7 +328,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1933
+  "last_48h": 1962
  },
  "social": null,
  "social_age_h": null,
@@ -459,7 +459,7 @@
  ],
  "delta_24h": {
   "yt_subs": 3,
-  "yt_views": 1531,
+  "yt_views": 1028,
   "tt_views": null,
   "ig_views": null
  }
