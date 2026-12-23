@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:05:01-08:00",
+ "updated": "2026-12-23T13:05:01-08:00",
  "youtube": {
   "subs": 100,
   "views": 162575,
@@ -9,7 +9,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 33,
+    "views": 50,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -179,9 +179,9 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17837,
+    "views": 17854,
     "likes": 135,
-    "avg_views": 615
+    "avg_views": 616
    },
    {
     "game": "paint_war",
@@ -344,7 +344,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 1581
+  "last_48h": 1598
  },
  "social": null,
  "social_age_h": null,
