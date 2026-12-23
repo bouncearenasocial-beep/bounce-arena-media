@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T06:05:01-08:00",
+ "updated": "2026-12-23T07:05:01-08:00",
  "youtube": {
   "subs": 100,
-  "views": 161011,
+  "views": 162575,
   "videos": 243,
   "recent": [
    {
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 207,
-    "likes": 3,
+    "views": 236,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
@@ -18,7 +18,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 90,
+    "views": 92,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -27,7 +27,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 70,
+    "views": 69,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -36,7 +36,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 971,
+    "views": 972,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -126,23 +126,23 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11354,
-    "likes": 77,
-    "avg_views": 946
+    "views": 11383,
+    "likes": 78,
+    "avg_views": 949
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16769,
+    "views": 16770,
     "likes": 173,
     "avg_views": 932
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23385,
+    "views": 23389,
     "likes": 250,
-    "avg_views": 899
+    "avg_views": 900
    },
    {
     "game": "ring_escape",
@@ -161,7 +161,7 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17800,
+    "views": 17799,
     "likes": 135,
     "avg_views": 636
    },
@@ -328,7 +328,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 2241
+  "last_48h": 2272
  },
  "social": null,
  "social_age_h": null,
@@ -459,7 +459,7 @@
  ],
  "delta_24h": {
   "yt_subs": 3,
-  "yt_views": 1028,
+  "yt_views": 2592,
   "tt_views": null,
   "ig_views": null
  }
