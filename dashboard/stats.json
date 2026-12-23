@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:05:01-08:00",
+ "updated": "2026-12-23T11:05:02-08:00",
  "youtube": {
   "subs": 100,
   "views": 162575,
@@ -9,7 +9,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -18,8 +18,8 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 321,
-    "likes": 6,
+    "views": 368,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
@@ -27,7 +27,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 96,
+    "views": 100,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -72,7 +72,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 889,
+    "views": 890,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -130,9 +130,9 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 10912,
-    "likes": 78,
-    "avg_views": 992
+    "views": 10959,
+    "likes": 79,
+    "avg_views": 996
    },
    {
     "game": "squish_split",
@@ -151,7 +151,7 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23393,
+    "views": 23397,
     "likes": 250,
     "avg_views": 900
    },
@@ -165,7 +165,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9055,
+    "views": 9056,
     "likes": 80,
     "avg_views": 755
    },
@@ -179,7 +179,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17799,
+    "views": 17804,
     "likes": 135,
     "avg_views": 614
    },
@@ -330,7 +330,7 @@
    },
    {
     "date": "2026-12-19",
-    "views": 3624,
+    "views": 3583,
     "subs": 1
    },
    {
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1458
+  "last_48h": 1514
  },
  "social": null,
  "social_age_h": null,
