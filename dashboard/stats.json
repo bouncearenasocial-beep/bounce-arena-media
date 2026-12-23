@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:05:01-08:00",
+ "updated": "2026-12-23T15:05:01-08:00",
  "youtube": {
   "subs": 100,
   "views": 162575,
@@ -9,7 +9,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 1,
+    "views": 76,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -72,7 +72,7 @@
     "title": "SHURIKEN vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-21T18:00:22Z",
-    "views": 901,
+    "views": 904,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=sTGkUq2gmO0"
@@ -174,7 +174,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17854,
+    "views": 17857,
     "likes": 135,
     "avg_views": 616
    },
@@ -188,9 +188,9 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 10918,
+    "views": 10993,
     "likes": 72,
-    "avg_views": 455
+    "avg_views": 458
    },
    {
     "game": "maze_race",
@@ -339,7 +339,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 1644
+  "last_48h": 1719
  },
  "social": null,
  "social_age_h": null,
