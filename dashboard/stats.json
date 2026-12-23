@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T23:05:02-08:00",
+ "updated": "2026-12-23T00:05:01-08:00",
  "youtube": {
-  "subs": 99,
+  "subs": 100,
   "views": 161011,
   "videos": 243,
   "recent": [
@@ -18,7 +18,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 83,
+    "views": 85,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -36,7 +36,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 955,
+    "views": 969,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -54,8 +54,8 @@
     "title": "SHURIKEN vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-21T18:00:22Z",
-    "views": 627,
-    "likes": 5,
+    "views": 719,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=sTGkUq2gmO0"
    },
@@ -72,7 +72,7 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 994,
+    "views": 995,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
@@ -90,7 +90,7 @@
     "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-20T18:00:06Z",
-    "views": 1033,
+    "views": 1034,
     "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=XhTA-9I80Q0"
@@ -133,14 +133,14 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16753,
+    "views": 16767,
     "likes": 173,
-    "avg_views": 931
+    "avg_views": 932
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23376,
+    "views": 23379,
     "likes": 250,
     "avg_views": 899
    },
@@ -161,9 +161,9 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17516,
-    "likes": 134,
-    "avg_views": 626
+    "views": 17609,
+    "likes": 135,
+    "avg_views": 629
    },
    {
     "game": "tournament",
@@ -202,11 +202,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-25",
-    "views": 371,
-    "subs": 0
-   },
    {
     "date": "2026-11-26",
     "views": 2695,
@@ -333,7 +328,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1825
+  "last_48h": 1933
  },
  "social": null,
  "social_age_h": null,
@@ -463,7 +458,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 2,
+  "yt_subs": 3,
   "yt_views": 1531,
   "tt_views": null,
   "ig_views": null
