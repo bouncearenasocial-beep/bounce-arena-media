@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:05:01-08:00",
+ "updated": "2026-12-23T09:05:01-08:00",
  "youtube": {
   "subs": 100,
   "views": 162575,
@@ -9,7 +9,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 262,
+    "views": 293,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
@@ -18,7 +18,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 90,
+    "views": 96,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -27,7 +27,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 70,
+    "views": 69,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -36,7 +36,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 971,
+    "views": 970,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -117,17 +117,27 @@
   "upcoming": [
    {
     "time": "2026-12-23T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!"
+   },
+   {
+    "time": "2026-12-23T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once"
+   },
+   {
+    "time": "2026-12-24T03:00:00Z",
+    "game": "squish_split",
+    "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f"
    }
   ],
   "by_game": [
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 10853,
+    "views": 10884,
     "likes": 77,
-    "avg_views": 987
+    "avg_views": 989
    },
    {
     "game": "squish_split",
@@ -139,16 +149,16 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16769,
+    "views": 16768,
     "likes": 173,
     "avg_views": 932
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23385,
+    "views": 23391,
     "likes": 250,
-    "avg_views": 899
+    "avg_views": 900
    },
    {
     "game": "ring_escape",
@@ -167,16 +177,16 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17800,
+    "views": 17799,
     "likes": 135,
     "avg_views": 636
    },
    {
     "game": "tournament",
-    "videos": 33,
-    "views": 20407,
+    "videos": 32,
+    "views": 20278,
     "likes": 202,
-    "avg_views": 618
+    "avg_views": 634
    },
    {
     "game": "paint_war",
@@ -334,15 +344,15 @@
     "subs": 2
    }
   ],
-  "last_48h": 2296
+  "last_48h": 2331
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-23 08:00:02",
-   "done": false,
-   "failures": 0
+   "done": true,
+   "failures": 1
   },
   "sleep": {
    "start": "2026-12-19 01:00:01",
@@ -359,7 +369,7 @@
   "Bounce Arena Daily": {
    "next": "12/24/2026 8:00:00 AM",
    "last": "12/23/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/26/2026 12:00:00 AM",
@@ -459,10 +469,13 @@
    }
   ]
  },
- "problems": [],
+ "problems": [
+  "TikTok / Instagram posts are NOT being queued: Buffer rejected the API key (expired or revoked). Make a new key in Buffer, paste it into secrets.json as buffer_api_key, then ask Claude to post the backlog. YouTube is unaffected.",
+  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
+ ],
  "delta_24h": {
   "yt_subs": 3,
-  "yt_views": 2592,
+  "yt_views": 1677,
   "tt_views": null,
   "ig_views": null
  }
