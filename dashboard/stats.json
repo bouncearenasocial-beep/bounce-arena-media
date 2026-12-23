@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T21:05:02-08:00",
+ "updated": "2026-12-22T22:05:40-08:00",
  "youtube": {
-  "subs": 98,
+  "subs": 99,
   "views": 161011,
   "videos": 243,
   "recent": [
@@ -9,7 +9,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 82,
+    "views": 91,
     "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
@@ -18,7 +18,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 83,
+    "views": 85,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -27,8 +27,8 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 63,
-    "likes": 1,
+    "views": 64,
+    "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
    },
@@ -36,7 +36,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 955,
+    "views": 969,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -54,8 +54,8 @@
     "title": "SHURIKEN vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-21T18:00:22Z",
-    "views": 463,
-    "likes": 4,
+    "views": 550,
+    "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=sTGkUq2gmO0"
    },
@@ -63,7 +63,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 810,
+    "views": 889,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -126,21 +126,21 @@
    {
     "game": "glass_break",
     "videos": 12,
-    "views": 11229,
+    "views": 11238,
     "likes": 75,
     "avg_views": 936
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16753,
+    "views": 16767,
     "likes": 173,
-    "avg_views": 931
+    "avg_views": 932
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23376,
+    "views": 23378,
     "likes": 250,
     "avg_views": 899
    },
@@ -154,16 +154,16 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 8976,
+    "views": 9055,
     "likes": 80,
-    "avg_views": 748
+    "avg_views": 755
    },
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17351,
+    "views": 17439,
     "likes": 134,
-    "avg_views": 620
+    "avg_views": 623
    },
    {
     "game": "tournament",
@@ -333,7 +333,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1648
+  "last_48h": 1761
  },
  "social": null,
  "social_age_h": null,
@@ -463,7 +463,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 2,
   "yt_views": 1531,
   "tt_views": null,
   "ig_views": null
