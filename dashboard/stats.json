@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:05:31-08:00",
+ "updated": "2026-12-22T16:05:02-08:00",
  "youtube": {
   "subs": 97,
   "views": 160898,
@@ -9,7 +9,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 24,
+    "views": 50,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -18,7 +18,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 51,
+    "views": 56,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -27,8 +27,8 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 503,
-    "likes": 9,
+    "views": 511,
+    "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
    },
@@ -54,7 +54,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 784,
+    "views": 785,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -99,7 +99,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-20T03:00:27Z",
-    "views": 967,
+    "views": 968,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=kTWnTXubko4"
@@ -139,16 +139,16 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16301,
-    "likes": 170,
+    "views": 16309,
+    "likes": 172,
     "avg_views": 906
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23313,
+    "views": 23339,
     "likes": 251,
-    "avg_views": 897
+    "avg_views": 898
    },
    {
     "game": "ring_escape",
@@ -160,7 +160,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 8950,
+    "views": 8951,
     "likes": 80,
     "avg_views": 746
    },
@@ -174,14 +174,14 @@
    {
     "game": "turf_war",
     "videos": 28,
-    "views": 17038,
+    "views": 17043,
     "likes": 131,
-    "avg_views": 608
+    "avg_views": 609
    },
    {
     "game": "paint_war",
     "videos": 9,
-    "views": 4646,
+    "views": 4647,
     "likes": 27,
     "avg_views": 516
    },
@@ -339,7 +339,7 @@
     "subs": 2
    }
   ],
-  "last_48h": 1528
+  "last_48h": 1568
  },
  "social": null,
  "social_age_h": null,
