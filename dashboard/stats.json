@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:05:02-08:00",
+ "updated": "2026-12-24T15:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 164662,
@@ -9,7 +9,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 0,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
@@ -18,8 +18,8 @@
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 369,
-    "likes": 1,
+    "views": 472,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
    },
@@ -27,7 +27,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 831,
+    "views": 832,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
@@ -45,7 +45,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 103,
+    "views": 108,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -63,7 +63,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 172,
+    "views": 182,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -139,16 +139,16 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4658,
+    "views": 4659,
     "likes": 34,
     "avg_views": 932
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23474,
+    "views": 23504,
     "likes": 250,
-    "avg_views": 869
+    "avg_views": 871
    },
    {
     "game": "ring_escape",
@@ -174,9 +174,9 @@
    {
     "game": "turf_war",
     "videos": 30,
-    "views": 18318,
-    "likes": 136,
-    "avg_views": 611
+    "views": 18426,
+    "likes": 137,
+    "avg_views": 614
    },
    {
     "game": "paint_war",
@@ -188,7 +188,7 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11206,
+    "views": 11207,
     "likes": 72,
     "avg_views": 467
    },
@@ -339,7 +339,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 2473
+  "last_48h": 2602
  },
  "social": null,
  "social_age_h": null,
