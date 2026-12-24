@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:05:02-08:00",
+ "updated": "2026-12-24T06:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -9,7 +9,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 838,
+    "views": 839,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
@@ -54,7 +54,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 93,
+    "views": 102,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -133,7 +133,7 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4665,
+    "views": 4666,
     "likes": 33,
     "avg_views": 933
    },
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17913,
+    "views": 17922,
     "likes": 135,
     "avg_views": 618
    },
@@ -328,7 +328,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2321
+  "last_48h": 2331
  },
  "social": null,
  "social_age_h": null,
@@ -459,7 +459,7 @@
  ],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 2006,
+  "yt_views": 442,
   "tt_views": null,
   "ig_views": null
  }
