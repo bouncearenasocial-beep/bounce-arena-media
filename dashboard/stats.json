@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T20:05:02-08:00",
+ "updated": "2026-12-23T21:05:02-08:00",
  "youtube": {
-  "subs": 100,
-  "views": 162575,
+  "subs": 101,
+  "views": 163017,
   "videos": 246,
   "recent": [
    {
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 120,
-    "likes": 2,
+    "views": 451,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
    },
@@ -18,7 +18,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 196,
+    "views": 248,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -36,8 +36,8 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 558,
-    "likes": 8,
+    "views": 585,
+    "likes": 9,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
@@ -45,7 +45,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 110,
+    "views": 113,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -54,7 +54,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 86,
+    "views": 89,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -63,7 +63,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 970,
+    "views": 1071,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -99,7 +99,7 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 996,
+    "views": 997,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
@@ -119,30 +119,30 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11149,
-    "likes": 80,
-    "avg_views": 1014
+    "views": 11176,
+    "likes": 81,
+    "avg_views": 1016
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16768,
+    "views": 16869,
     "likes": 173,
-    "avg_views": 932
+    "avg_views": 937
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23407,
+    "views": 23414,
     "likes": 250,
-    "avg_views": 900
+    "avg_views": 901
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 3947,
-    "likes": 30,
-    "avg_views": 789
+    "views": 4278,
+    "likes": 31,
+    "avg_views": 856
    },
    {
     "game": "ring_escape",
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17892,
+    "views": 17895,
     "likes": 135,
     "avg_views": 617
    },
@@ -182,9 +182,9 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11113,
+    "views": 11165,
     "likes": 72,
-    "avg_views": 463
+    "avg_views": 465
    },
    {
     "game": "maze_race",
@@ -333,7 +333,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 1143
+  "last_48h": 1559
  },
  "social": null,
  "social_age_h": null,
@@ -463,8 +463,8 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 2,
-  "yt_views": 1564,
+  "yt_subs": 3,
+  "yt_views": 2006,
   "tt_views": null,
   "ig_views": null
  }
