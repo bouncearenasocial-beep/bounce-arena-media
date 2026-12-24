@@ -1,16 +1,25 @@
 {
- "updated": "2026-12-24T13:05:02-08:00",
+ "updated": "2026-12-24T14:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 164662,
-  "videos": 247,
+  "videos": 248,
   "recent": [
+   {
+    "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
+    "game": "algo_war",
+    "published": "2026-12-24T22:00:02Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
+   },
    {
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 286,
-    "likes": 2,
+    "views": 369,
+    "likes": 1,
     "comments": 0,
     "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
    },
@@ -54,7 +63,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 168,
+    "views": 172,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -63,7 +72,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 106,
+    "views": 111,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -103,23 +112,9 @@
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
-   },
-   {
-    "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
-    "game": "algo_war",
-    "published": "2026-12-20T22:00:38Z",
-    "views": 998,
-    "likes": 7,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-24T22:00:00Z",
-    "game": "algo_war",
-    "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL"
-   },
    {
     "time": "2026-12-25T03:00:00Z",
     "game": "ring_battle",
@@ -150,10 +145,10 @@
    },
    {
     "game": "algo_war",
-    "videos": 26,
-    "views": 23470,
+    "videos": 27,
+    "views": 23474,
     "likes": 250,
-    "avg_views": 903
+    "avg_views": 869
    },
    {
     "game": "ring_escape",
@@ -179,9 +174,9 @@
    {
     "game": "turf_war",
     "videos": 30,
-    "views": 18230,
-    "likes": 137,
-    "avg_views": 608
+    "views": 18318,
+    "likes": 136,
+    "avg_views": 611
    },
    {
     "game": "paint_war",
@@ -344,7 +339,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 2558
+  "last_48h": 2473
  },
  "social": null,
  "social_age_h": null,
