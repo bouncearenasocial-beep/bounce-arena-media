@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:05:02-08:00",
+ "updated": "2026-12-24T13:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 164662,
@@ -9,8 +9,8 @@
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 153,
-    "likes": 3,
+    "views": 286,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
    },
@@ -54,7 +54,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 158,
+    "views": 168,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -151,9 +151,9 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23460,
+    "views": 23470,
     "likes": 250,
-    "avg_views": 902
+    "avg_views": 903
    },
    {
     "game": "ring_escape",
@@ -179,9 +179,9 @@
    {
     "game": "turf_war",
     "videos": 30,
-    "views": 18097,
-    "likes": 138,
-    "avg_views": 603
+    "views": 18230,
+    "likes": 137,
+    "avg_views": 608
    },
    {
     "game": "paint_war",
@@ -344,7 +344,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 2415
+  "last_48h": 2558
  },
  "social": null,
  "social_age_h": null,
