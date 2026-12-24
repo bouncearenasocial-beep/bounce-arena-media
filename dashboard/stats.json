@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:05:02-08:00",
+ "updated": "2026-12-24T01:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -36,8 +36,8 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 646,
-    "likes": 11,
+    "views": 683,
+    "likes": 13,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
@@ -45,7 +45,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 113,
+    "views": 125,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -54,7 +54,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 89,
+    "views": 93,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -63,7 +63,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 1071,
+    "views": 1072,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -99,7 +99,7 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 997,
+    "views": 998,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
@@ -119,14 +119,14 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11239,
-    "likes": 83,
-    "avg_views": 1022
+    "views": 11276,
+    "likes": 85,
+    "avg_views": 1025
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16869,
+    "views": 16870,
     "likes": 173,
     "avg_views": 937
    },
@@ -140,7 +140,7 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23414,
+    "views": 23427,
     "likes": 250,
     "avg_views": 901
    },
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17903,
+    "views": 17907,
     "likes": 135,
     "avg_views": 617
    },
@@ -328,7 +328,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2020
+  "last_48h": 2073
  },
  "social": null,
  "social_age_h": null,
