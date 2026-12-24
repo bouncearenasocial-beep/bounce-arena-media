@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-23T18:05:01-08:00",
+ "updated": "2026-12-23T19:05:01-08:00",
  "youtube": {
   "subs": 100,
   "views": 162575,
-  "videos": 245,
+  "videos": 246,
   "recent": [
+   {
+    "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
+    "game": "squish_split",
+    "published": "2026-12-24T03:00:36Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
+   },
    {
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 196,
+    "views": 197,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -18,7 +27,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 65,
+    "views": 71,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -27,7 +36,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 517,
+    "views": 558,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
@@ -36,7 +45,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 106,
+    "views": 110,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -45,7 +54,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 82,
+    "views": 84,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -103,38 +112,16 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=hEUScG44Jig"
-   },
-   {
-    "title": "DOUBLESHOT vs THUNDER \ud83c\udfa8 Total Takeover or Photo Finish?",
-    "game": "turf_war",
-    "published": "2026-12-20T18:00:06Z",
-    "views": 1034,
-    "likes": 2,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=XhTA-9I80Q0"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-24T03:00:00Z",
-    "game": "squish_split",
-    "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11108,
+    "views": 11149,
     "likes": 80,
-    "avg_views": 1010
-   },
-   {
-    "game": "squish_split",
-    "videos": 4,
-    "views": 3827,
-    "likes": 28,
-    "avg_views": 957
+    "avg_views": 1014
    },
    {
     "game": "ring_battle",
@@ -146,9 +133,16 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23403,
+    "views": 23407,
     "likes": 250,
     "avg_views": 900
+   },
+   {
+    "game": "squish_split",
+    "videos": 5,
+    "views": 3827,
+    "likes": 28,
+    "avg_views": 765
    },
    {
     "game": "ring_escape",
@@ -174,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17880,
+    "views": 17888,
     "likes": 135,
     "avg_views": 617
    },
@@ -188,7 +182,7 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11112,
+    "views": 11113,
     "likes": 72,
     "avg_views": 463
    },
@@ -339,7 +333,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 1936
+  "last_48h": 1020
  },
  "social": null,
  "social_age_h": null,
@@ -470,7 +464,7 @@
  ],
  "delta_24h": {
   "yt_subs": 2,
-  "yt_views": 1677,
+  "yt_views": 1564,
   "tt_views": null,
   "ig_views": null
  }
