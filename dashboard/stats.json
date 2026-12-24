@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:05:02-08:00",
+ "updated": "2026-12-24T09:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -117,8 +117,18 @@
   "upcoming": [
    {
     "time": "2026-12-24T18:00:00Z",
-    "game": "other",
+    "game": "turf_war",
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?"
+   },
+   {
+    "time": "2026-12-24T22:00:00Z",
+    "game": "algo_war",
+    "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL"
+   },
+   {
+    "time": "2026-12-25T03:00:00Z",
+    "game": "ring_battle",
+    "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6"
    }
   ],
   "by_game": [
@@ -131,10 +141,10 @@
    },
    {
     "game": "ring_battle",
-    "videos": 18,
-    "views": 16874,
-    "likes": 173,
-    "avg_views": 937
+    "videos": 17,
+    "views": 16565,
+    "likes": 169,
+    "avg_views": 974
    },
    {
     "game": "squish_split",
@@ -201,8 +211,8 @@
    },
    {
     "game": "weekly_compilation",
-    "videos": 9,
-    "views": 43,
+    "videos": 8,
+    "views": 39,
     "likes": 0,
     "avg_views": 5
    }
@@ -341,8 +351,8 @@
  "runs": {
   "daily": {
    "start": "2026-12-24 08:00:02",
-   "done": false,
-   "failures": 0
+   "done": true,
+   "failures": 1
   },
   "sleep": {
    "start": "2026-12-19 01:00:01",
@@ -359,7 +369,7 @@
   "Bounce Arena Daily": {
    "next": "12/25/2026 8:00:00 AM",
    "last": "12/24/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/26/2026 12:00:00 AM",
@@ -459,7 +469,10 @@
    }
   ]
  },
- "problems": [],
+ "problems": [
+  "TikTok / Instagram posts are NOT being queued: Buffer rejected the API key (expired or revoked). Make a new key in Buffer, paste it into secrets.json as buffer_api_key, then ask Claude to post the backlog. YouTube is unaffected.",
+  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
+ ],
  "delta_24h": {
   "yt_subs": 1,
   "yt_views": 442,
