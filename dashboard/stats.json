@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-24T09:05:02-08:00",
+ "updated": "2026-12-24T10:05:02-08:00",
  "youtube": {
   "subs": 101,
-  "views": 163017,
-  "videos": 246,
+  "views": 164662,
+  "videos": 247,
   "recent": [
+   {
+    "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
+    "game": "turf_war",
+    "published": "2026-12-24T18:00:23Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
+   },
    {
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
@@ -18,7 +27,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 286,
+    "views": 289,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -27,7 +36,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 94,
+    "views": 97,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -36,7 +45,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 872,
+    "views": 881,
     "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
@@ -45,7 +54,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 158,
+    "views": 159,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -54,7 +63,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 102,
+    "views": 106,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -63,7 +72,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 1076,
+    "views": 1077,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -103,23 +112,9 @@
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
-   },
-   {
-    "title": "Bounce Arena Weekly #10: 21 Battles, Races & Showdowns \ud83c\udfc6",
-    "game": "weekly_compilation",
-    "published": "2026-12-20T20:00:03Z",
-    "views": 1,
-    "likes": 0,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=hEUScG44Jig"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-24T18:00:00Z",
-    "game": "turf_war",
-    "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?"
-   },
    {
     "time": "2026-12-24T22:00:00Z",
     "game": "algo_war",
@@ -135,14 +130,14 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11465,
+    "views": 11474,
     "likes": 86,
-    "avg_views": 1042
+    "avg_views": 1043
    },
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16565,
+    "views": 16566,
     "likes": 169,
     "avg_views": 974
    },
@@ -156,7 +151,7 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23460,
+    "views": 23461,
     "likes": 250,
     "avg_views": 902
    },
@@ -183,10 +178,10 @@
    },
    {
     "game": "turf_war",
-    "videos": 29,
-    "views": 17931,
+    "videos": 30,
+    "views": 17938,
     "likes": 135,
-    "avg_views": 618
+    "avg_views": 598
    },
    {
     "game": "paint_war",
@@ -198,7 +193,7 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11203,
+    "views": 11206,
     "likes": 72,
     "avg_views": 467
    },
@@ -344,7 +339,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2330
+  "last_48h": 2244
  },
  "social": null,
  "social_age_h": null,
@@ -475,7 +470,7 @@
  ],
  "delta_24h": {
   "yt_subs": 1,
-  "yt_views": 442,
+  "yt_views": 2087,
   "tt_views": null,
   "ig_views": null
  }
