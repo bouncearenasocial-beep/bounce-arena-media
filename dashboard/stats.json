@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:05:11-08:00",
+ "updated": "2026-12-24T00:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -9,7 +9,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 657,
+    "views": 827,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
@@ -18,7 +18,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 248,
+    "views": 266,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -27,7 +27,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 73,
+    "views": 79,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -36,7 +36,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 609,
+    "views": 646,
     "likes": 11,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
@@ -81,7 +81,7 @@
     "title": "SHURIKEN vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-21T18:00:22Z",
-    "views": 904,
+    "views": 905,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=sTGkUq2gmO0"
@@ -119,9 +119,9 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11200,
+    "views": 11239,
     "likes": 83,
-    "avg_views": 1018
+    "avg_views": 1022
    },
    {
     "game": "ring_battle",
@@ -131,18 +131,18 @@
     "avg_views": 937
    },
    {
+    "game": "squish_split",
+    "videos": 5,
+    "views": 4654,
+    "likes": 33,
+    "avg_views": 931
+   },
+   {
     "game": "algo_war",
     "videos": 26,
     "views": 23414,
     "likes": 250,
     "avg_views": 901
-   },
-   {
-    "game": "squish_split",
-    "videos": 5,
-    "views": 4484,
-    "likes": 33,
-    "avg_views": 897
    },
    {
     "game": "ring_escape",
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17896,
+    "views": 17903,
     "likes": 135,
     "avg_views": 617
    },
@@ -182,9 +182,9 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11165,
+    "views": 11183,
     "likes": 72,
-    "avg_views": 465
+    "avg_views": 466
    },
    {
     "game": "maze_race",
@@ -202,11 +202,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-26",
-    "views": 2695,
-    "subs": 5
-   },
    {
     "date": "2026-11-27",
     "views": 2394,
@@ -333,7 +328,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 1789
+  "last_48h": 2020
  },
  "social": null,
  "social_age_h": null,
