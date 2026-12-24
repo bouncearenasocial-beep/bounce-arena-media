@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:05:02-08:00",
+ "updated": "2026-12-24T05:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -18,7 +18,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 284,
+    "views": 295,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -36,7 +36,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 830,
+    "views": 872,
     "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
@@ -45,7 +45,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 124,
+    "views": 138,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -54,7 +54,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 92,
+    "views": 93,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -63,7 +63,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 1072,
+    "views": 1075,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -119,14 +119,14 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11423,
+    "views": 11465,
     "likes": 86,
-    "avg_views": 1038
+    "avg_views": 1042
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16870,
+    "views": 16873,
     "likes": 173,
     "avg_views": 937
    },
@@ -140,9 +140,9 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23426,
+    "views": 23440,
     "likes": 250,
-    "avg_views": 901
+    "avg_views": 902
    },
    {
     "game": "ring_escape",
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17912,
+    "views": 17913,
     "likes": 135,
     "avg_views": 618
    },
@@ -182,7 +182,7 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11201,
+    "views": 11212,
     "likes": 72,
     "avg_views": 467
    },
@@ -328,7 +328,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2253
+  "last_48h": 2321
  },
  "social": null,
  "social_age_h": null,
