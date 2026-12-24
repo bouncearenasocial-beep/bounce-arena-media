@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:05:02-08:00",
+ "updated": "2026-12-23T22:05:03-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -9,8 +9,8 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 451,
-    "likes": 3,
+    "views": 606,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
    },
@@ -18,7 +18,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 248,
+    "views": 253,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -27,7 +27,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 73,
+    "views": 74,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -36,8 +36,8 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 585,
-    "likes": 9,
+    "views": 589,
+    "likes": 10,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
@@ -63,7 +63,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 1071,
+    "views": 970,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -81,7 +81,7 @@
     "title": "SHURIKEN vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-21T18:00:22Z",
-    "views": 904,
+    "views": 905,
     "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=sTGkUq2gmO0"
@@ -90,7 +90,7 @@
     "title": "2v2: AXE & SCYTHE vs BLINK & VAMPIRE \u2694\ufe0f Who Wins?",
     "game": "ball_battle",
     "published": "2026-12-21T03:00:27Z",
-    "views": 891,
+    "views": 890,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=lD-qajag-X4"
@@ -99,7 +99,7 @@
     "title": "Algorithm Duel: CHECKERS vs DIAMOND \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-20T22:00:38Z",
-    "views": 997,
+    "views": 996,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=SKNGGLd4xmw"
@@ -119,30 +119,30 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11176,
-    "likes": 81,
+    "views": 11180,
+    "likes": 82,
     "avg_views": 1016
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16869,
+    "views": 16768,
     "likes": 173,
-    "avg_views": 937
+    "avg_views": 932
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23414,
+    "views": 23410,
     "likes": 250,
-    "avg_views": 901
+    "avg_views": 900
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4278,
-    "likes": 31,
-    "avg_views": 856
+    "views": 4433,
+    "likes": 34,
+    "avg_views": 887
    },
    {
     "game": "ring_escape",
@@ -154,7 +154,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9057,
+    "views": 9056,
     "likes": 80,
     "avg_views": 755
    },
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17895,
+    "views": 17897,
     "likes": 135,
     "avg_views": 617
    },
@@ -182,7 +182,7 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11165,
+    "views": 11170,
     "likes": 72,
     "avg_views": 465
    },
@@ -333,7 +333,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 1559
+  "last_48h": 1724
  },
  "social": null,
  "social_age_h": null,
@@ -463,7 +463,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 3,
+  "yt_subs": 2,
   "yt_views": 2006,
   "tt_views": null,
   "ig_views": null
