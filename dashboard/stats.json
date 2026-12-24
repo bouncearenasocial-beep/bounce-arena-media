@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:05:02-08:00",
+ "updated": "2026-12-24T03:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -36,8 +36,8 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 725,
-    "likes": 16,
+    "views": 774,
+    "likes": 15,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
@@ -119,9 +119,9 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11318,
-    "likes": 88,
-    "avg_views": 1029
+    "views": 11367,
+    "likes": 87,
+    "avg_views": 1033
    },
    {
     "game": "ring_battle",
@@ -328,7 +328,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2115
+  "last_48h": 2164
  },
  "social": null,
  "social_age_h": null,
