@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:05:02-08:00",
+ "updated": "2026-12-24T04:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -9,7 +9,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 827,
+    "views": 838,
     "likes": 5,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
@@ -18,7 +18,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 266,
+    "views": 284,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -27,7 +27,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 79,
+    "views": 85,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -36,8 +36,8 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 774,
-    "likes": 15,
+    "views": 830,
+    "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
@@ -45,7 +45,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 125,
+    "views": 124,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -54,7 +54,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 93,
+    "views": 92,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -119,9 +119,9 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11367,
-    "likes": 87,
-    "avg_views": 1033
+    "views": 11423,
+    "likes": 86,
+    "avg_views": 1038
    },
    {
     "game": "ring_battle",
@@ -133,14 +133,14 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4654,
+    "views": 4665,
     "likes": 33,
-    "avg_views": 931
+    "avg_views": 933
    },
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23427,
+    "views": 23426,
     "likes": 250,
     "avg_views": 901
    },
@@ -168,9 +168,9 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17907,
+    "views": 17912,
     "likes": 135,
-    "avg_views": 617
+    "avg_views": 618
    },
    {
     "game": "paint_war",
@@ -182,9 +182,9 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11183,
+    "views": 11201,
     "likes": 72,
-    "avg_views": 466
+    "avg_views": 467
    },
    {
     "game": "maze_race",
@@ -328,7 +328,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2164
+  "last_48h": 2253
  },
  "social": null,
  "social_age_h": null,
