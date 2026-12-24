@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:05:02-08:00",
+ "updated": "2026-12-24T07:05:02-08:00",
  "youtube": {
   "subs": 101,
   "views": 163017,
@@ -9,8 +9,8 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 839,
-    "likes": 5,
+    "views": 815,
+    "likes": 6,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
    },
@@ -27,7 +27,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 85,
+    "views": 94,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -54,7 +54,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 102,
+    "views": 99,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -63,7 +63,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-22T03:00:23Z",
-    "views": 1075,
+    "views": 1076,
     "likes": 12,
     "comments": 0,
     "url": "https://youtube.com/watch?v=4YcJDIiCkgY"
@@ -126,16 +126,16 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 16873,
+    "views": 16874,
     "likes": 173,
     "avg_views": 937
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4666,
-    "likes": 33,
-    "avg_views": 933
+    "views": 4642,
+    "likes": 34,
+    "avg_views": 928
    },
    {
     "game": "algo_war",
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 29,
-    "views": 17922,
+    "views": 17928,
     "likes": 135,
     "avg_views": 618
    },
@@ -328,7 +328,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 2331
+  "last_48h": 2313
  },
  "social": null,
  "social_age_h": null,
