@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-25T09:05:03-08:00",
+ "updated": "2026-12-25T10:05:02-08:00",
  "youtube": {
   "subs": 103,
-  "views": 165415,
-  "videos": 249,
+  "views": 167163,
+  "videos": 250,
   "recent": [
+   {
+    "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
+    "game": "turf_war",
+    "published": "2026-12-25T18:00:30Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
+   },
    {
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
@@ -18,7 +27,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 873,
+    "views": 896,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
@@ -27,7 +36,7 @@
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 894,
+    "views": 889,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
@@ -103,23 +112,9 @@
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=dGOrNUjmAAE"
-   },
-   {
-    "title": "SHURIKEN vs CANNON: Who Takes the Whole Board? \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-21T18:00:22Z",
-    "views": 908,
-    "likes": 6,
-    "comments": 0,
-    "url": "https://youtube.com/watch?v=sTGkUq2gmO0"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-25T18:00:00Z",
-    "game": "turf_war",
-    "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?"
-   },
    {
     "time": "2026-12-25T22:00:00Z",
     "game": "brain_teaser",
@@ -156,9 +151,9 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24367,
+    "views": 24390,
     "likes": 257,
-    "avg_views": 902
+    "avg_views": 903
    },
    {
     "game": "ring_escape",
@@ -182,18 +177,18 @@
     "avg_views": 652
    },
    {
-    "game": "turf_war",
-    "videos": 30,
-    "views": 18888,
-    "likes": 138,
-    "avg_views": 630
-   },
-   {
     "game": "paint_war",
     "videos": 9,
     "views": 5546,
     "likes": 33,
     "avg_views": 616
+   },
+   {
+    "game": "turf_war",
+    "videos": 31,
+    "views": 18883,
+    "likes": 138,
+    "avg_views": 609
    },
    {
     "game": "brain_teaser",
@@ -335,7 +330,7 @@
    },
    {
     "date": "2026-12-21",
-    "views": 1613,
+    "views": 1602,
     "subs": 1
    },
    {
@@ -344,7 +339,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 4061
+  "last_48h": 3935
  },
  "social": null,
  "social_age_h": null,
@@ -475,7 +470,7 @@
  ],
  "delta_24h": {
   "yt_subs": 2,
-  "yt_views": 753,
+  "yt_views": 2501,
   "tt_views": null,
   "ig_views": null
  }
