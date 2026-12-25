@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:05:02-08:00",
+ "updated": "2026-12-25T07:05:02-08:00",
  "youtube": {
   "subs": 103,
   "views": 165415,
@@ -9,7 +9,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 621,
+    "views": 710,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R5tD4GM9MN0"
@@ -18,8 +18,8 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 873,
-    "likes": 7,
+    "views": 825,
+    "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
    },
@@ -36,7 +36,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1049,
+    "views": 1050,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
@@ -54,7 +54,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 134,
+    "views": 136,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -81,7 +81,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 111,
+    "views": 112,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -126,23 +126,23 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4876,
+    "views": 4877,
     "likes": 35,
     "avg_views": 975
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 17187,
+    "views": 17276,
     "likes": 172,
-    "avg_views": 955
+    "avg_views": 960
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24367,
-    "likes": 257,
-    "avg_views": 902
+    "views": 24319,
+    "likes": 258,
+    "avg_views": 901
    },
    {
     "game": "ring_escape",
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 30,
-    "views": 18877,
+    "views": 18880,
     "likes": 138,
     "avg_views": 629
    },
@@ -328,7 +328,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 3878
+  "last_48h": 3922
  },
  "social": null,
  "social_age_h": null,
