@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:05:02-08:00",
+ "updated": "2026-12-25T05:05:03-08:00",
  "youtube": {
   "subs": 103,
   "views": 165415,
@@ -9,8 +9,8 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 464,
-    "likes": 3,
+    "views": 550,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R5tD4GM9MN0"
    },
@@ -18,7 +18,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 775,
+    "views": 823,
     "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
@@ -133,16 +133,16 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 17030,
-    "likes": 172,
-    "avg_views": 946
+    "views": 17116,
+    "likes": 173,
+    "avg_views": 951
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24269,
+    "views": 24317,
     "likes": 258,
-    "avg_views": 899
+    "avg_views": 901
    },
    {
     "game": "ring_escape",
@@ -328,7 +328,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 3606
+  "last_48h": 3740
  },
  "social": null,
  "social_age_h": null,
