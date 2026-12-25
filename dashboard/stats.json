@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:05:01-08:00",
+ "updated": "2026-12-24T21:05:02-08:00",
  "youtube": {
   "subs": 103,
   "views": 164662,
@@ -18,7 +18,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 341,
+    "views": 349,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
@@ -36,7 +36,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1042,
+    "views": 1048,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
@@ -45,7 +45,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 295,
+    "views": 290,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
@@ -126,9 +126,9 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4869,
+    "views": 4875,
     "likes": 35,
-    "avg_views": 974
+    "avg_views": 975
    },
    {
     "game": "ring_battle",
@@ -140,7 +140,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23831,
+    "views": 23839,
     "likes": 253,
     "avg_views": 883
    },
@@ -182,7 +182,7 @@
    {
     "game": "brain_teaser",
     "videos": 24,
-    "views": 11213,
+    "views": 11208,
     "likes": 72,
     "avg_views": 467
    },
@@ -333,7 +333,7 @@
     "subs": 3
    }
   ],
-  "last_48h": 2603
+  "last_48h": 2612
  },
  "social": null,
  "social_age_h": null,
@@ -463,8 +463,8 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 3,
-  "yt_views": 2087,
+  "yt_subs": 2,
+  "yt_views": 1645,
   "tt_views": null,
   "ig_views": null
  }
