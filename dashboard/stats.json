@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:05:02-08:00",
+ "updated": "2026-12-25T08:05:02-08:00",
  "youtube": {
   "subs": 103,
   "views": 165415,
@@ -9,7 +9,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 710,
+    "views": 794,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R5tD4GM9MN0"
@@ -18,8 +18,8 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 825,
-    "likes": 8,
+    "views": 873,
+    "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
    },
@@ -36,7 +36,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1050,
+    "views": 1049,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
@@ -54,7 +54,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 136,
+    "views": 134,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -63,7 +63,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 881,
+    "views": 886,
     "likes": 14,
     "comments": 0,
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
@@ -114,35 +114,41 @@
     "url": "https://youtube.com/watch?v=sTGkUq2gmO0"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-25T18:00:00Z",
+    "game": "turf_war",
+    "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11474,
+    "views": 11479,
     "likes": 86,
-    "avg_views": 1043
+    "avg_views": 1044
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4877,
+    "views": 4876,
     "likes": 35,
     "avg_views": 975
    },
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 17276,
+    "views": 17360,
     "likes": 172,
-    "avg_views": 960
+    "avg_views": 964
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24319,
-    "likes": 258,
-    "avg_views": 901
+    "views": 24367,
+    "likes": 257,
+    "avg_views": 902
    },
    {
     "game": "ring_escape",
@@ -160,15 +166,15 @@
    },
    {
     "game": "tournament",
-    "videos": 32,
-    "views": 20279,
+    "videos": 31,
+    "views": 20224,
     "likes": 202,
-    "avg_views": 634
+    "avg_views": 652
    },
    {
     "game": "turf_war",
     "videos": 30,
-    "views": 18880,
+    "views": 18878,
     "likes": 138,
     "avg_views": 629
    },
@@ -328,15 +334,15 @@
     "subs": 3
    }
   ],
-  "last_48h": 3922
+  "last_48h": 4051
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-24 08:00:02",
-   "done": true,
-   "failures": 1
+   "start": "2026-12-25 08:00:02",
+   "done": false,
+   "failures": 0
   },
   "sleep": {
    "start": "2026-12-19 01:00:01",
@@ -351,9 +357,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/25/2026 8:00:00 AM",
-   "last": "12/24/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/26/2026 8:00:00 AM",
+   "last": "12/25/2026 8:00:02 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "12/26/2026 12:00:00 AM",
@@ -453,10 +459,7 @@
    }
   ]
  },
- "problems": [
-  "TikTok / Instagram posts are NOT being queued: Buffer rejected the API key (expired or revoked). Make a new key in Buffer, paste it into secrets.json as buffer_api_key, then ask Claude to post the backlog. YouTube is unaffected.",
-  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
- ],
+ "problems": [],
  "delta_24h": {
   "yt_subs": 2,
   "yt_views": 2398,
