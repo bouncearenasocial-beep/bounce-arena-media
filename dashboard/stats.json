@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:05:01-08:00",
+ "updated": "2026-12-26T04:05:01-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -9,8 +9,8 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 495,
-    "likes": 3,
+    "views": 591,
+    "likes": 4,
     "comments": 0,
     "id": "A-FLXYYp8co",
     "url": "https://youtube.com/watch?v=A-FLXYYp8co"
@@ -29,8 +29,8 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 627,
-    "likes": 4,
+    "views": 674,
+    "likes": 5,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
@@ -49,7 +49,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 1097,
+    "views": 1106,
     "likes": 8,
     "comments": 0,
     "id": "VlCIk7ggIYw",
@@ -69,7 +69,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1050,
+    "views": 1052,
     "likes": 7,
     "comments": 0,
     "id": "ZlScRjDZqNg",
@@ -153,7 +153,7 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4878,
+    "views": 4880,
     "likes": 35,
     "watched": 55.8,
     "avg_views": 976
@@ -161,7 +161,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24593,
+    "views": 24602,
     "likes": 258,
     "watched": 58.2,
     "avg_views": 911
@@ -177,10 +177,10 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9472,
-    "likes": 82,
+    "views": 9568,
+    "likes": 83,
     "watched": 54.5,
-    "avg_views": 789
+    "avg_views": 797
    },
    {
     "game": "tournament",
@@ -193,10 +193,10 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19631,
-    "likes": 143,
+    "views": 19678,
+    "likes": 144,
     "watched": 50.1,
-    "avg_views": 633
+    "avg_views": 635
    },
    {
     "game": "paint_war",
@@ -359,7 +359,7 @@
    }
   ],
   "views_90d": 164526,
-  "last_48h": 4318
+  "last_48h": 4470
  },
  "social": null,
  "social_age_h": null,
