@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T08:05:02-08:00",
+ "updated": "2026-12-26T09:05:02-08:00",
  "youtube": {
   "subs": 106,
-  "views": 168011,
+  "views": 168965,
   "videos": 252,
   "recent": [
    {
@@ -133,6 +133,16 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!"
    },
    {
+    "time": "2026-12-26T22:00:00Z",
+    "game": "algo_war",
+    "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?"
+   },
+   {
+    "time": "2026-12-27T03:00:00Z",
+    "game": "paint_war",
+    "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8"
+   },
+   {
     "time": "2026-12-27T04:00:00Z",
     "game": "other",
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads"
@@ -149,11 +159,11 @@
    },
    {
     "game": "ring_battle",
-    "videos": 18,
-    "views": 17661,
-    "likes": 172,
-    "watched": 73.8,
-    "avg_views": 981
+    "videos": 17,
+    "views": 16638,
+    "likes": 166,
+    "watched": 74.3,
+    "avg_views": 979
    },
    {
     "game": "squish_split",
@@ -181,19 +191,19 @@
    },
    {
     "game": "ball_battle",
-    "videos": 12,
-    "views": 9833,
-    "likes": 84,
-    "watched": 54.5,
-    "avg_views": 819
+    "videos": 13,
+    "views": 10900,
+    "likes": 94,
+    "watched": 54.2,
+    "avg_views": 838
    },
    {
     "game": "tournament",
-    "videos": 30,
-    "views": 20187,
-    "likes": 202,
-    "watched": 48.7,
-    "avg_views": 673
+    "videos": 29,
+    "views": 19865,
+    "likes": 200,
+    "watched": 48.8,
+    "avg_views": 685
    },
    {
     "game": "turf_war",
@@ -371,7 +381,7 @@
  "runs": {
   "daily": {
    "start": "2026-12-26 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -389,7 +399,7 @@
   "Bounce Arena Daily": {
    "next": "12/27/2026 8:00:00 AM",
    "last": "12/26/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
@@ -984,14 +994,14 @@
   {
    "date": "2026-12-26",
    "subs": 106,
-   "total": 168011,
-   "views": 0,
+   "total": 168965,
+   "views": 954,
    "new_subs": 0
   }
  ],
  "delta_24h": {
   "yt_subs": 3,
-  "yt_views": 2596,
+  "yt_views": 3550,
   "tt_views": null,
   "ig_views": null
  }
