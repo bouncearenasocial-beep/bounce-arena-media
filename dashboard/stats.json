@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:05:01-08:00",
+ "updated": "2026-12-25T20:05:43-08:00",
  "youtube": {
   "subs": 104,
   "views": 167163,
@@ -9,7 +9,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A-FLXYYp8co"
@@ -45,7 +45,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 901,
+    "views": 902,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
@@ -81,7 +81,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 144,
+    "views": 146,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
@@ -99,7 +99,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-22T22:00:31Z",
-    "views": 188,
+    "views": 189,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
@@ -108,7 +108,7 @@
     "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-22T18:00:38Z",
-    "views": 112,
+    "views": 114,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
@@ -140,7 +140,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24395,
+    "views": 24398,
     "likes": 257,
     "avg_views": 904
    },
@@ -154,9 +154,9 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 8977,
+    "views": 8984,
     "likes": 79,
-    "avg_views": 748
+    "avg_views": 749
    },
    {
     "game": "tournament",
@@ -168,7 +168,7 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19250,
+    "views": 19254,
     "likes": 141,
     "avg_views": 621
    },
@@ -333,7 +333,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3249
+  "last_48h": 3257
  },
  "social": null,
  "social_age_h": null,
