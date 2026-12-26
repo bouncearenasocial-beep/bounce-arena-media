@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:05:01-08:00",
+ "updated": "2026-12-26T03:05:01-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -9,7 +9,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 423,
+    "views": 495,
     "likes": 3,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -29,8 +29,8 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 566,
-    "likes": 5,
+    "views": 627,
+    "likes": 4,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
@@ -126,7 +126,13 @@
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-27T04:00:00Z",
+    "game": "other",
+    "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
@@ -171,26 +177,26 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9400,
+    "views": 9472,
     "likes": 82,
     "watched": 54.5,
-    "avg_views": 783
+    "avg_views": 789
    },
    {
     "game": "tournament",
-    "videos": 31,
-    "views": 20224,
+    "videos": 30,
+    "views": 20187,
     "likes": 202,
-    "watched": 48.8,
-    "avg_views": 652
+    "watched": 48.7,
+    "avg_views": 673
    },
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19570,
-    "likes": 144,
+    "views": 19631,
+    "likes": 143,
     "watched": 50.1,
-    "avg_views": 631
+    "avg_views": 633
    },
    {
     "game": "paint_war",
@@ -353,7 +359,7 @@
    }
   ],
   "views_90d": 164526,
-  "last_48h": 4185
+  "last_48h": 4318
  },
  "social": null,
  "social_age_h": null,
@@ -365,7 +371,7 @@
   },
   "sleep": {
    "start": "2026-12-26 01:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "compilation": {
@@ -383,7 +389,7 @@
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
    "last": "12/26/2026 1:00:00 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Compilation": {
    "next": "12/27/2026 4:00:00 AM",
