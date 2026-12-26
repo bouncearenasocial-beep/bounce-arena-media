@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-26T09:05:02-08:00",
+ "updated": "2026-12-26T10:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168965,
-  "videos": 252,
+  "videos": 253,
   "recent": [
+   {
+    "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
+    "game": "turf_war",
+    "published": "2026-12-26T18:00:28Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "x8AY2N6PwZQ",
+    "url": "https://youtube.com/watch?v=x8AY2N6PwZQ"
+   },
    {
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 856,
+    "views": 867,
     "likes": 5,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -19,7 +29,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "id": "_XmVGNBX4E0",
@@ -29,8 +39,8 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 806,
-    "likes": 6,
+    "views": 855,
+    "likes": 7,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
@@ -39,7 +49,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1095,
+    "views": 1092,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -49,7 +59,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 1109,
+    "views": 1108,
     "likes": 8,
     "comments": 0,
     "id": "VlCIk7ggIYw",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "A8tzrw9Ou2Q",
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
-   },
-   {
-    "title": "DOUBLESHOT or BOOMERANG? Every Bounce Steals a Tile \ud83c\udfa8",
-    "game": "turf_war",
-    "published": "2026-12-22T18:00:38Z",
-    "views": 114,
-    "likes": 0,
-    "comments": 0,
-    "id": "-AiU2mENtzI",
-    "url": "https://youtube.com/watch?v=-AiU2mENtzI"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-26T18:00:00Z",
-    "game": "turf_war",
-    "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!"
-   },
    {
     "time": "2026-12-26T22:00:00Z",
     "game": "algo_war",
@@ -160,7 +155,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16638,
+    "views": 16635,
     "likes": 166,
     "watched": 74.3,
     "avg_views": 979
@@ -176,7 +171,7 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23425,
+    "views": 23424,
     "likes": 248,
     "watched": 56.9,
     "avg_views": 901
@@ -192,10 +187,10 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 10900,
+    "views": 10911,
     "likes": 94,
     "watched": 54.2,
-    "avg_views": 838
+    "avg_views": 839
    },
    {
     "game": "tournament",
@@ -207,11 +202,11 @@
    },
    {
     "game": "turf_war",
-    "videos": 31,
-    "views": 19811,
-    "likes": 145,
+    "videos": 32,
+    "views": 19860,
+    "likes": 146,
     "watched": 50.1,
-    "avg_views": 639
+    "avg_views": 621
    },
    {
     "game": "paint_war",
@@ -224,7 +219,7 @@
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11228,
+    "views": 11227,
     "likes": 72,
     "watched": 55.4,
     "avg_views": 449
@@ -364,7 +359,7 @@
    },
    {
     "date": "2026-12-22",
-    "views": 1674,
+    "views": 1656,
     "subs": 3
    },
    {
@@ -373,8 +368,8 @@
     "subs": 1
    }
   ],
-  "views_90d": 164526,
-  "last_48h": 4871
+  "views_90d": 164508,
+  "last_48h": 3923
  },
  "social": null,
  "social_age_h": null,
@@ -1001,7 +996,7 @@
  ],
  "delta_24h": {
   "yt_subs": 3,
-  "yt_views": 3550,
+  "yt_views": 1802,
   "tt_views": null,
   "ig_views": null
  }
