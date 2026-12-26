@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:05:02-08:00",
+ "updated": "2026-12-26T07:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -9,7 +9,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 751,
+    "views": 856,
     "likes": 5,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -29,8 +29,8 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 708,
-    "likes": 6,
+    "views": 785,
+    "likes": 7,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
@@ -99,7 +99,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 891,
+    "views": 889,
     "likes": 14,
     "comments": 0,
     "id": "iMVmt7UKhMU",
@@ -137,7 +137,7 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11484,
+    "views": 11482,
     "likes": 86,
     "watched": 50.1,
     "avg_views": 1044
@@ -177,10 +177,10 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9728,
+    "views": 9833,
     "likes": 84,
     "watched": 54.5,
-    "avg_views": 811
+    "avg_views": 819
    },
    {
     "game": "tournament",
@@ -193,10 +193,10 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19713,
-    "likes": 145,
+    "views": 19790,
+    "likes": 146,
     "watched": 50.1,
-    "avg_views": 636
+    "avg_views": 638
    },
    {
     "game": "paint_war",
@@ -359,7 +359,7 @@
    }
   ],
   "views_90d": 164526,
-  "last_48h": 4665
+  "last_48h": 4847
  },
  "social": null,
  "social_age_h": null,
