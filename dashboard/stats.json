@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:05:02-08:00",
+ "updated": "2026-12-26T11:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168965,
@@ -59,7 +59,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 1108,
+    "views": 1109,
     "likes": 8,
     "comments": 0,
     "id": "VlCIk7ggIYw",
@@ -79,7 +79,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1052,
+    "views": 1054,
     "likes": 7,
     "comments": 0,
     "id": "ZlScRjDZqNg",
@@ -163,7 +163,7 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4880,
+    "views": 4882,
     "likes": 35,
     "watched": 55.8,
     "avg_views": 976
@@ -171,7 +171,7 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23424,
+    "views": 23425,
     "likes": 248,
     "watched": 56.9,
     "avg_views": 901
@@ -369,7 +369,7 @@
    }
   ],
   "views_90d": 164508,
-  "last_48h": 3923
+  "last_48h": 3924
  },
  "social": null,
  "social_age_h": null,
@@ -995,7 +995,7 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 3,
+  "yt_subs": 1,
   "yt_views": 1802,
   "tt_views": null,
   "ig_views": null
