@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:05:01-08:00",
+ "updated": "2026-12-26T05:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -9,8 +9,8 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 591,
-    "likes": 4,
+    "views": 665,
+    "likes": 5,
     "comments": 0,
     "id": "A-FLXYYp8co",
     "url": "https://youtube.com/watch?v=A-FLXYYp8co"
@@ -177,10 +177,10 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9568,
-    "likes": 83,
+    "views": 9642,
+    "likes": 84,
     "watched": 54.5,
-    "avg_views": 797
+    "avg_views": 804
    },
    {
     "game": "tournament",
@@ -193,7 +193,7 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19678,
+    "views": 19679,
     "likes": 144,
     "watched": 50.1,
     "avg_views": 635
@@ -359,7 +359,7 @@
    }
   ],
   "views_90d": 164526,
-  "last_48h": 4470
+  "last_48h": 4544
  },
  "social": null,
  "social_age_h": null,
