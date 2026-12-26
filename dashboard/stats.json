@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:05:02-08:00",
+ "updated": "2026-12-26T13:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168965,
@@ -9,7 +9,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 16,
+    "views": 38,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -49,7 +49,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1092,
+    "views": 1096,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -59,7 +59,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 1109,
+    "views": 1108,
     "likes": 8,
     "comments": 0,
     "id": "VlCIk7ggIYw",
@@ -89,7 +89,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 308,
+    "views": 307,
     "likes": 0,
     "comments": 0,
     "id": "N4RvgKJAxBU",
@@ -109,7 +109,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 891,
+    "views": 892,
     "likes": 14,
     "comments": 0,
     "id": "iMVmt7UKhMU",
@@ -147,7 +147,7 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11484,
+    "views": 11485,
     "likes": 86,
     "watched": 50.3,
     "avg_views": 1044
@@ -155,7 +155,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16635,
+    "views": 16639,
     "likes": 166,
     "watched": 74.2,
     "avg_views": 979
@@ -171,7 +171,7 @@
    {
     "game": "algo_war",
     "videos": 26,
-    "views": 23425,
+    "views": 23424,
     "likes": 248,
     "watched": 56.9,
     "avg_views": 901
@@ -203,10 +203,10 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 19876,
+    "views": 19897,
     "likes": 147,
     "watched": 49.7,
-    "avg_views": 621
+    "avg_views": 622
    },
    {
     "game": "paint_war",
@@ -219,7 +219,7 @@
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11227,
+    "views": 11226,
     "likes": 72,
     "watched": 55.7,
     "avg_views": 449
@@ -374,7 +374,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 3940
+  "last_48h": 3965
  },
  "social": null,
  "social_age_h": null,
