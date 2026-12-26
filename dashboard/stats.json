@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:05:02-08:00",
+ "updated": "2026-12-25T23:05:01-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -9,8 +9,8 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 207,
-    "likes": 2,
+    "views": 267,
+    "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A-FLXYYp8co"
    },
@@ -27,7 +27,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 365,
+    "views": 469,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
@@ -36,7 +36,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1090,
+    "views": 1092,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R5tD4GM9MN0"
@@ -45,8 +45,8 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 901,
-    "likes": 7,
+    "views": 903,
+    "likes": 8,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
    },
@@ -126,7 +126,7 @@
    {
     "game": "ring_battle",
     "videos": 18,
-    "views": 17656,
+    "views": 17658,
     "likes": 172,
     "avg_views": 981
    },
@@ -140,8 +140,8 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24397,
-    "likes": 257,
+    "views": 24399,
+    "likes": 258,
     "avg_views": 904
    },
    {
@@ -154,9 +154,9 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9184,
-    "likes": 81,
-    "avg_views": 765
+    "views": 9244,
+    "likes": 82,
+    "avg_views": 770
    },
    {
     "game": "tournament",
@@ -168,9 +168,9 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19266,
+    "views": 19370,
     "likes": 142,
-    "avg_views": 621
+    "avg_views": 625
    },
    {
     "game": "paint_war",
@@ -333,7 +333,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3467
+  "last_48h": 3635
  },
  "social": null,
  "social_age_h": null,
@@ -463,7 +463,7 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 2,
+  "yt_subs": 3,
   "yt_views": 2596,
   "tt_views": null,
   "ig_views": null
