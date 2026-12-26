@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:20:21-08:00",
+ "updated": "2026-12-25T23:27:47-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -9,9 +9,10 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 272,
+    "views": 279,
     "likes": 3,
     "comments": 0,
+    "id": "A-FLXYYp8co",
     "url": "https://youtube.com/watch?v=A-FLXYYp8co"
    },
    {
@@ -21,15 +22,17 @@
     "views": 2,
     "likes": 0,
     "comments": 0,
+    "id": "_XmVGNBX4E0",
     "url": "https://youtube.com/watch?v=_XmVGNBX4E0"
    },
    {
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 462,
+    "views": 485,
     "likes": 3,
-    "comments": 0,
+    "comments": 1,
+    "id": "N1qWQb0Gxyc",
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
    },
    {
@@ -39,6 +42,7 @@
     "views": 1092,
     "likes": 3,
     "comments": 0,
+    "id": "R5tD4GM9MN0",
     "url": "https://youtube.com/watch?v=R5tD4GM9MN0"
    },
    {
@@ -48,15 +52,17 @@
     "views": 903,
     "likes": 8,
     "comments": 0,
+    "id": "VlCIk7ggIYw",
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
    },
    {
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 1002,
+    "views": 902,
     "likes": 4,
     "comments": 0,
+    "id": "fYGzGEa-hkU",
     "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
    },
    {
@@ -66,6 +72,7 @@
     "views": 1050,
     "likes": 7,
     "comments": 0,
+    "id": "ZlScRjDZqNg",
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
    },
    {
@@ -75,6 +82,7 @@
     "views": 308,
     "likes": 0,
     "comments": 0,
+    "id": "N4RvgKJAxBU",
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
    },
    {
@@ -84,6 +92,7 @@
     "views": 146,
     "likes": 0,
     "comments": 0,
+    "id": "D1RpNneTxQE",
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
    },
    {
@@ -93,6 +102,7 @@
     "views": 889,
     "likes": 14,
     "comments": 0,
+    "id": "iMVmt7UKhMU",
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    },
    {
@@ -102,6 +112,7 @@
     "views": 189,
     "likes": 0,
     "comments": 0,
+    "id": "A8tzrw9Ou2Q",
     "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
    },
    {
@@ -111,6 +122,7 @@
     "views": 114,
     "likes": 0,
     "comments": 0,
+    "id": "-AiU2mENtzI",
     "url": "https://youtube.com/watch?v=-AiU2mENtzI"
    }
   ],
@@ -121,6 +133,7 @@
     "videos": 11,
     "views": 11482,
     "likes": 86,
+    "watched": 50.1,
     "avg_views": 1044
    },
    {
@@ -128,6 +141,7 @@
     "videos": 18,
     "views": 17658,
     "likes": 172,
+    "watched": 73.8,
     "avg_views": 981
    },
    {
@@ -135,6 +149,7 @@
     "videos": 5,
     "views": 4878,
     "likes": 35,
+    "watched": 55.8,
     "avg_views": 976
    },
    {
@@ -142,6 +157,7 @@
     "videos": 27,
     "views": 24399,
     "likes": 258,
+    "watched": 58.2,
     "avg_views": 904
    },
    {
@@ -149,13 +165,15 @@
     "videos": 5,
     "views": 4203,
     "likes": 43,
+    "watched": 46.0,
     "avg_views": 841
    },
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9249,
+    "views": 9256,
     "likes": 82,
+    "watched": 54.5,
     "avg_views": 771
    },
    {
@@ -163,20 +181,23 @@
     "videos": 31,
     "views": 20224,
     "likes": 202,
+    "watched": 48.8,
     "avg_views": 652
    },
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19462,
+    "views": 19386,
     "likes": 142,
-    "avg_views": 628
+    "watched": 50.1,
+    "avg_views": 625
    },
    {
     "game": "paint_war",
     "videos": 9,
     "views": 5546,
     "likes": 33,
+    "watched": 57.3,
     "avg_views": 616
    },
    {
@@ -184,6 +205,7 @@
     "videos": 25,
     "views": 11228,
     "likes": 72,
+    "watched": 55.4,
     "avg_views": 449
    },
    {
@@ -191,6 +213,7 @@
     "videos": 5,
     "views": 1966,
     "likes": 20,
+    "watched": 68.8,
     "avg_views": 393
    },
    {
@@ -198,6 +221,7 @@
     "videos": 8,
     "views": 40,
     "likes": 0,
+    "watched": 6.2,
     "avg_views": 5
    }
   ],
@@ -333,7 +357,8 @@
     "subs": 1
    }
   ],
-  "last_48h": 3733
+  "views_90d": 164526,
+  "last_48h": 3663
  },
  "social": null,
  "social_age_h": null,
@@ -341,7 +366,7 @@
   "daily": {
    "start": "2026-12-25 08:00:02",
    "done": true,
-   "failures": 1
+   "failures": 0
   },
   "sleep": {
    "start": "2026-12-19 01:00:01",
@@ -458,9 +483,498 @@
    }
   ]
  },
- "problems": [
-  "TikTok / Instagram posts are NOT being queued: Buffer rejected the API key (expired or revoked). Make a new key in Buffer, paste it into secrets.json as buffer_api_key, then ask Claude to post the backlog. YouTube is unaffected.",
-  "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
+ "problems": [],
+ "growth": [
+  {
+   "date": "2026-10-17",
+   "subs": 9,
+   "total": 16369,
+   "views": null,
+   "new_subs": null
+  },
+  {
+   "date": "2026-10-18",
+   "subs": 9,
+   "total": 19141,
+   "views": 2772,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-10-19",
+   "subs": 11,
+   "total": 22526,
+   "views": 3385,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-10-20",
+   "subs": 13,
+   "total": 24157,
+   "views": 1631,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-10-21",
+   "subs": 14,
+   "total": 28679,
+   "views": 4522,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-10-22",
+   "subs": 15,
+   "total": 30790,
+   "views": 2111,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-10-23",
+   "subs": 16,
+   "total": 32957,
+   "views": 2167,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-10-24",
+   "subs": 16,
+   "total": 35698,
+   "views": 2741,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-10-25",
+   "subs": 16,
+   "total": 36410,
+   "views": 712,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-10-26",
+   "subs": 17,
+   "total": 37572,
+   "views": 1162,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-10-27",
+   "subs": 17,
+   "total": 37801,
+   "views": 229,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-10-28",
+   "subs": 19,
+   "total": 39148,
+   "views": 1347,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-10-29",
+   "subs": 21,
+   "total": 42045,
+   "views": 2897,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-10-30",
+   "subs": 21,
+   "total": 44354,
+   "views": 2309,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-10-31",
+   "subs": 22,
+   "total": 45740,
+   "views": 1386,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-11-01",
+   "subs": 26,
+   "total": 49423,
+   "views": 3683,
+   "new_subs": 4
+  },
+  {
+   "date": "2026-11-02",
+   "subs": 27,
+   "total": 51020,
+   "views": 1597,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-11-03",
+   "subs": 31,
+   "total": 52543,
+   "views": 1523,
+   "new_subs": 4
+  },
+  {
+   "date": "2026-11-04",
+   "subs": 34,
+   "total": 56468,
+   "views": 3925,
+   "new_subs": 3
+  },
+  {
+   "date": "2026-11-05",
+   "subs": 41,
+   "total": 59497,
+   "views": 3029,
+   "new_subs": 7
+  },
+  {
+   "date": "2026-11-06",
+   "subs": 42,
+   "total": 61923,
+   "views": 2426,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-11-07",
+   "subs": 43,
+   "total": 65484,
+   "views": 3561,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-11-08",
+   "subs": 45,
+   "total": 67873,
+   "views": 2389,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-11-09",
+   "subs": 48,
+   "total": 70232,
+   "views": 2359,
+   "new_subs": 3
+  },
+  {
+   "date": "2026-11-10",
+   "subs": 48,
+   "total": 71910,
+   "views": 1678,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-11-11",
+   "subs": 48,
+   "total": 72526,
+   "views": 616,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-11-12",
+   "subs": 50,
+   "total": 74727,
+   "views": 2201,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-11-13",
+   "subs": 50,
+   "total": 77400,
+   "views": 2673,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-11-14",
+   "subs": 52,
+   "total": 79721,
+   "views": 2321,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-11-15",
+   "subs": 56,
+   "total": 82783,
+   "views": 3062,
+   "new_subs": 4
+  },
+  {
+   "date": "2026-11-16",
+   "subs": 62,
+   "total": 84925,
+   "views": 2142,
+   "new_subs": 6
+  },
+  {
+   "date": "2026-11-17",
+   "subs": 65,
+   "total": 88748,
+   "views": 3823,
+   "new_subs": 3
+  },
+  {
+   "date": "2026-11-18",
+   "subs": 65,
+   "total": 92430,
+   "views": 3682,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-11-19",
+   "subs": 66,
+   "total": 94553,
+   "views": 2123,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-11-20",
+   "subs": 68,
+   "total": 94707,
+   "views": 154,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-11-21",
+   "subs": 69,
+   "total": 94962,
+   "views": 255,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-11-22",
+   "subs": 69,
+   "total": 96814,
+   "views": 1852,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-11-23",
+   "subs": 70,
+   "total": 100366,
+   "views": 3552,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-11-24",
+   "subs": 72,
+   "total": 101458,
+   "views": 1092,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-11-25",
+   "subs": 72,
+   "total": 103629,
+   "views": 2171,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-11-26",
+   "subs": 77,
+   "total": 104399,
+   "views": 770,
+   "new_subs": 5
+  },
+  {
+   "date": "2026-11-27",
+   "subs": 76,
+   "total": 107615,
+   "views": 3216,
+   "new_subs": -1
+  },
+  {
+   "date": "2026-11-28",
+   "subs": 76,
+   "total": 110282,
+   "views": 2667,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-11-29",
+   "subs": 78,
+   "total": 112692,
+   "views": 2410,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-11-30",
+   "subs": 78,
+   "total": 114189,
+   "views": 1497,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-01",
+   "subs": 80,
+   "total": 117916,
+   "views": 3727,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-12-02",
+   "subs": 80,
+   "total": 119073,
+   "views": 1157,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-03",
+   "subs": 81,
+   "total": 122309,
+   "views": 3236,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-12-04",
+   "subs": 83,
+   "total": 124301,
+   "views": 1992,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-12-05",
+   "subs": 82,
+   "total": 125840,
+   "views": 1539,
+   "new_subs": -1
+  },
+  {
+   "date": "2026-12-06",
+   "subs": 86,
+   "total": 127121,
+   "views": 1281,
+   "new_subs": 4
+  },
+  {
+   "date": "2026-12-07",
+   "subs": 86,
+   "total": 129664,
+   "views": 2543,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "subs": 86,
+   "total": 130092,
+   "views": 428,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-09",
+   "subs": 87,
+   "total": 130443,
+   "views": 351,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-12-10",
+   "subs": 88,
+   "total": 132188,
+   "views": 1745,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-12-11",
+   "subs": 89,
+   "total": 133558,
+   "views": 1370,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-12-12",
+   "subs": 89,
+   "total": 136565,
+   "views": 3007,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-13",
+   "subs": 91,
+   "total": 140029,
+   "views": 3464,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-12-14",
+   "subs": 91,
+   "total": 142476,
+   "views": 2447,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-15",
+   "subs": 91,
+   "total": 143896,
+   "views": 1420,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "subs": 92,
+   "total": 147001,
+   "views": 3105,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-12-17",
+   "subs": 92,
+   "total": 148591,
+   "views": 1590,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-18",
+   "subs": 94,
+   "total": 150599,
+   "views": 2008,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-12-19",
+   "subs": 94,
+   "total": 153220,
+   "views": 2621,
+   "new_subs": 0
+  },
+  {
+   "date": "2026-12-20",
+   "subs": 95,
+   "total": 157958,
+   "views": 4738,
+   "new_subs": 1
+  },
+  {
+   "date": "2026-12-21",
+   "subs": 97,
+   "total": 159480,
+   "views": 1522,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-12-22",
+   "subs": 99,
+   "total": 161011,
+   "views": 1531,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-12-23",
+   "subs": 101,
+   "total": 163017,
+   "views": 2006,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-12-24",
+   "subs": 103,
+   "total": 165415,
+   "views": 2398,
+   "new_subs": 2
+  },
+  {
+   "date": "2026-12-25",
+   "subs": 106,
+   "total": 168011,
+   "views": 2596,
+   "new_subs": 3
+  }
  ],
  "delta_24h": {
   "yt_subs": 3,
