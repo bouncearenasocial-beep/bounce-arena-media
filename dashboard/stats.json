@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:05:02-08:00",
+ "updated": "2026-12-26T12:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168965,
@@ -9,8 +9,8 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 0,
-    "likes": 0,
+    "views": 16,
+    "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
     "url": "https://youtube.com/watch?v=x8AY2N6PwZQ"
@@ -149,7 +149,7 @@
     "videos": 11,
     "views": 11484,
     "likes": 86,
-    "watched": 50.1,
+    "watched": 50.3,
     "avg_views": 1044
    },
    {
@@ -157,7 +157,7 @@
     "videos": 17,
     "views": 16635,
     "likes": 166,
-    "watched": 74.3,
+    "watched": 74.2,
     "avg_views": 979
    },
    {
@@ -165,7 +165,7 @@
     "videos": 5,
     "views": 4882,
     "likes": 35,
-    "watched": 55.8,
+    "watched": 56.5,
     "avg_views": 976
    },
    {
@@ -203,9 +203,9 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 19860,
-    "likes": 146,
-    "watched": 50.1,
+    "views": 19876,
+    "likes": 147,
+    "watched": 49.7,
     "avg_views": 621
    },
    {
@@ -221,7 +221,7 @@
     "videos": 25,
     "views": 11227,
     "likes": 72,
-    "watched": 55.4,
+    "watched": 55.7,
     "avg_views": 449
    },
    {
@@ -366,10 +366,15 @@
     "date": "2026-12-23",
     "views": 1988,
     "subs": 1
+   },
+   {
+    "date": "2026-12-24",
+    "views": 2266,
+    "subs": 3
    }
   ],
-  "views_90d": 164508,
-  "last_48h": 3924
+  "views_90d": 166774,
+  "last_48h": 3940
  },
  "social": null,
  "social_age_h": null,
