@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:05:02-08:00",
+ "updated": "2026-12-25T22:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -9,8 +9,8 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 91,
-    "likes": 1,
+    "views": 207,
+    "likes": 2,
     "comments": 0,
     "url": "https://youtube.com/watch?v=A-FLXYYp8co"
    },
@@ -45,7 +45,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 902,
+    "views": 901,
     "likes": 7,
     "comments": 0,
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
@@ -54,8 +54,8 @@
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 891,
-    "likes": 5,
+    "views": 902,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
    },
@@ -133,14 +133,14 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4877,
+    "views": 4878,
     "likes": 35,
-    "avg_views": 975
+    "avg_views": 976
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24398,
+    "views": 24397,
     "likes": 257,
     "avg_views": 904
    },
@@ -154,9 +154,9 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9068,
-    "likes": 80,
-    "avg_views": 756
+    "views": 9184,
+    "likes": 81,
+    "avg_views": 765
    },
    {
     "game": "tournament",
@@ -168,8 +168,8 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19254,
-    "likes": 143,
+    "views": 19266,
+    "likes": 142,
     "avg_views": 621
    },
    {
@@ -333,7 +333,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3341
+  "last_48h": 3467
  },
  "social": null,
  "social_age_h": null,
@@ -463,8 +463,8 @@
   "The last daily run had 1 problem(s) (a render or upload failed). Check pipeline/daily.log or ask Claude."
  ],
  "delta_24h": {
-  "yt_subs": 3,
-  "yt_views": 3349,
+  "yt_subs": 2,
+  "yt_views": 2596,
   "tt_views": null,
   "ig_views": null
  }
