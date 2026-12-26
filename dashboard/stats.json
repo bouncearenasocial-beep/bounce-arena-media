@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:05:02-08:00",
+ "updated": "2026-12-25T18:05:01-08:00",
  "youtube": {
   "subs": 105,
   "views": 167163,
@@ -9,7 +9,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "url": "https://youtube.com/watch?v=_XmVGNBX4E0"
@@ -18,7 +18,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 307,
+    "views": 337,
     "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
@@ -27,7 +27,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 895,
+    "views": 1087,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=R5tD4GM9MN0"
@@ -45,7 +45,7 @@
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 889,
+    "views": 891,
     "likes": 3,
     "comments": 0,
     "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
@@ -130,18 +130,18 @@
     "avg_views": 1044
    },
    {
+    "game": "ring_battle",
+    "videos": 18,
+    "views": 17653,
+    "likes": 172,
+    "avg_views": 981
+   },
+   {
     "game": "squish_split",
     "videos": 5,
     "views": 4876,
     "likes": 35,
     "avg_views": 975
-   },
-   {
-    "game": "ring_battle",
-    "videos": 18,
-    "views": 17461,
-    "likes": 172,
-    "avg_views": 970
    },
    {
     "game": "algo_war",
@@ -174,9 +174,9 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19190,
+    "views": 19222,
     "likes": 142,
-    "avg_views": 619
+    "avg_views": 620
    },
    {
     "game": "paint_war",
@@ -188,7 +188,7 @@
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11225,
+    "views": 11227,
     "likes": 72,
     "avg_views": 449
    },
@@ -339,7 +339,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 4038
+  "last_48h": 4264
  },
  "social": null,
  "social_age_h": null,
