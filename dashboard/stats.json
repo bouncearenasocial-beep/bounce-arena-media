@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:05:02-08:00",
+ "updated": "2026-12-25T17:05:02-08:00",
  "youtube": {
   "subs": 105,
   "views": 167163,
@@ -18,8 +18,8 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 241,
-    "likes": 3,
+    "views": 307,
+    "likes": 4,
     "comments": 0,
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
    },
@@ -174,9 +174,9 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19124,
-    "likes": 141,
-    "avg_views": 617
+    "views": 19190,
+    "likes": 142,
+    "avg_views": 619
    },
    {
     "game": "paint_war",
@@ -339,7 +339,7 @@
     "subs": 1
    }
   ],
-  "last_48h": 3972
+  "last_48h": 4038
  },
  "social": null,
  "social_age_h": null,
