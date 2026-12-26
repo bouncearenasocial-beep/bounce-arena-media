@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:05:02-08:00",
+ "updated": "2026-12-26T08:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -29,8 +29,8 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 785,
-    "likes": 7,
+    "views": 806,
+    "likes": 6,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
     "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
@@ -49,7 +49,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 1106,
+    "views": 1109,
     "likes": 8,
     "comments": 0,
     "id": "VlCIk7ggIYw",
@@ -99,7 +99,7 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 889,
+    "views": 891,
     "likes": 14,
     "comments": 0,
     "id": "iMVmt7UKhMU",
@@ -128,6 +128,11 @@
   ],
   "upcoming": [
    {
+    "time": "2026-12-26T18:00:00Z",
+    "game": "turf_war",
+    "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!"
+   },
+   {
     "time": "2026-12-27T04:00:00Z",
     "game": "other",
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads"
@@ -137,7 +142,7 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11482,
+    "views": 11484,
     "likes": 86,
     "watched": 50.1,
     "avg_views": 1044
@@ -160,11 +165,11 @@
    },
    {
     "game": "algo_war",
-    "videos": 27,
-    "views": 24602,
-    "likes": 258,
-    "watched": 58.2,
-    "avg_views": 911
+    "videos": 26,
+    "views": 23425,
+    "likes": 248,
+    "watched": 56.9,
+    "avg_views": 901
    },
    {
     "game": "ring_escape",
@@ -193,10 +198,10 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19790,
-    "likes": 146,
+    "views": 19811,
+    "likes": 145,
     "watched": 50.1,
-    "avg_views": 638
+    "avg_views": 639
    },
    {
     "game": "paint_war",
@@ -359,14 +364,14 @@
    }
   ],
   "views_90d": 164526,
-  "last_48h": 4847
+  "last_48h": 4871
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-25 08:00:02",
-   "done": true,
+   "start": "2026-12-26 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -382,9 +387,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/26/2026 8:00:00 AM",
-   "last": "12/25/2026 8:00:02 AM",
-   "result": "0"
+   "next": "12/27/2026 8:00:00 AM",
+   "last": "12/26/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
