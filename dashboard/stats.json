@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:27:47-08:00",
+ "updated": "2026-12-26T00:05:01-08:00",
  "youtube": {
   "subs": 106,
   "views": 168011,
@@ -9,7 +9,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 279,
+    "views": 303,
     "likes": 3,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -29,7 +29,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 485,
+    "views": 493,
     "likes": 3,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -171,10 +171,10 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9256,
+    "views": 9280,
     "likes": 82,
     "watched": 54.5,
-    "avg_views": 771
+    "avg_views": 773
    },
    {
     "game": "tournament",
@@ -187,10 +187,10 @@
    {
     "game": "turf_war",
     "videos": 31,
-    "views": 19386,
+    "views": 19394,
     "likes": 142,
     "watched": 50.1,
-    "avg_views": 625
+    "avg_views": 626
    },
    {
     "game": "paint_war",
@@ -226,11 +226,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-28",
-    "views": 3260,
-    "subs": 0
-   },
    {
     "date": "2026-11-29",
     "views": 929,
@@ -358,7 +353,7 @@
    }
   ],
   "views_90d": 164526,
-  "last_48h": 3663
+  "last_48h": 3695
  },
  "social": null,
  "social_age_h": null,
@@ -386,7 +381,7 @@
    "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
-   "next": "12/26/2026 12:00:00 AM",
+   "next": "1/2/2027 12:00:00 AM",
    "last": "12/19/2026 1:00:00 AM",
    "result": "0"
   },
@@ -974,6 +969,13 @@
    "total": 168011,
    "views": 2596,
    "new_subs": 3
+  },
+  {
+   "date": "2026-12-26",
+   "subs": 106,
+   "total": 168011,
+   "views": 0,
+   "new_subs": 0
   }
  ],
  "delta_24h": {
