@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:05:01-08:00",
+ "updated": "2026-12-27T03:05:01-08:00",
  "youtube": {
   "subs": 107,
   "views": 170123,
@@ -19,8 +19,8 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 314,
-    "likes": 2,
+    "views": 367,
+    "likes": 3,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
     "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
@@ -29,7 +29,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 346,
+    "views": 347,
     "likes": 1,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -39,7 +39,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 116,
+    "views": 122,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -155,7 +155,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23802,
+    "views": 23803,
     "likes": 249,
     "watched": 56.9,
     "avg_views": 882
@@ -187,7 +187,7 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 20185,
+    "views": 20191,
     "likes": 148,
     "watched": 49.7,
     "avg_views": 631
@@ -195,10 +195,10 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 5864,
-    "likes": 35,
+    "views": 5917,
+    "likes": 36,
     "watched": 57.3,
-    "avg_views": 586
+    "avg_views": 592
    },
    {
     "game": "brain_teaser",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 2732
+  "last_48h": 2792
  },
  "social": null,
  "social_age_h": null,
