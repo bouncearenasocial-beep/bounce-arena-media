@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:05:02-08:00",
+ "updated": "2026-12-26T21:05:01-08:00",
  "youtube": {
   "subs": 107,
   "views": 170123,
@@ -19,8 +19,8 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 0,
-    "likes": 0,
+    "views": 175,
+    "likes": 1,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
     "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
@@ -29,7 +29,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 269,
+    "views": 272,
     "likes": 1,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -39,7 +39,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 69,
+    "views": 65,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -50,7 +50,7 @@
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
     "views": 870,
-    "likes": 5,
+    "likes": 6,
     "comments": 0,
     "id": "A-FLXYYp8co",
     "url": "https://youtube.com/watch?v=A-FLXYYp8co"
@@ -59,7 +59,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "id": "_XmVGNBX4E0",
@@ -69,7 +69,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 988,
+    "views": 1012,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -79,7 +79,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1098,
+    "views": 1099,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -139,7 +139,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16641,
+    "views": 16642,
     "likes": 166,
     "watched": 74.2,
     "avg_views": 979
@@ -155,7 +155,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23697,
+    "views": 23700,
     "likes": 249,
     "watched": 56.9,
     "avg_views": 878
@@ -172,7 +172,7 @@
     "game": "ball_battle",
     "videos": 13,
     "views": 10914,
-    "likes": 94,
+    "likes": 95,
     "watched": 54.2,
     "avg_views": 840
    },
@@ -187,23 +187,23 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 20061,
+    "views": 20081,
     "likes": 148,
     "watched": 49.7,
-    "avg_views": 627
+    "avg_views": 628
    },
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 5546,
-    "likes": 33,
+    "views": 5721,
+    "likes": 34,
     "watched": 57.3,
-    "avg_views": 555
+    "avg_views": 572
    },
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11227,
+    "views": 11228,
     "likes": 72,
     "watched": 55.7,
     "avg_views": 449
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 2198
+  "last_48h": 2397
  },
  "social": null,
  "social_age_h": null,
@@ -984,8 +984,8 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 3,
-  "yt_views": 2960,
+  "yt_subs": 1,
+  "yt_views": 2112,
   "tt_views": null,
   "ig_views": null
  }
