@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T05:05:02-08:00",
+ "updated": "2026-12-27T06:05:01-08:00",
  "youtube": {
-  "subs": 107,
+  "subs": 108,
   "views": 170123,
   "videos": 256,
   "recent": [
@@ -9,7 +9,7 @@
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-27T04:00:10Z",
-    "views": 0,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "id": "4TRNhV_97WY",
@@ -19,8 +19,8 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 543,
-    "likes": 6,
+    "views": 639,
+    "likes": 5,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
     "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
@@ -29,7 +29,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 362,
+    "views": 382,
     "likes": 1,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -39,7 +39,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 116,
+    "views": 136,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -79,7 +79,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1100,
+    "views": 1101,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -89,7 +89,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 1112,
+    "views": 1113,
     "likes": 8,
     "comments": 0,
     "id": "VlCIk7ggIYw",
@@ -109,7 +109,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1054,
+    "views": 1056,
     "likes": 7,
     "comments": 0,
     "id": "ZlScRjDZqNg",
@@ -126,15 +126,21 @@
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-27T20:00:00Z",
+    "game": "weekly_compilation",
+    "title": "Bounce Arena Weekly #11: 21 Battles, Races & Showdowns \ud83c\udfc6"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
-    "videos": 11,
-    "views": 11499,
-    "likes": 86,
-    "watched": 50.2,
-    "avg_views": 1045
+    "videos": 10,
+    "views": 10033,
+    "likes": 80,
+    "watched": 49.2,
+    "avg_views": 1003
    },
    {
     "game": "ring_battle",
@@ -147,26 +153,18 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4887,
+    "views": 4889,
     "likes": 35,
     "watched": 56.5,
-    "avg_views": 977
+    "avg_views": 978
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23818,
+    "views": 23839,
     "likes": 249,
     "watched": 56.9,
-    "avg_views": 882
-   },
-   {
-    "game": "ball_battle",
-    "videos": 13,
-    "views": 10980,
-    "likes": 95,
-    "watched": 54.2,
-    "avg_views": 845
+    "avg_views": 883
    },
    {
     "game": "ring_escape",
@@ -175,6 +173,14 @@
     "likes": 43,
     "watched": 46.0,
     "avg_views": 841
+   },
+   {
+    "game": "ball_battle",
+    "videos": 12,
+    "views": 9911,
+    "likes": 85,
+    "watched": 54.5,
+    "avg_views": 826
    },
    {
     "game": "tournament",
@@ -186,19 +192,19 @@
    },
    {
     "game": "turf_war",
-    "videos": 32,
-    "views": 20185,
-    "likes": 148,
-    "watched": 49.7,
-    "avg_views": 631
+    "videos": 31,
+    "views": 19282,
+    "likes": 137,
+    "watched": 50.1,
+    "avg_views": 622
    },
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6093,
-    "likes": 39,
+    "views": 6189,
+    "likes": 38,
     "watched": 57.3,
-    "avg_views": 609
+    "avg_views": 619
    },
    {
     "game": "brain_teaser",
@@ -353,7 +359,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 2977
+  "last_48h": 3119
  },
  "social": null,
  "social_age_h": null,
@@ -370,7 +376,7 @@
   },
   "compilation": {
    "start": "2026-12-27 05:00:06",
-   "done": false,
+   "done": true,
    "failures": 0
   }
  },
@@ -388,7 +394,7 @@
   "Bounce Arena Weekly Compilation": {
    "next": "1/3/2027 4:00:00 AM",
    "last": "12/27/2026 5:00:00 AM",
-   "result": "267009"
+   "result": "0"
   }
  },
  "verified": true,
@@ -979,14 +985,14 @@
   },
   {
    "date": "2026-12-27",
-   "subs": 107,
+   "subs": 108,
    "total": 170123,
    "views": 0,
-   "new_subs": 0
+   "new_subs": 1
   }
  ],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 2,
   "yt_views": 2112,
   "tt_views": null,
   "ig_views": null
