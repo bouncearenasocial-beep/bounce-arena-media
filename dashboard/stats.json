@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:05:01-08:00",
+ "updated": "2026-12-27T07:05:01-08:00",
  "youtube": {
   "subs": 108,
   "views": 170123,
@@ -19,7 +19,7 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 639,
+    "views": 732,
     "likes": 5,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
@@ -145,7 +145,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16651,
+    "views": 16648,
     "likes": 166,
     "watched": 74.2,
     "avg_views": 979
@@ -153,15 +153,15 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4889,
+    "views": 4886,
     "likes": 35,
     "watched": 56.5,
-    "avg_views": 978
+    "avg_views": 977
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23839,
+    "views": 23837,
     "likes": 249,
     "watched": 56.9,
     "avg_views": 883
@@ -177,7 +177,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9911,
+    "views": 9910,
     "likes": 85,
     "watched": 54.5,
     "avg_views": 826
@@ -191,25 +191,25 @@
     "avg_views": 685
    },
    {
+    "game": "paint_war",
+    "videos": 10,
+    "views": 6280,
+    "likes": 38,
+    "watched": 57.3,
+    "avg_views": 628
+   },
+   {
     "game": "turf_war",
     "videos": 31,
-    "views": 19282,
+    "views": 19273,
     "likes": 137,
     "watched": 50.1,
     "avg_views": 622
    },
    {
-    "game": "paint_war",
-    "videos": 10,
-    "views": 6189,
-    "likes": 38,
-    "watched": 57.3,
-    "avg_views": 619
-   },
-   {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11260,
+    "views": 11257,
     "likes": 72,
     "watched": 55.7,
     "avg_views": 450
@@ -217,7 +217,7 @@
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 1969,
+    "views": 1968,
     "likes": 20,
     "watched": 68.8,
     "avg_views": 394
@@ -359,7 +359,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 3119
+  "last_48h": 3212
  },
  "social": null,
  "social_age_h": null,
