@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-27T11:05:01-08:00",
+ "updated": "2026-12-27T12:05:01-08:00",
  "youtube": {
   "subs": 108,
   "views": 170544,
-  "videos": 257,
+  "videos": 258,
   "recent": [
+   {
+    "title": "Bounce Arena Weekly #11: 21 Battles, Races & Showdowns \ud83c\udfc6",
+    "game": "weekly_compilation",
+    "published": "2026-12-27T20:00:33Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "fdBJNRHlalw",
+    "url": "https://youtube.com/watch?v=fdBJNRHlalw"
+   },
    {
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 5,
+    "views": 51,
     "likes": 0,
     "comments": 0,
     "id": "KFPNWtEPlis",
@@ -29,7 +39,7 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 832,
+    "views": 841,
     "likes": 5,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
@@ -39,7 +49,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 575,
+    "views": 616,
     "likes": 2,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -49,7 +59,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 151,
+    "views": 163,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "fYGzGEa-hkU",
     "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
-   },
-   {
-    "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
-    "game": "squish_split",
-    "published": "2026-12-24T03:00:36Z",
-    "views": 1056,
-    "likes": 7,
-    "comments": 0,
-    "id": "ZlScRjDZqNg",
-    "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-27T20:00:00Z",
-    "game": "weekly_compilation",
-    "title": "Bounce Arena Weekly #11: 21 Battles, Races & Showdowns \ud83c\udfc6"
-   },
    {
     "time": "2026-12-27T22:00:00Z",
     "game": "brain_teaser",
@@ -157,7 +152,7 @@
     "videos": 17,
     "views": 16643,
     "likes": 166,
-    "watched": 74.2,
+    "watched": 73.8,
     "avg_views": 979
    },
    {
@@ -165,16 +160,16 @@
     "videos": 4,
     "views": 3892,
     "likes": 26,
-    "watched": 55.7,
+    "watched": 55.8,
     "avg_views": 973
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24024,
+    "views": 24065,
     "likes": 250,
-    "watched": 56.9,
-    "avg_views": 890
+    "watched": 56.8,
+    "avg_views": 891
    },
    {
     "game": "ring_escape",
@@ -189,7 +184,7 @@
     "videos": 12,
     "views": 9904,
     "likes": 85,
-    "watched": 54.5,
+    "watched": 53.9,
     "avg_views": 825
    },
    {
@@ -203,25 +198,25 @@
    {
     "game": "turf_war",
     "videos": 33,
-    "views": 20187,
+    "views": 20245,
     "likes": 148,
-    "watched": 49.7,
-    "avg_views": 612
+    "watched": 49.6,
+    "avg_views": 613
    },
    {
     "game": "paint_war",
     "videos": 11,
-    "views": 6512,
+    "views": 6521,
     "likes": 38,
     "watched": 57.1,
-    "avg_views": 592
+    "avg_views": 593
    },
    {
     "game": "brain_teaser",
     "videos": 25,
     "views": 11228,
     "likes": 72,
-    "watched": 55.7,
+    "watched": 55.6,
     "avg_views": 449
    },
    {
@@ -234,11 +229,11 @@
    },
    {
     "game": "weekly_compilation",
-    "videos": 8,
+    "videos": 9,
     "views": 40,
     "likes": 0,
     "watched": 6.2,
-    "avg_views": 5
+    "avg_views": 4
    }
   ],
   "daily": [
@@ -366,10 +361,15 @@
     "date": "2026-12-24",
     "views": 2266,
     "subs": 3
+   },
+   {
+    "date": "2026-12-25",
+    "views": 2522,
+    "subs": 4
    }
   ],
-  "views_90d": 166724,
-  "last_48h": 2499
+  "views_90d": 169246,
+  "last_48h": 2607
  },
  "social": null,
  "social_age_h": null,
