@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:05:01-08:00",
+ "updated": "2026-12-27T09:05:01-08:00",
  "youtube": {
   "subs": 108,
   "views": 170544,
@@ -29,8 +29,8 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 382,
-    "likes": 1,
+    "views": 464,
+    "likes": 2,
     "comments": 0,
     "id": "vS9t8rNBgvU",
     "url": "https://youtube.com/watch?v=vS9t8rNBgvU"
@@ -49,7 +49,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 930,
+    "views": 927,
     "likes": 6,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -141,6 +141,11 @@
     "time": "2026-12-27T22:00:00Z",
     "game": "brain_teaser",
     "title": "Find the Different Color \ud83d\udc40 3 Levels"
+   },
+   {
+    "time": "2026-12-28T03:00:00Z",
+    "game": "maze_race",
+    "title": "Who Escapes the Lava Maze First? \ud83d\udd25"
    }
   ],
   "by_game": [
@@ -154,11 +159,11 @@
    },
    {
     "game": "ring_battle",
-    "videos": 16,
-    "views": 15621,
-    "likes": 152,
-    "watched": 74.3,
-    "avg_views": 976
+    "videos": 17,
+    "views": 16646,
+    "likes": 166,
+    "watched": 74.2,
+    "avg_views": 979
    },
    {
     "game": "squish_split",
@@ -170,16 +175,16 @@
    },
    {
     "game": "algo_war",
-    "videos": 28,
-    "views": 24846,
-    "likes": 261,
+    "videos": 27,
+    "views": 23916,
+    "likes": 250,
     "watched": 56.9,
-    "avg_views": 887
+    "avg_views": 886
    },
    {
     "game": "ring_escape",
     "videos": 5,
-    "views": 4205,
+    "views": 4204,
     "likes": 43,
     "watched": 46.0,
     "avg_views": 841
@@ -187,39 +192,39 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9910,
+    "views": 9906,
     "likes": 85,
     "watched": 54.5,
     "avg_views": 826
    },
    {
     "game": "tournament",
-    "videos": 28,
-    "views": 19684,
-    "likes": 199,
-    "watched": 48.8,
-    "avg_views": 703
-   },
-   {
-    "game": "paint_war",
-    "videos": 10,
-    "views": 6380,
-    "likes": 38,
-    "watched": 57.3,
-    "avg_views": 638
+    "videos": 27,
+    "views": 18735,
+    "likes": 192,
+    "watched": 48.4,
+    "avg_views": 694
    },
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 20197,
+    "views": 20184,
     "likes": 148,
     "watched": 49.7,
     "avg_views": 631
    },
    {
+    "game": "paint_war",
+    "videos": 11,
+    "views": 6514,
+    "likes": 38,
+    "watched": 57.1,
+    "avg_views": 592
+   },
+   {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11257,
+    "views": 11246,
     "likes": 72,
     "watched": 55.7,
     "avg_views": 450
@@ -369,14 +374,14 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 3315
+  "last_48h": 3394
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-27 08:00:02",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -394,7 +399,7 @@
   "Bounce Arena Daily": {
    "next": "12/28/2026 8:00:00 AM",
    "last": "12/27/2026 8:00:02 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
@@ -1003,7 +1008,7 @@
  ],
  "delta_24h": {
   "yt_subs": 2,
-  "yt_views": 2533,
+  "yt_views": 1579,
   "tt_views": null,
   "ig_views": null
  }
