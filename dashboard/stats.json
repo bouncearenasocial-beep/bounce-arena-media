@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-26T18:05:02-08:00",
+ "updated": "2026-12-26T19:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168965,
-  "videos": 254,
+  "videos": 255,
   "recent": [
+   {
+    "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
+    "game": "paint_war",
+    "published": "2026-12-27T03:00:32Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "aPJbNZ5YT9k",
+    "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
+   },
    {
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 214,
+    "views": 265,
     "likes": 0,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -19,7 +29,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 51,
+    "views": 69,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -29,7 +39,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 869,
+    "views": 870,
     "likes": 5,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -39,7 +49,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "id": "_XmVGNBX4E0",
@@ -49,7 +59,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 968,
+    "views": 988,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -59,7 +69,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1096,
+    "views": 1098,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -69,7 +79,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 1108,
+    "views": 1111,
     "likes": 8,
     "comments": 0,
     "id": "VlCIk7ggIYw",
@@ -89,7 +99,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1051,
+    "views": 1052,
     "likes": 7,
     "comments": 0,
     "id": "ZlScRjDZqNg",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "D1RpNneTxQE",
     "url": "https://youtube.com/watch?v=D1RpNneTxQE"
-   },
-   {
-    "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
-    "game": "glass_break",
-    "published": "2026-12-23T03:00:23Z",
-    "views": 889,
-    "likes": 14,
-    "comments": 0,
-    "id": "iMVmt7UKhMU",
-    "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-27T03:00:00Z",
-    "game": "paint_war",
-    "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8"
-   },
    {
     "time": "2026-12-27T04:00:00Z",
     "game": "other",
@@ -150,7 +145,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16639,
+    "views": 16641,
     "likes": 166,
     "watched": 74.2,
     "avg_views": 979
@@ -158,7 +153,7 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4879,
+    "views": 4880,
     "likes": 35,
     "watched": 56.5,
     "avg_views": 976
@@ -166,10 +161,10 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23638,
+    "views": 23693,
     "likes": 248,
     "watched": 56.9,
-    "avg_views": 875
+    "avg_views": 878
    },
    {
     "game": "ring_escape",
@@ -182,10 +177,10 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 10913,
+    "views": 10914,
     "likes": 94,
     "watched": 54.2,
-    "avg_views": 839
+    "avg_views": 840
    },
    {
     "game": "tournament",
@@ -198,23 +193,23 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 20022,
+    "views": 20061,
     "likes": 148,
     "watched": 49.7,
-    "avg_views": 626
+    "avg_views": 627
    },
    {
     "game": "paint_war",
-    "videos": 9,
+    "videos": 10,
     "views": 5546,
     "likes": 33,
     "watched": 57.3,
-    "avg_views": 616
+    "avg_views": 555
    },
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11226,
+    "views": 11227,
     "likes": 72,
     "watched": 55.7,
     "avg_views": 449
@@ -369,7 +364,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 3199
+  "last_48h": 2194
  },
  "social": null,
  "social_age_h": null,
