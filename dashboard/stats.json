@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-26T19:05:02-08:00",
+ "updated": "2026-12-26T20:05:02-08:00",
  "youtube": {
-  "subs": 106,
-  "views": 168965,
-  "videos": 255,
+  "subs": 107,
+  "views": 170123,
+  "videos": 256,
   "recent": [
+   {
+    "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
+    "game": "other",
+    "published": "2026-12-27T04:00:10Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "4TRNhV_97WY",
+    "url": "https://youtube.com/watch?v=4TRNhV_97WY"
+   },
    {
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
@@ -19,8 +29,8 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 265,
-    "likes": 0,
+    "views": 269,
+    "likes": 1,
     "comments": 0,
     "id": "vS9t8rNBgvU",
     "url": "https://youtube.com/watch?v=vS9t8rNBgvU"
@@ -114,25 +124,9 @@
     "comments": 0,
     "id": "N4RvgKJAxBU",
     "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
-   },
-   {
-    "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
-    "game": "turf_war",
-    "published": "2026-12-23T18:00:28Z",
-    "views": 147,
-    "likes": 0,
-    "comments": 0,
-    "id": "D1RpNneTxQE",
-    "url": "https://youtube.com/watch?v=D1RpNneTxQE"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-27T04:00:00Z",
-    "game": "other",
-    "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
@@ -161,8 +155,8 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23693,
-    "likes": 248,
+    "views": 23697,
+    "likes": 249,
     "watched": 56.9,
     "avg_views": 878
    },
@@ -364,7 +358,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 2194
+  "last_48h": 2198
  },
  "social": null,
  "social_age_h": null,
@@ -983,15 +977,15 @@
   },
   {
    "date": "2026-12-26",
-   "subs": 106,
-   "total": 168965,
-   "views": 954,
-   "new_subs": 0
+   "subs": 107,
+   "total": 170123,
+   "views": 2112,
+   "new_subs": 1
   }
  ],
  "delta_24h": {
-  "yt_subs": 2,
-  "yt_views": 1802,
+  "yt_subs": 3,
+  "yt_views": 2960,
   "tt_views": null,
   "ig_views": null
  }
