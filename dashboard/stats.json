@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:05:01-08:00",
+ "updated": "2026-12-26T22:05:01-08:00",
  "youtube": {
   "subs": 107,
   "views": 170123,
@@ -19,8 +19,8 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 175,
-    "likes": 1,
+    "views": 251,
+    "likes": 2,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
     "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
@@ -29,7 +29,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 272,
+    "views": 269,
     "likes": 1,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -39,7 +39,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 65,
+    "views": 98,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -59,7 +59,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "id": "_XmVGNBX4E0",
@@ -69,7 +69,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 1012,
+    "views": 1021,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -79,7 +79,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1099,
+    "views": 1098,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -99,7 +99,7 @@
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 1003,
+    "views": 1004,
     "likes": 4,
     "comments": 0,
     "id": "fYGzGEa-hkU",
@@ -119,7 +119,7 @@
     "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
     "game": "brain_teaser",
     "published": "2026-12-23T22:00:33Z",
-    "views": 307,
+    "views": 308,
     "likes": 0,
     "comments": 0,
     "id": "N4RvgKJAxBU",
@@ -131,15 +131,15 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11482,
+    "views": 11490,
     "likes": 86,
     "watched": 50.2,
-    "avg_views": 1044
+    "avg_views": 1045
    },
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16642,
+    "views": 16644,
     "likes": 166,
     "watched": 74.2,
     "avg_views": 979
@@ -155,7 +155,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23700,
+    "views": 23705,
     "likes": 249,
     "watched": 56.9,
     "avg_views": 878
@@ -163,7 +163,7 @@
    {
     "game": "ring_escape",
     "videos": 5,
-    "views": 4203,
+    "views": 4204,
     "likes": 43,
     "watched": 46.0,
     "avg_views": 841
@@ -171,7 +171,7 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 10914,
+    "views": 10916,
     "likes": 95,
     "watched": 54.2,
     "avg_views": 840
@@ -187,23 +187,23 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 20081,
+    "views": 20136,
     "likes": 148,
     "watched": 49.7,
-    "avg_views": 628
+    "avg_views": 629
    },
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 5721,
-    "likes": 34,
+    "views": 5798,
+    "likes": 35,
     "watched": 57.3,
-    "avg_views": 572
+    "avg_views": 580
    },
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11228,
+    "views": 11232,
     "likes": 72,
     "watched": 55.7,
     "avg_views": 449
@@ -211,7 +211,7 @@
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 1966,
+    "views": 1967,
     "likes": 20,
     "watched": 68.8,
     "avg_views": 393
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 2397
+  "last_48h": 2511
  },
  "social": null,
  "social_age_h": null,
