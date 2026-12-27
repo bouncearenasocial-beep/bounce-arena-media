@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-26T13:05:02-08:00",
+ "updated": "2026-12-26T16:05:03-08:00",
  "youtube": {
   "subs": 106,
   "views": 168965,
-  "videos": 253,
+  "videos": 254,
   "recent": [
+   {
+    "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
+    "game": "algo_war",
+    "published": "2026-12-26T22:00:16Z",
+    "views": 130,
+    "likes": 0,
+    "comments": 0,
+    "id": "vS9t8rNBgvU",
+    "url": "https://youtube.com/watch?v=vS9t8rNBgvU"
+   },
    {
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 38,
+    "views": 51,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -19,7 +29,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 867,
+    "views": 869,
     "likes": 5,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -39,7 +49,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 855,
+    "views": 887,
     "likes": 7,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -79,7 +89,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1054,
+    "views": 1051,
     "likes": 7,
     "comments": 0,
     "id": "ZlScRjDZqNg",
@@ -99,7 +109,7 @@
     "title": "BOMBER vs DOUBLESHOT vs SHURIKEN vs CANNON \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-23T18:00:28Z",
-    "views": 148,
+    "views": 147,
     "likes": 0,
     "comments": 0,
     "id": "D1RpNneTxQE",
@@ -109,29 +119,14 @@
     "title": "Can the Balls Break 1,171 HP of Glass? \ud83d\udca5",
     "game": "glass_break",
     "published": "2026-12-23T03:00:23Z",
-    "views": 892,
+    "views": 889,
     "likes": 14,
     "comments": 0,
     "id": "iMVmt7UKhMU",
     "url": "https://youtube.com/watch?v=iMVmt7UKhMU"
-   },
-   {
-    "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
-    "game": "algo_war",
-    "published": "2026-12-22T22:00:31Z",
-    "views": 189,
-    "likes": 0,
-    "comments": 0,
-    "id": "A8tzrw9Ou2Q",
-    "url": "https://youtube.com/watch?v=A8tzrw9Ou2Q"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-26T22:00:00Z",
-    "game": "algo_war",
-    "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?"
-   },
    {
     "time": "2026-12-27T03:00:00Z",
     "game": "paint_war",
@@ -147,9 +142,9 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11485,
+    "views": 11482,
     "likes": 86,
-    "watched": 50.3,
+    "watched": 50.2,
     "avg_views": 1044
    },
    {
@@ -163,18 +158,18 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4882,
+    "views": 4879,
     "likes": 35,
     "watched": 56.5,
     "avg_views": 976
    },
    {
     "game": "algo_war",
-    "videos": 26,
-    "views": 23424,
+    "videos": 27,
+    "views": 23554,
     "likes": 248,
     "watched": 56.9,
-    "avg_views": 901
+    "avg_views": 872
    },
    {
     "game": "ring_escape",
@@ -187,7 +182,7 @@
    {
     "game": "ball_battle",
     "videos": 13,
-    "views": 10911,
+    "views": 10913,
     "likes": 94,
     "watched": 54.2,
     "avg_views": 839
@@ -203,10 +198,10 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 19897,
+    "views": 19941,
     "likes": 147,
     "watched": 49.7,
-    "avg_views": 622
+    "avg_views": 623
    },
    {
     "game": "paint_war",
@@ -374,7 +369,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 3965
+  "last_48h": 3034
  },
  "social": null,
  "social_age_h": null,
