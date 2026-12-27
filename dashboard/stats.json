@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:05:01-08:00",
+ "updated": "2026-12-27T02:05:01-08:00",
  "youtube": {
   "subs": 107,
   "views": 170123,
@@ -19,7 +19,7 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 263,
+    "views": 314,
     "likes": 2,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
@@ -39,7 +39,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 98,
+    "views": 116,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -109,7 +109,7 @@
     "title": "Can They Escape Before Time Runs Out? \u23f1\ufe0f",
     "game": "squish_split",
     "published": "2026-12-24T03:00:36Z",
-    "views": 1052,
+    "views": 1054,
     "likes": 7,
     "comments": 0,
     "id": "ZlScRjDZqNg",
@@ -131,7 +131,7 @@
    {
     "game": "glass_break",
     "videos": 11,
-    "views": 11493,
+    "views": 11499,
     "likes": 86,
     "watched": 50.2,
     "avg_views": 1045
@@ -147,7 +147,7 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4885,
+    "views": 4887,
     "likes": 35,
     "watched": 56.5,
     "avg_views": 977
@@ -155,10 +155,10 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23800,
+    "views": 23802,
     "likes": 249,
     "watched": 56.9,
-    "avg_views": 881
+    "avg_views": 882
    },
    {
     "game": "ball_battle",
@@ -187,23 +187,23 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 20164,
+    "views": 20185,
     "likes": 148,
     "watched": 49.7,
-    "avg_views": 630
+    "avg_views": 631
    },
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 5812,
+    "views": 5864,
     "likes": 35,
     "watched": 57.3,
-    "avg_views": 581
+    "avg_views": 586
    },
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11258,
+    "views": 11260,
     "likes": 72,
     "watched": 55.7,
     "avg_views": 450
@@ -211,7 +211,7 @@
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 1968,
+    "views": 1969,
     "likes": 20,
     "watched": 68.8,
     "avg_views": 394
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 2663
+  "last_48h": 2732
  },
  "social": null,
  "social_age_h": null,
