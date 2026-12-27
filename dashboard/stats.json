@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T07:05:01-08:00",
+ "updated": "2026-12-27T08:05:01-08:00",
  "youtube": {
   "subs": 108,
-  "views": 170123,
+  "views": 170544,
   "videos": 256,
   "recent": [
    {
@@ -19,7 +19,7 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 732,
+    "views": 832,
     "likes": 5,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
@@ -69,7 +69,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 1023,
+    "views": 1026,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -128,9 +128,19 @@
   ],
   "upcoming": [
    {
+    "time": "2026-12-27T18:00:00Z",
+    "game": "turf_war",
+    "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8"
+   },
+   {
     "time": "2026-12-27T20:00:00Z",
     "game": "weekly_compilation",
     "title": "Bounce Arena Weekly #11: 21 Battles, Races & Showdowns \ud83c\udfc6"
+   },
+   {
+    "time": "2026-12-27T22:00:00Z",
+    "game": "brain_teaser",
+    "title": "Find the Different Color \ud83d\udc40 3 Levels"
    }
   ],
   "by_game": [
@@ -144,27 +154,27 @@
    },
    {
     "game": "ring_battle",
-    "videos": 17,
-    "views": 16648,
-    "likes": 166,
-    "watched": 74.2,
-    "avg_views": 979
+    "videos": 16,
+    "views": 15621,
+    "likes": 152,
+    "watched": 74.3,
+    "avg_views": 976
    },
    {
     "game": "squish_split",
-    "videos": 5,
-    "views": 4886,
-    "likes": 35,
-    "watched": 56.5,
-    "avg_views": 977
+    "videos": 4,
+    "views": 3892,
+    "likes": 26,
+    "watched": 55.7,
+    "avg_views": 973
    },
    {
     "game": "algo_war",
-    "videos": 27,
-    "views": 23837,
-    "likes": 249,
+    "videos": 28,
+    "views": 24846,
+    "likes": 261,
     "watched": 56.9,
-    "avg_views": 883
+    "avg_views": 887
    },
    {
     "game": "ring_escape",
@@ -184,27 +194,27 @@
    },
    {
     "game": "tournament",
-    "videos": 29,
-    "views": 19866,
-    "likes": 200,
+    "videos": 28,
+    "views": 19684,
+    "likes": 199,
     "watched": 48.8,
-    "avg_views": 685
+    "avg_views": 703
    },
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6280,
+    "views": 6380,
     "likes": 38,
     "watched": 57.3,
-    "avg_views": 628
+    "avg_views": 638
    },
    {
     "game": "turf_war",
-    "videos": 31,
-    "views": 19273,
-    "likes": 137,
-    "watched": 50.1,
-    "avg_views": 622
+    "videos": 32,
+    "views": 20197,
+    "likes": 148,
+    "watched": 49.7,
+    "avg_views": 631
    },
    {
     "game": "brain_teaser",
@@ -359,14 +369,14 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 3212
+  "last_48h": 3315
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-26 08:00:01",
-   "done": true,
+   "start": "2026-12-27 08:00:02",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -382,9 +392,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/27/2026 8:00:00 AM",
-   "last": "12/26/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/28/2026 8:00:00 AM",
+   "last": "12/27/2026 8:00:02 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
@@ -986,14 +996,14 @@
   {
    "date": "2026-12-27",
    "subs": 108,
-   "total": 170123,
-   "views": 0,
+   "total": 170544,
+   "views": 421,
    "new_subs": 1
   }
  ],
  "delta_24h": {
   "yt_subs": 2,
-  "yt_views": 2112,
+  "yt_views": 2533,
   "tt_views": null,
   "ig_views": null
  }
