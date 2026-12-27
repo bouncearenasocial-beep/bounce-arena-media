@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:05:01-08:00",
+ "updated": "2026-12-27T01:05:01-08:00",
  "youtube": {
   "subs": 107,
   "views": 170123,
@@ -49,7 +49,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 870,
+    "views": 930,
     "likes": 6,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -69,7 +69,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 1021,
+    "views": 1023,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -161,20 +161,20 @@
     "avg_views": 881
    },
    {
+    "game": "ball_battle",
+    "videos": 13,
+    "views": 10980,
+    "likes": 95,
+    "watched": 54.2,
+    "avg_views": 845
+   },
+   {
     "game": "ring_escape",
     "videos": 5,
     "views": 4205,
     "likes": 43,
     "watched": 46.0,
     "avg_views": 841
-   },
-   {
-    "game": "ball_battle",
-    "videos": 13,
-    "views": 10920,
-    "likes": 95,
-    "watched": 54.2,
-    "avg_views": 840
    },
    {
     "game": "tournament",
@@ -187,7 +187,7 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 20162,
+    "views": 20164,
     "likes": 148,
     "watched": 49.7,
     "avg_views": 630
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 2601
+  "last_48h": 2663
  },
  "social": null,
  "social_age_h": null,
