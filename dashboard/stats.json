@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:05:01-08:00",
+ "updated": "2026-12-26T23:05:01-08:00",
  "youtube": {
   "subs": 107,
   "views": 170123,
@@ -20,7 +20,7 @@
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
     "views": 251,
-    "likes": 2,
+    "likes": 1,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
     "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
@@ -29,7 +29,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 269,
+    "views": 346,
     "likes": 1,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -59,7 +59,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "id": "_XmVGNBX4E0",
@@ -79,7 +79,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1098,
+    "views": 1100,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -89,7 +89,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
     "game": "algo_war",
     "published": "2026-12-24T22:00:02Z",
-    "views": 1111,
+    "views": 1112,
     "likes": 8,
     "comments": 0,
     "id": "VlCIk7ggIYw",
@@ -139,7 +139,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16644,
+    "views": 16647,
     "likes": 166,
     "watched": 74.2,
     "avg_views": 979
@@ -155,10 +155,10 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23705,
+    "views": 23786,
     "likes": 249,
     "watched": 56.9,
-    "avg_views": 878
+    "avg_views": 881
    },
    {
     "game": "ring_escape",
@@ -179,7 +179,7 @@
    {
     "game": "tournament",
     "videos": 29,
-    "views": 19865,
+    "views": 19866,
     "likes": 200,
     "watched": 48.8,
     "avg_views": 685
@@ -187,7 +187,7 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 20136,
+    "views": 20139,
     "likes": 148,
     "watched": 49.7,
     "avg_views": 629
@@ -196,17 +196,17 @@
     "game": "paint_war",
     "videos": 10,
     "views": 5798,
-    "likes": 35,
+    "likes": 34,
     "watched": 57.3,
     "avg_views": 580
    },
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11232,
+    "views": 11244,
     "likes": 72,
     "watched": 55.7,
-    "avg_views": 449
+    "avg_views": 450
    },
    {
     "game": "maze_race",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 2511
+  "last_48h": 2589
  },
  "social": null,
  "social_age_h": null,
