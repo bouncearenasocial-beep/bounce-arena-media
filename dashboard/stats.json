@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-27T13:05:02-08:00",
+ "updated": "2026-12-27T14:05:02-08:00",
  "youtube": {
   "subs": 108,
   "views": 170544,
-  "videos": 258,
+  "videos": 259,
   "recent": [
+   {
+    "title": "Find the Different Color \ud83d\udc40 3 Levels",
+    "game": "brain_teaser",
+    "published": "2026-12-27T22:00:14Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "hJK7GOg_YnE",
+    "url": "https://youtube.com/watch?v=hJK7GOg_YnE"
+   },
    {
     "title": "Bounce Arena Weekly #11: 21 Battles, Races & Showdowns \ud83c\udfc6",
     "game": "weekly_compilation",
@@ -19,7 +29,7 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 91,
+    "views": 116,
     "likes": 1,
     "comments": 0,
     "id": "KFPNWtEPlis",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "VlCIk7ggIYw",
     "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
-   },
-   {
-    "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
-    "game": "turf_war",
-    "published": "2026-12-24T18:00:23Z",
-    "views": 1003,
-    "likes": 4,
-    "comments": 0,
-    "id": "fYGzGEa-hkU",
-    "url": "https://youtube.com/watch?v=fYGzGEa-hkU"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-27T22:00:00Z",
-    "game": "brain_teaser",
-    "title": "Find the Different Color \ud83d\udc40 3 Levels"
-   },
    {
     "time": "2026-12-28T03:00:00Z",
     "game": "maze_race",
@@ -198,7 +193,7 @@
    {
     "game": "turf_war",
     "videos": 33,
-    "views": 20285,
+    "views": 20310,
     "likes": 149,
     "watched": 49.6,
     "avg_views": 615
@@ -213,11 +208,11 @@
    },
    {
     "game": "brain_teaser",
-    "videos": 25,
+    "videos": 26,
     "views": 11228,
     "likes": 72,
     "watched": 55.6,
-    "avg_views": 449
+    "avg_views": 432
    },
    {
     "game": "maze_race",
@@ -369,7 +364,7 @@
    }
   ],
   "views_90d": 169246,
-  "last_48h": 2648
+  "last_48h": 2671
  },
  "social": null,
  "social_age_h": null,
