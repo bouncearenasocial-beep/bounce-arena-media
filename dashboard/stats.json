@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-27T09:05:01-08:00",
+ "updated": "2026-12-27T10:05:02-08:00",
  "youtube": {
   "subs": 108,
   "views": 170544,
-  "videos": 256,
+  "videos": 257,
   "recent": [
+   {
+    "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
+    "game": "turf_war",
+    "published": "2026-12-27T18:00:23Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "KFPNWtEPlis",
+    "url": "https://youtube.com/watch?v=KFPNWtEPlis"
+   },
    {
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-27T04:00:10Z",
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "id": "4TRNhV_97WY",
@@ -29,7 +39,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 464,
+    "views": 520,
     "likes": 2,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -39,7 +49,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 136,
+    "views": 151,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -79,7 +89,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1101,
+    "views": 1100,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "ZlScRjDZqNg",
     "url": "https://youtube.com/watch?v=ZlScRjDZqNg"
-   },
-   {
-    "title": "Find Red, Green, Blue, Yellow \ud83d\udc40 It's in There Once",
-    "game": "brain_teaser",
-    "published": "2026-12-23T22:00:33Z",
-    "views": 308,
-    "likes": 0,
-    "comments": 0,
-    "id": "N4RvgKJAxBU",
-    "url": "https://youtube.com/watch?v=N4RvgKJAxBU"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-27T18:00:00Z",
-    "game": "turf_war",
-    "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8"
-   },
    {
     "time": "2026-12-27T20:00:00Z",
     "game": "weekly_compilation",
@@ -160,7 +155,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16646,
+    "views": 16645,
     "likes": 166,
     "watched": 74.2,
     "avg_views": 979
@@ -176,15 +171,15 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23916,
+    "views": 23973,
     "likes": 250,
     "watched": 56.9,
-    "avg_views": 886
+    "avg_views": 888
    },
    {
     "game": "ring_escape",
     "videos": 5,
-    "views": 4204,
+    "views": 4205,
     "likes": 43,
     "watched": 46.0,
     "avg_views": 841
@@ -192,7 +187,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9906,
+    "views": 9907,
     "likes": 85,
     "watched": 54.5,
     "avg_views": 826
@@ -200,18 +195,18 @@
    {
     "game": "tournament",
     "videos": 27,
-    "views": 18735,
+    "views": 18734,
     "likes": 192,
     "watched": 48.4,
     "avg_views": 694
    },
    {
     "game": "turf_war",
-    "videos": 32,
-    "views": 20184,
+    "videos": 33,
+    "views": 20210,
     "likes": 148,
     "watched": 49.7,
-    "avg_views": 631
+    "avg_views": 612
    },
    {
     "game": "paint_war",
@@ -224,7 +219,7 @@
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11246,
+    "views": 11255,
     "likes": 72,
     "watched": 55.7,
     "avg_views": 450
@@ -374,7 +369,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 3394
+  "last_48h": 2440
  },
  "social": null,
  "social_age_h": null,
