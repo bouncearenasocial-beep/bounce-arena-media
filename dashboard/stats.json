@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:05:02-08:00",
+ "updated": "2026-12-27T11:05:01-08:00",
  "youtube": {
   "subs": 108,
   "views": 170544,
@@ -9,7 +9,7 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "id": "KFPNWtEPlis",
@@ -39,7 +39,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 520,
+    "views": 575,
     "likes": 2,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -69,7 +69,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "id": "_XmVGNBX4E0",
@@ -109,7 +109,7 @@
     "title": "BOMBER vs BOOMERANG \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-24T18:00:23Z",
-    "views": 1004,
+    "views": 1003,
     "likes": 4,
     "comments": 0,
     "id": "fYGzGEa-hkU",
@@ -147,7 +147,7 @@
    {
     "game": "glass_break",
     "videos": 10,
-    "views": 10033,
+    "views": 10028,
     "likes": 80,
     "watched": 49.2,
     "avg_views": 1003
@@ -155,7 +155,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16645,
+    "views": 16643,
     "likes": 166,
     "watched": 74.2,
     "avg_views": 979
@@ -171,15 +171,15 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23973,
+    "views": 24024,
     "likes": 250,
     "watched": 56.9,
-    "avg_views": 888
+    "avg_views": 890
    },
    {
     "game": "ring_escape",
     "videos": 5,
-    "views": 4205,
+    "views": 4204,
     "likes": 43,
     "watched": 46.0,
     "avg_views": 841
@@ -187,10 +187,10 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9907,
+    "views": 9904,
     "likes": 85,
     "watched": 54.5,
-    "avg_views": 826
+    "avg_views": 825
    },
    {
     "game": "tournament",
@@ -203,7 +203,7 @@
    {
     "game": "turf_war",
     "videos": 33,
-    "views": 20210,
+    "views": 20187,
     "likes": 148,
     "watched": 49.7,
     "avg_views": 612
@@ -211,7 +211,7 @@
    {
     "game": "paint_war",
     "videos": 11,
-    "views": 6514,
+    "views": 6512,
     "likes": 38,
     "watched": 57.1,
     "avg_views": 592
@@ -219,18 +219,18 @@
    {
     "game": "brain_teaser",
     "videos": 25,
-    "views": 11255,
+    "views": 11228,
     "likes": 72,
     "watched": 55.7,
-    "avg_views": 450
+    "avg_views": 449
    },
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 1968,
+    "views": 1966,
     "likes": 20,
     "watched": 68.8,
-    "avg_views": 394
+    "avg_views": 393
    },
    {
     "game": "weekly_compilation",
@@ -359,7 +359,7 @@
    },
    {
     "date": "2026-12-23",
-    "views": 1988,
+    "views": 1938,
     "subs": 1
    },
    {
@@ -368,8 +368,8 @@
     "subs": 3
    }
   ],
-  "views_90d": 166774,
-  "last_48h": 2440
+  "views_90d": 166724,
+  "last_48h": 2499
  },
  "social": null,
  "social_age_h": null,
