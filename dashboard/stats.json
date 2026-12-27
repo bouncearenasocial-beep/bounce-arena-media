@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:05:02-08:00",
+ "updated": "2026-12-26T18:05:02-08:00",
  "youtube": {
   "subs": 106,
   "views": 168965,
@@ -9,7 +9,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 186,
+    "views": 214,
     "likes": 0,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -49,7 +49,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 887,
+    "views": 968,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -166,10 +166,10 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 23610,
+    "views": 23638,
     "likes": 248,
     "watched": 56.9,
-    "avg_views": 874
+    "avg_views": 875
    },
    {
     "game": "ring_escape",
@@ -198,10 +198,10 @@
    {
     "game": "turf_war",
     "videos": 32,
-    "views": 19941,
+    "views": 20022,
     "likes": 148,
     "watched": 49.7,
-    "avg_views": 623
+    "avg_views": 626
    },
    {
     "game": "paint_war",
@@ -369,7 +369,7 @@
    }
   ],
   "views_90d": 166774,
-  "last_48h": 3090
+  "last_48h": 3199
  },
  "social": null,
  "social_age_h": null,
@@ -995,7 +995,7 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 2,
   "yt_views": 1802,
   "tt_views": null,
   "ig_views": null
