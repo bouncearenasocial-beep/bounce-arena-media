@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T22:05:42-08:00",
+ "updated": "2026-12-28T08:05:01-08:00",
  "youtube": {
-  "subs": 108,
+  "subs": 110,
   "views": 172114,
   "videos": 260,
   "recent": [
@@ -9,7 +9,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 808,
+    "views": 1071,
     "likes": 4,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -19,8 +19,8 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 329,
-    "likes": 1,
+    "views": 809,
+    "likes": 4,
     "comments": 0,
     "id": "hJK7GOg_YnE",
     "url": "https://youtube.com/watch?v=hJK7GOg_YnE"
@@ -39,8 +39,8 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 182,
-    "likes": 3,
+    "views": 535,
+    "likes": 7,
     "comments": 0,
     "id": "KFPNWtEPlis",
     "url": "https://youtube.com/watch?v=KFPNWtEPlis"
@@ -49,7 +49,7 @@
     "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
     "game": "other",
     "published": "2026-12-27T04:00:10Z",
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "id": "4TRNhV_97WY",
@@ -59,7 +59,7 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 842,
+    "views": 926,
     "likes": 5,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
@@ -69,8 +69,8 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 634,
-    "likes": 3,
+    "views": 733,
+    "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
     "url": "https://youtube.com/watch?v=vS9t8rNBgvU"
@@ -79,7 +79,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 175,
+    "views": 183,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -89,7 +89,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 928,
+    "views": 930,
     "likes": 6,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -99,7 +99,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "id": "_XmVGNBX4E0",
@@ -109,7 +109,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 1029,
+    "views": 1035,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -119,14 +119,25 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1103,
+    "views": 1107,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
     "url": "https://youtube.com/watch?v=R5tD4GM9MN0"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-28T18:00:00Z",
+    "game": "turf_war",
+    "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8"
+   },
+   {
+    "time": "2026-12-28T22:00:00Z",
+    "game": "algo_war",
+    "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
@@ -138,11 +149,11 @@
    },
    {
     "game": "ring_battle",
-    "videos": 17,
-    "views": 16650,
-    "likes": 166,
-    "watched": 73.8,
-    "avg_views": 979
+    "videos": 16,
+    "views": 15977,
+    "likes": 159,
+    "watched": 73.6,
+    "avg_views": 999
    },
    {
     "game": "squish_split",
@@ -154,11 +165,11 @@
    },
    {
     "game": "algo_war",
-    "videos": 27,
-    "views": 24104,
-    "likes": 251,
-    "watched": 56.8,
-    "avg_views": 893
+    "videos": 26,
+    "views": 23171,
+    "likes": 245,
+    "watched": 57.1,
+    "avg_views": 891
    },
    {
     "game": "ring_escape",
@@ -171,7 +182,7 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9912,
+    "views": 9915,
     "likes": 85,
     "watched": 53.9,
     "avg_views": 826
@@ -185,36 +196,36 @@
     "avg_views": 694
    },
    {
-    "game": "turf_war",
-    "videos": 33,
-    "views": 20422,
-    "likes": 151,
-    "watched": 49.6,
-    "avg_views": 619
+    "game": "paint_war",
+    "videos": 10,
+    "views": 6476,
+    "likes": 38,
+    "watched": 57.3,
+    "avg_views": 648
    },
    {
-    "game": "paint_war",
-    "videos": 11,
-    "views": 6526,
-    "likes": 38,
-    "watched": 57.1,
-    "avg_views": 593
+    "game": "turf_war",
+    "videos": 33,
+    "views": 20796,
+    "likes": 155,
+    "watched": 49.6,
+    "avg_views": 630
    },
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 2776,
+    "views": 3039,
     "likes": 24,
     "watched": 68.8,
-    "avg_views": 463
+    "avg_views": 506
    },
    {
     "game": "brain_teaser",
     "videos": 26,
-    "views": 11579,
-    "likes": 73,
+    "views": 12060,
+    "likes": 76,
     "watched": 55.5,
-    "avg_views": 445
+    "avg_views": 464
    },
    {
     "game": "weekly_compilation",
@@ -226,11 +237,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-11-30",
-    "views": 2655,
-    "subs": 0
-   },
    {
     "date": "2026-12-01",
     "views": 2917,
@@ -358,14 +364,14 @@
    }
   ],
   "views_90d": 169246,
-  "last_48h": 2979
+  "last_48h": 4267
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-27 08:00:02",
-   "done": true,
+   "start": "2026-12-28 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -381,9 +387,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/28/2026 8:00:00 AM",
-   "last": "12/27/2026 8:00:02 AM",
-   "result": "0"
+   "next": "12/29/2026 8:00:00 AM",
+   "last": "12/28/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
@@ -988,11 +994,18 @@
    "total": 172114,
    "views": 1991,
    "new_subs": 1
+  },
+  {
+   "date": "2026-12-28",
+   "subs": 110,
+   "total": 172114,
+   "views": 0,
+   "new_subs": 2
   }
  ],
  "delta_24h": {
-  "yt_subs": 1,
-  "yt_views": 1991,
+  "yt_subs": 2,
+  "yt_views": 1570,
   "tt_views": null,
   "ig_views": null
  }
