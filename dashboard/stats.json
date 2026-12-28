@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:05:02-08:00",
+ "updated": "2026-12-28T13:05:02-08:00",
  "youtube": {
   "subs": 110,
   "views": 174370,
@@ -9,8 +9,8 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 258,
-    "likes": 3,
+    "views": 384,
+    "likes": 4,
     "comments": 0,
     "id": "4Vj8ZIxR8Xg",
     "url": "https://youtube.com/watch?v=4Vj8ZIxR8Xg"
@@ -79,7 +79,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 766,
+    "views": 789,
     "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -166,10 +166,10 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24275,
+    "views": 24298,
     "likes": 252,
     "watched": 56.7,
-    "avg_views": 899
+    "avg_views": 900
    },
    {
     "game": "ball_battle",
@@ -206,10 +206,10 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21159,
-    "likes": 158,
+    "views": 21285,
+    "likes": 159,
     "watched": 49.6,
-    "avg_views": 622
+    "avg_views": 626
    },
    {
     "game": "maze_race",
@@ -369,7 +369,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4477
+  "last_48h": 4626
  },
  "social": null,
  "social_age_h": null,
