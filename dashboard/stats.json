@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-28T13:05:02-08:00",
+ "updated": "2026-12-28T14:05:02-08:00",
  "youtube": {
-  "subs": 110,
+  "subs": 111,
   "views": 174370,
-  "videos": 261,
+  "videos": 262,
   "recent": [
+   {
+    "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
+    "game": "algo_war",
+    "published": "2026-12-28T22:00:29Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "oTauhv6RO9g",
+    "url": "https://youtube.com/watch?v=oTauhv6RO9g"
+   },
    {
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 384,
+    "views": 583,
     "likes": 4,
     "comments": 0,
     "id": "4Vj8ZIxR8Xg",
@@ -19,7 +29,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1084,
+    "views": 1089,
     "likes": 4,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -69,7 +79,7 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 927,
+    "views": 928,
     "likes": 5,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
@@ -79,7 +89,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 789,
+    "views": 792,
     "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -89,7 +99,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 184,
+    "views": 185,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "_XmVGNBX4E0",
     "url": "https://youtube.com/watch?v=_XmVGNBX4E0"
-   },
-   {
-    "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
-    "game": "turf_war",
-    "published": "2026-12-25T18:00:30Z",
-    "views": 1035,
-    "likes": 8,
-    "comments": 1,
-    "id": "N1qWQb0Gxyc",
-    "url": "https://youtube.com/watch?v=N1qWQb0Gxyc"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-28T22:00:00Z",
-    "game": "algo_war",
-    "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!"
-   },
    {
     "time": "2026-12-29T03:00:00Z",
     "game": "ring_escape",
@@ -142,7 +137,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15991,
+    "views": 15990,
     "likes": 159,
     "watched": 73.6,
     "avg_views": 999
@@ -165,11 +160,11 @@
    },
    {
     "game": "algo_war",
-    "videos": 27,
-    "views": 24298,
+    "videos": 28,
+    "views": 24301,
     "likes": 252,
     "watched": 56.7,
-    "avg_views": 900
+    "avg_views": 868
    },
    {
     "game": "ball_battle",
@@ -198,7 +193,7 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6482,
+    "views": 6483,
     "likes": 38,
     "watched": 57.7,
     "avg_views": 648
@@ -206,18 +201,18 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21285,
+    "views": 21485,
     "likes": 159,
     "watched": 49.6,
-    "avg_views": 626
+    "avg_views": 632
    },
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 3055,
+    "views": 3060,
     "likes": 24,
     "watched": 68.7,
-    "avg_views": 509
+    "avg_views": 510
    },
    {
     "game": "brain_teaser",
@@ -369,7 +364,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4626
+  "last_48h": 4042
  },
  "social": null,
  "social_age_h": null,
@@ -1002,14 +997,14 @@
   },
   {
    "date": "2026-12-28",
-   "subs": 110,
+   "subs": 111,
    "total": 174370,
    "views": 2256,
-   "new_subs": 2
+   "new_subs": 3
   }
  ],
  "delta_24h": {
-  "yt_subs": 2,
+  "yt_subs": 3,
   "yt_views": 3826,
   "tt_views": null,
   "ig_views": null
