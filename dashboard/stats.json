@@ -1,16 +1,26 @@
 {
- "updated": "2026-12-27T16:05:02-08:00",
+ "updated": "2026-12-27T19:05:02-08:00",
  "youtube": {
-  "subs": 108,
-  "views": 170544,
-  "videos": 259,
+  "subs": 107,
+  "views": 171102,
+  "videos": 260,
   "recent": [
+   {
+    "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
+    "game": "maze_race",
+    "published": "2026-12-28T03:00:09Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "rXJKa7BbWH0",
+    "url": "https://youtube.com/watch?v=rXJKa7BbWH0"
+   },
    {
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 95,
-    "likes": 0,
+    "views": 265,
+    "likes": 1,
     "comments": 0,
     "id": "hJK7GOg_YnE",
     "url": "https://youtube.com/watch?v=hJK7GOg_YnE"
@@ -29,8 +39,8 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 116,
-    "likes": 1,
+    "views": 157,
+    "likes": 2,
     "comments": 0,
     "id": "KFPNWtEPlis",
     "url": "https://youtube.com/watch?v=KFPNWtEPlis"
@@ -49,7 +59,7 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 841,
+    "views": 842,
     "likes": 5,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
@@ -59,8 +69,8 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 617,
-    "likes": 2,
+    "views": 634,
+    "likes": 3,
     "comments": 0,
     "id": "vS9t8rNBgvU",
     "url": "https://youtube.com/watch?v=vS9t8rNBgvU"
@@ -69,7 +79,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 163,
+    "views": 168,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -79,7 +89,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 927,
+    "views": 928,
     "likes": 6,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -89,7 +99,7 @@
     "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-25T22:00:39Z",
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "id": "_XmVGNBX4E0",
@@ -99,7 +109,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 1026,
+    "views": 1027,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -109,43 +119,27 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1100,
+    "views": 1101,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
     "url": "https://youtube.com/watch?v=R5tD4GM9MN0"
-   },
-   {
-    "title": "Which Strategy Wins? \ud83e\udde0 WORMS vs STARBURST vs RANDOM vs SPIRAL",
-    "game": "algo_war",
-    "published": "2026-12-24T22:00:02Z",
-    "views": 1113,
-    "likes": 8,
-    "comments": 0,
-    "id": "VlCIk7ggIYw",
-    "url": "https://youtube.com/watch?v=VlCIk7ggIYw"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-28T03:00:00Z",
-    "game": "maze_race",
-    "title": "Who Escapes the Lava Maze First? \ud83d\udd25"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
     "videos": 10,
-    "views": 10028,
+    "views": 10035,
     "likes": 80,
     "watched": 49.2,
-    "avg_views": 1003
+    "avg_views": 1004
    },
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16643,
+    "views": 16648,
     "likes": 166,
     "watched": 73.8,
     "avg_views": 979
@@ -153,23 +147,23 @@
    {
     "game": "squish_split",
     "videos": 4,
-    "views": 3892,
+    "views": 3898,
     "likes": 26,
     "watched": 55.7,
-    "avg_views": 973
+    "avg_views": 974
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24066,
-    "likes": 250,
+    "views": 24101,
+    "likes": 251,
     "watched": 56.8,
-    "avg_views": 891
+    "avg_views": 893
    },
    {
     "game": "ring_escape",
     "videos": 5,
-    "views": 4204,
+    "views": 4206,
     "likes": 43,
     "watched": 46.0,
     "avg_views": 841
@@ -177,15 +171,15 @@
    {
     "game": "ball_battle",
     "videos": 12,
-    "views": 9904,
+    "views": 9912,
     "likes": 85,
     "watched": 53.9,
-    "avg_views": 825
+    "avg_views": 826
    },
    {
     "game": "tournament",
     "videos": 27,
-    "views": 18734,
+    "views": 18735,
     "likes": 192,
     "watched": 48.4,
     "avg_views": 694
@@ -193,15 +187,15 @@
    {
     "game": "turf_war",
     "videos": 33,
-    "views": 20310,
-    "likes": 149,
+    "views": 20386,
+    "likes": 150,
     "watched": 49.6,
-    "avg_views": 615
+    "avg_views": 618
    },
    {
     "game": "paint_war",
     "videos": 11,
-    "views": 6521,
+    "views": 6526,
     "likes": 38,
     "watched": 57.1,
     "avg_views": 593
@@ -209,18 +203,18 @@
    {
     "game": "brain_teaser",
     "videos": 26,
-    "views": 11323,
-    "likes": 72,
+    "views": 11515,
+    "likes": 73,
     "watched": 55.5,
-    "avg_views": 436
+    "avg_views": 443
    },
    {
     "game": "maze_race",
-    "videos": 5,
-    "views": 1966,
+    "videos": 6,
+    "views": 1968,
     "likes": 20,
     "watched": 68.8,
-    "avg_views": 393
+    "avg_views": 328
    },
    {
     "game": "weekly_compilation",
@@ -364,7 +358,7 @@
    }
   ],
   "views_90d": 169246,
-  "last_48h": 2766
+  "last_48h": 2073
  },
  "social": null,
  "social_age_h": null,
@@ -990,15 +984,15 @@
   },
   {
    "date": "2026-12-27",
-   "subs": 108,
-   "total": 170544,
-   "views": 421,
-   "new_subs": 1
+   "subs": 107,
+   "total": 171102,
+   "views": 979,
+   "new_subs": 0
   }
  ],
  "delta_24h": {
-  "yt_subs": 2,
-  "yt_views": 1579,
+  "yt_subs": 1,
+  "yt_views": 2137,
   "tt_views": null,
   "ig_views": null
  }
