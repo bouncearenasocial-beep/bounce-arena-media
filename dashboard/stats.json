@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27T20:05:01-08:00",
+ "updated": "2026-12-27T21:05:02-08:00",
  "youtube": {
-  "subs": 107,
-  "views": 171102,
+  "subs": 108,
+  "views": 172114,
   "videos": 260,
   "recent": [
    {
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 116,
-    "likes": 0,
+    "views": 808,
+    "likes": 4,
     "comments": 0,
     "id": "rXJKa7BbWH0",
     "url": "https://youtube.com/watch?v=rXJKa7BbWH0"
@@ -19,7 +19,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 286,
+    "views": 329,
     "likes": 1,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -39,8 +39,8 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 157,
-    "likes": 2,
+    "views": 182,
+    "likes": 3,
     "comments": 0,
     "id": "KFPNWtEPlis",
     "url": "https://youtube.com/watch?v=KFPNWtEPlis"
@@ -187,10 +187,10 @@
    {
     "game": "turf_war",
     "videos": 33,
-    "views": 20388,
-    "likes": 150,
+    "views": 20413,
+    "likes": 151,
     "watched": 49.6,
-    "avg_views": 618
+    "avg_views": 619
    },
    {
     "game": "paint_war",
@@ -201,20 +201,20 @@
     "avg_views": 593
    },
    {
-    "game": "brain_teaser",
-    "videos": 26,
-    "views": 11536,
-    "likes": 73,
-    "watched": 55.5,
-    "avg_views": 444
-   },
-   {
     "game": "maze_race",
     "videos": 6,
-    "views": 2084,
-    "likes": 20,
+    "views": 2776,
+    "likes": 24,
     "watched": 68.8,
-    "avg_views": 347
+    "avg_views": 463
+   },
+   {
+    "game": "brain_teaser",
+    "videos": 26,
+    "views": 11579,
+    "likes": 73,
+    "watched": 55.5,
+    "avg_views": 445
    },
    {
     "game": "weekly_compilation",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 169246,
-  "last_48h": 2211
+  "last_48h": 2971
  },
  "social": null,
  "social_age_h": null,
@@ -984,15 +984,15 @@
   },
   {
    "date": "2026-12-27",
-   "subs": 107,
-   "total": 171102,
-   "views": 979,
-   "new_subs": 0
+   "subs": 108,
+   "total": 172114,
+   "views": 1991,
+   "new_subs": 1
   }
  ],
  "delta_24h": {
-  "yt_subs": 0,
-  "yt_views": 979,
+  "yt_subs": 1,
+  "yt_views": 1991,
   "tt_views": null,
   "ig_views": null
  }
