@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:05:02-08:00",
+ "updated": "2026-12-27T22:05:42-08:00",
  "youtube": {
   "subs": 108,
   "views": 172114,
@@ -29,7 +29,7 @@
     "title": "Bounce Arena Weekly #11: 21 Battles, Races & Showdowns \ud83c\udfc6",
     "game": "weekly_compilation",
     "published": "2026-12-27T20:00:33Z",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "id": "fdBJNRHlalw",
@@ -79,7 +79,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 168,
+    "views": 175,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -109,7 +109,7 @@
     "title": "BOW vs BOMBER \ud83c\udfa8 Total Takeover or Photo Finish?",
     "game": "turf_war",
     "published": "2026-12-25T18:00:30Z",
-    "views": 1027,
+    "views": 1029,
     "likes": 8,
     "comments": 1,
     "id": "N1qWQb0Gxyc",
@@ -147,15 +147,15 @@
    {
     "game": "squish_split",
     "videos": 4,
-    "views": 3898,
+    "views": 3899,
     "likes": 26,
     "watched": 55.7,
-    "avg_views": 974
+    "avg_views": 975
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24101,
+    "views": 24104,
     "likes": 251,
     "watched": 56.8,
     "avg_views": 893
@@ -187,7 +187,7 @@
    {
     "game": "turf_war",
     "videos": 33,
-    "views": 20413,
+    "views": 20422,
     "likes": 151,
     "watched": 49.6,
     "avg_views": 619
@@ -219,7 +219,7 @@
    {
     "game": "weekly_compilation",
     "videos": 9,
-    "views": 41,
+    "views": 42,
     "likes": 0,
     "watched": 6.2,
     "avg_views": 5
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 169246,
-  "last_48h": 2971
+  "last_48h": 2979
  },
  "social": null,
  "social_age_h": null,
