@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:05:02-08:00",
+ "updated": "2026-12-27T20:05:01-08:00",
  "youtube": {
   "subs": 107,
   "views": 171102,
@@ -9,7 +9,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 0,
+    "views": 116,
     "likes": 0,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -19,7 +19,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 265,
+    "views": 286,
     "likes": 1,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -29,7 +29,7 @@
     "title": "Bounce Arena Weekly #11: 21 Battles, Races & Showdowns \ud83c\udfc6",
     "game": "weekly_compilation",
     "published": "2026-12-27T20:00:33Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "id": "fdBJNRHlalw",
@@ -119,7 +119,7 @@
     "title": "4 Balls Enter, Only 1 Survives \ud83c\udfc6",
     "game": "ring_battle",
     "published": "2026-12-25T03:00:12Z",
-    "views": 1101,
+    "views": 1103,
     "likes": 3,
     "comments": 0,
     "id": "R5tD4GM9MN0",
@@ -139,7 +139,7 @@
    {
     "game": "ring_battle",
     "videos": 17,
-    "views": 16648,
+    "views": 16650,
     "likes": 166,
     "watched": 73.8,
     "avg_views": 979
@@ -187,7 +187,7 @@
    {
     "game": "turf_war",
     "videos": 33,
-    "views": 20386,
+    "views": 20388,
     "likes": 150,
     "watched": 49.6,
     "avg_views": 618
@@ -203,26 +203,26 @@
    {
     "game": "brain_teaser",
     "videos": 26,
-    "views": 11515,
+    "views": 11536,
     "likes": 73,
     "watched": 55.5,
-    "avg_views": 443
+    "avg_views": 444
    },
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 1968,
+    "views": 2084,
     "likes": 20,
     "watched": 68.8,
-    "avg_views": 328
+    "avg_views": 347
    },
    {
     "game": "weekly_compilation",
     "videos": 9,
-    "views": 40,
+    "views": 41,
     "likes": 0,
     "watched": 6.2,
-    "avg_views": 4
+    "avg_views": 5
    }
   ],
   "daily": [
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 169246,
-  "last_48h": 2073
+  "last_48h": 2211
  },
  "social": null,
  "social_age_h": null,
@@ -991,8 +991,8 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 1,
-  "yt_views": 2137,
+  "yt_subs": 0,
+  "yt_views": 979,
   "tt_views": null,
   "ig_views": null
  }
