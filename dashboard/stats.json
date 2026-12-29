@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:05:02-08:00",
+ "updated": "2026-12-29T02:05:02-08:00",
  "youtube": {
   "subs": 115,
   "views": 175954,
@@ -9,8 +9,8 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 582,
-    "likes": 2,
+    "views": 711,
+    "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
     "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
@@ -19,8 +19,8 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 644,
-    "likes": 6,
+    "views": 678,
+    "likes": 8,
     "comments": 0,
     "id": "oTauhv6RO9g",
     "url": "https://youtube.com/watch?v=oTauhv6RO9g"
@@ -29,7 +29,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 954,
+    "views": 958,
     "likes": 4,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
@@ -49,7 +49,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 844,
+    "views": 843,
     "likes": 5,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -89,7 +89,7 @@
     "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2026-12-27T03:00:32Z",
-    "views": 928,
+    "views": 929,
     "likes": 5,
     "comments": 0,
     "id": "aPJbNZ5YT9k",
@@ -99,7 +99,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 815,
+    "views": 818,
     "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -109,7 +109,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 187,
+    "views": 188,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -119,7 +119,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 932,
+    "views": 935,
     "likes": 6,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -131,7 +131,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15994,
+    "views": 15998,
     "likes": 159,
     "watched": 73.6,
     "avg_views": 1000
@@ -155,15 +155,15 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24968,
-    "likes": 258,
+    "views": 25006,
+    "likes": 260,
     "watched": 56.7,
-    "avg_views": 892
+    "avg_views": 893
    },
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9306,
+    "views": 9309,
     "likes": 78,
     "watched": 52.5,
     "avg_views": 846
@@ -171,10 +171,10 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4792,
-    "likes": 45,
+    "views": 4921,
+    "likes": 46,
     "watched": 46.0,
-    "avg_views": 799
+    "avg_views": 820
    },
    {
     "game": "tournament",
@@ -187,7 +187,7 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6483,
+    "views": 6484,
     "likes": 38,
     "watched": 57.7,
     "avg_views": 648
@@ -195,10 +195,10 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21979,
+    "views": 21986,
     "likes": 160,
     "watched": 49.6,
-    "avg_views": 646
+    "avg_views": 647
    },
    {
     "game": "maze_race",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4841
+  "last_48h": 5007
  },
  "social": null,
  "social_age_h": null,
