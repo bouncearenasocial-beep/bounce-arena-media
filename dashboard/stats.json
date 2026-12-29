@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T05:05:02-08:00",
+ "updated": "2026-12-29T06:05:02-08:00",
  "youtube": {
-  "subs": 115,
+  "subs": 116,
   "views": 175954,
   "videos": 263,
   "recent": [
@@ -9,8 +9,8 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 846,
-    "likes": 2,
+    "views": 785,
+    "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
     "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
@@ -19,7 +19,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 912,
+    "views": 877,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -69,7 +69,7 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 737,
+    "views": 744,
     "likes": 8,
     "comments": 0,
     "id": "KFPNWtEPlis",
@@ -99,7 +99,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 818,
+    "views": 819,
     "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -155,15 +155,15 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 25240,
+    "views": 25206,
     "likes": 259,
     "watched": 56.7,
-    "avg_views": 901
+    "avg_views": 900
    },
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9309,
+    "views": 9310,
     "likes": 78,
     "watched": 52.5,
     "avg_views": 846
@@ -171,10 +171,10 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5056,
-    "likes": 45,
+    "views": 4995,
+    "likes": 46,
     "watched": 46.0,
-    "avg_views": 843
+    "avg_views": 832
    },
    {
     "game": "tournament",
@@ -185,20 +185,20 @@
     "avg_views": 694
    },
    {
+    "game": "turf_war",
+    "videos": 34,
+    "views": 22020,
+    "likes": 159,
+    "watched": 49.6,
+    "avg_views": 648
+   },
+   {
     "game": "paint_war",
     "videos": 10,
     "views": 6484,
     "likes": 38,
     "watched": 57.7,
     "avg_views": 648
-   },
-   {
-    "game": "turf_war",
-    "videos": 34,
-    "views": 22013,
-    "likes": 159,
-    "watched": 49.6,
-    "avg_views": 647
    },
    {
     "game": "maze_race",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 5433
+  "last_48h": 5344
  },
  "social": null,
  "social_age_h": null,
@@ -993,14 +993,14 @@
   },
   {
    "date": "2026-12-29",
-   "subs": 115,
+   "subs": 116,
    "total": 175954,
    "views": 0,
-   "new_subs": 1
+   "new_subs": 2
   }
  ],
  "delta_24h": {
-  "yt_subs": 5,
+  "yt_subs": 6,
   "yt_views": 3840,
   "tt_views": null,
   "ig_views": null
