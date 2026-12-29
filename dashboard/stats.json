@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:05:02-08:00",
+ "updated": "2026-12-29T03:05:02-08:00",
  "youtube": {
   "subs": 115,
   "views": 175954,
@@ -9,8 +9,8 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 711,
-    "likes": 3,
+    "views": 846,
+    "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
     "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
@@ -19,8 +19,8 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 678,
-    "likes": 8,
+    "views": 708,
+    "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
     "url": "https://youtube.com/watch?v=oTauhv6RO9g"
@@ -109,7 +109,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 188,
+    "views": 185,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -133,7 +133,6 @@
     "videos": 16,
     "views": 15998,
     "likes": 159,
-    "watched": 73.6,
     "avg_views": 1000
    },
    {
@@ -141,7 +140,6 @@
     "videos": 9,
     "views": 8978,
     "likes": 73,
-    "watched": 48.7,
     "avg_views": 998
    },
    {
@@ -149,39 +147,34 @@
     "videos": 4,
     "views": 3904,
     "likes": 26,
-    "watched": 55.6,
     "avg_views": 976
    },
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 25006,
-    "likes": 260,
-    "watched": 56.7,
-    "avg_views": 893
+    "views": 25036,
+    "likes": 259,
+    "avg_views": 894
    },
    {
     "game": "ball_battle",
     "videos": 11,
     "views": 9309,
     "likes": 78,
-    "watched": 52.5,
     "avg_views": 846
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4921,
-    "likes": 46,
-    "watched": 46.0,
-    "avg_views": 820
+    "views": 5056,
+    "likes": 45,
+    "avg_views": 843
    },
    {
     "game": "tournament",
     "videos": 27,
     "views": 18744,
     "likes": 192,
-    "watched": 48.4,
     "avg_views": 694
    },
    {
@@ -189,23 +182,20 @@
     "videos": 10,
     "views": 6484,
     "likes": 38,
-    "watched": 57.7,
     "avg_views": 648
    },
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21986,
+    "views": 21981,
     "likes": 160,
-    "watched": 49.6,
-    "avg_views": 647
+    "avg_views": 646
    },
    {
     "game": "maze_race",
     "videos": 6,
     "views": 3076,
     "likes": 25,
-    "watched": 68.7,
     "avg_views": 513
    },
    {
@@ -213,7 +203,6 @@
     "videos": 26,
     "views": 12128,
     "likes": 77,
-    "watched": 55.5,
     "avg_views": 466
    },
    {
@@ -221,7 +210,6 @@
     "videos": 9,
     "views": 42,
     "likes": 0,
-    "watched": 6.2,
     "avg_views": 5
    }
   ],
@@ -352,8 +340,8 @@
     "subs": 1
    }
   ],
-  "views_90d": 171207,
-  "last_48h": 5007
+  "views_90d": null,
+  "last_48h": 5172
  },
  "social": null,
  "social_age_h": null,
