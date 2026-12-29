@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:05:01-08:00",
+ "updated": "2026-12-28T20:05:01-08:00",
  "youtube": {
   "subs": 111,
   "views": 175954,
@@ -19,7 +19,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 444,
+    "views": 515,
     "likes": 6,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -39,7 +39,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1101,
+    "views": 1104,
     "likes": 5,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -99,7 +99,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 812,
+    "views": 813,
     "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -119,7 +119,7 @@
     "title": "FROST vs MEDIC: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2026-12-26T03:00:34Z",
-    "views": 931,
+    "views": 932,
     "likes": 6,
     "comments": 0,
     "id": "A-FLXYYp8co",
@@ -155,15 +155,15 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24765,
+    "views": 24837,
     "likes": 258,
     "watched": 56.7,
-    "avg_views": 884
+    "avg_views": 887
    },
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9305,
+    "views": 9306,
     "likes": 78,
     "watched": 52.5,
     "avg_views": 846
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21928,
+    "views": 21929,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 645
@@ -203,7 +203,7 @@
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 3072,
+    "views": 3075,
     "likes": 25,
     "watched": 68.7,
     "avg_views": 512
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4014
+  "last_48h": 4080
  },
  "social": null,
  "social_age_h": null,
