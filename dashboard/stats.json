@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:05:02-08:00",
+ "updated": "2026-12-28T18:05:01-08:00",
  "youtube": {
   "subs": 111,
   "views": 174370,
@@ -9,8 +9,8 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 302,
-    "likes": 4,
+    "views": 368,
+    "likes": 5,
     "comments": 0,
     "id": "oTauhv6RO9g",
     "url": "https://youtube.com/watch?v=oTauhv6RO9g"
@@ -19,8 +19,8 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 941,
-    "likes": 4,
+    "views": 944,
+    "likes": 5,
     "comments": 0,
     "id": "4Vj8ZIxR8Xg",
     "url": "https://youtube.com/watch?v=4Vj8ZIxR8Xg"
@@ -30,7 +30,7 @@
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
     "views": 1101,
-    "likes": 4,
+    "likes": 5,
     "comments": 0,
     "id": "rXJKa7BbWH0",
     "url": "https://youtube.com/watch?v=rXJKa7BbWH0"
@@ -137,7 +137,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15993,
+    "views": 15994,
     "likes": 159,
     "watched": 73.6,
     "avg_views": 1000
@@ -161,10 +161,10 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24623,
-    "likes": 256,
+    "views": 24689,
+    "likes": 257,
     "watched": 56.7,
-    "avg_views": 879
+    "avg_views": 882
    },
    {
     "game": "ball_battle",
@@ -201,8 +201,8 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21872,
-    "likes": 159,
+    "views": 21875,
+    "likes": 160,
     "watched": 49.6,
     "avg_views": 643
    },
@@ -210,7 +210,7 @@
     "game": "maze_race",
     "videos": 6,
     "views": 3072,
-    "likes": 24,
+    "likes": 25,
     "watched": 68.7,
     "avg_views": 512
    },
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4744
+  "last_48h": 4813
  },
  "social": null,
  "social_age_h": null,
