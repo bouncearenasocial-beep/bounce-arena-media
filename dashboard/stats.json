@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T21:05:02-08:00",
+ "updated": "2026-12-28T22:05:02-08:00",
  "youtube": {
-  "subs": 112,
+  "subs": 114,
   "views": 175954,
   "videos": 263,
   "recent": [
@@ -9,8 +9,8 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 140,
-    "likes": 1,
+    "views": 244,
+    "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
     "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
@@ -19,7 +19,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 560,
+    "views": 575,
     "likes": 6,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -29,7 +29,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 947,
+    "views": 948,
     "likes": 4,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
@@ -155,7 +155,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24882,
+    "views": 24897,
     "likes": 258,
     "watched": 56.7,
     "avg_views": 889
@@ -171,10 +171,10 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4350,
-    "likes": 44,
+    "views": 4454,
+    "likes": 45,
     "watched": 46.0,
-    "avg_views": 725
+    "avg_views": 742
    },
    {
     "game": "tournament",
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21957,
+    "views": 21958,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 646
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4293
+  "last_48h": 4413
  },
  "social": null,
  "social_age_h": null,
@@ -991,14 +991,14 @@
   },
   {
    "date": "2026-12-28",
-   "subs": 112,
+   "subs": 114,
    "total": 175954,
    "views": 3840,
-   "new_subs": 4
+   "new_subs": 6
   }
  ],
  "delta_24h": {
-  "yt_subs": 4,
+  "yt_subs": 6,
   "yt_views": 3840,
   "tt_views": null,
   "ig_views": null
