@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:05:02-08:00",
+ "updated": "2026-12-29T13:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 177826,
@@ -29,7 +29,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 914,
+    "views": 918,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -39,7 +39,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 959,
+    "views": 960,
     "likes": 3,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
@@ -166,7 +166,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24268,
+    "views": 24272,
     "likes": 249,
     "watched": 56.6,
     "avg_views": 899
@@ -206,7 +206,7 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22054,
+    "views": 22055,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 630
@@ -214,7 +214,7 @@
    {
     "game": "brain_teaser",
     "videos": 26,
-    "views": 12205,
+    "views": 12206,
     "likes": 77,
     "watched": 55.8,
     "avg_views": 469
@@ -369,7 +369,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 4889
+  "last_48h": 4894
  },
  "social": null,
  "social_age_h": null,
