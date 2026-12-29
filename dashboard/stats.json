@@ -1,16 +1,26 @@
 {
- "updated": "2026-12-28T18:05:01-08:00",
+ "updated": "2026-12-28T19:05:01-08:00",
  "youtube": {
   "subs": 111,
-  "views": 174370,
-  "videos": 262,
+  "views": 175954,
+  "videos": 263,
   "recent": [
+   {
+    "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
+    "game": "ring_escape",
+    "published": "2026-12-29T03:00:16Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "fN7BfvBRm3E",
+    "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
+   },
    {
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 368,
-    "likes": 5,
+    "views": 444,
+    "likes": 6,
     "comments": 0,
     "id": "oTauhv6RO9g",
     "url": "https://youtube.com/watch?v=oTauhv6RO9g"
@@ -19,9 +29,9 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 944,
-    "likes": 5,
-    "comments": 0,
+    "views": 947,
+    "likes": 4,
+    "comments": 1,
     "id": "4Vj8ZIxR8Xg",
     "url": "https://youtube.com/watch?v=4Vj8ZIxR8Xg"
    },
@@ -59,8 +69,8 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 619,
-    "likes": 7,
+    "views": 669,
+    "likes": 8,
     "comments": 0,
     "id": "KFPNWtEPlis",
     "url": "https://youtube.com/watch?v=KFPNWtEPlis"
@@ -114,25 +124,9 @@
     "comments": 0,
     "id": "A-FLXYYp8co",
     "url": "https://youtube.com/watch?v=A-FLXYYp8co"
-   },
-   {
-    "title": "Can You Follow the Ball? \ud83e\udde0 3 Levels",
-    "game": "brain_teaser",
-    "published": "2026-12-25T22:00:39Z",
-    "views": 6,
-    "likes": 0,
-    "comments": 0,
-    "id": "_XmVGNBX4E0",
-    "url": "https://youtube.com/watch?v=_XmVGNBX4E0"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-29T03:00:00Z",
-    "game": "ring_escape",
-    "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "ring_battle",
@@ -161,10 +155,10 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24689,
-    "likes": 257,
+    "views": 24765,
+    "likes": 258,
     "watched": 56.7,
-    "avg_views": 882
+    "avg_views": 884
    },
    {
     "game": "ball_battle",
@@ -176,11 +170,11 @@
    },
    {
     "game": "ring_escape",
-    "videos": 5,
+    "videos": 6,
     "views": 4210,
     "likes": 43,
     "watched": 46.0,
-    "avg_views": 842
+    "avg_views": 702
    },
    {
     "game": "tournament",
@@ -201,10 +195,10 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21875,
+    "views": 21928,
     "likes": 160,
     "watched": 49.6,
-    "avg_views": 643
+    "avg_views": 645
    },
    {
     "game": "maze_race",
@@ -364,7 +358,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4813
+  "last_48h": 4014
  },
  "social": null,
  "social_age_h": null,
@@ -998,14 +992,14 @@
   {
    "date": "2026-12-28",
    "subs": 111,
-   "total": 174370,
-   "views": 2256,
+   "total": 175954,
+   "views": 3840,
    "new_subs": 3
   }
  ],
  "delta_24h": {
   "yt_subs": 4,
-  "yt_views": 3268,
+  "yt_views": 4852,
   "tt_views": null,
   "ig_views": null
  }
