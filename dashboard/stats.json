@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-29T13:05:02-08:00",
+ "updated": "2026-12-29T14:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 177826,
-  "videos": 264,
+  "videos": 265,
   "recent": [
+   {
+    "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
+    "game": "brain_teaser",
+    "published": "2026-12-29T22:00:24Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "1Z4Ta3WBERQ",
+    "url": "https://youtube.com/watch?v=1Z4Ta3WBERQ"
+   },
    {
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
@@ -19,7 +29,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 974,
+    "views": 981,
     "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -39,7 +49,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 960,
+    "views": 961,
     "likes": 3,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
@@ -59,7 +69,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 920,
+    "views": 922,
     "likes": 5,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -79,7 +89,7 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 763,
+    "views": 773,
     "likes": 8,
     "comments": 0,
     "id": "KFPNWtEPlis",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "vS9t8rNBgvU",
     "url": "https://youtube.com/watch?v=vS9t8rNBgvU"
-   },
-   {
-    "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
-    "game": "turf_war",
-    "published": "2026-12-26T18:00:28Z",
-    "views": 190,
-    "likes": 1,
-    "comments": 0,
-    "id": "x8AY2N6PwZQ",
-    "url": "https://youtube.com/watch?v=x8AY2N6PwZQ"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-29T22:00:00Z",
-    "game": "brain_teaser",
-    "title": "Can You Find the Fast Bouncer? \ud83e\udde0"
-   },
    {
     "time": "2026-12-30T03:00:00Z",
     "game": "squish_split",
@@ -174,15 +169,15 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5184,
+    "views": 5191,
     "likes": 45,
     "watched": 46.0,
-    "avg_views": 864
+    "avg_views": 865
    },
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9310,
+    "views": 9311,
     "likes": 78,
     "watched": 52.4,
     "avg_views": 846
@@ -206,18 +201,18 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22055,
+    "views": 22066,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 630
    },
    {
     "game": "brain_teaser",
-    "videos": 26,
-    "views": 12206,
+    "videos": 27,
+    "views": 12208,
     "likes": 77,
     "watched": 55.8,
-    "avg_views": 469
+    "avg_views": 452
    },
    {
     "game": "maze_race",
@@ -369,7 +364,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 4894
+  "last_48h": 3982
  },
  "social": null,
  "social_age_h": null,
@@ -1016,7 +1011,7 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 6,
+  "yt_subs": 5,
   "yt_views": 3456,
   "tt_views": null,
   "ig_views": null
