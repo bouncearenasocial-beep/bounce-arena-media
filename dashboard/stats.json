@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:05:02-08:00",
+ "updated": "2026-12-29T09:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 177826,
@@ -19,7 +19,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 912,
+    "views": 914,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -69,7 +69,7 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 737,
+    "views": 758,
     "likes": 8,
     "comments": 0,
     "id": "KFPNWtEPlis",
@@ -136,6 +136,11 @@
     "time": "2026-12-29T22:00:00Z",
     "game": "brain_teaser",
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0"
+   },
+   {
+    "time": "2026-12-30T03:00:00Z",
+    "game": "squish_split",
+    "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5"
    }
   ],
   "by_game": [
@@ -149,10 +154,10 @@
    },
    {
     "game": "ring_battle",
-    "videos": 16,
-    "views": 15998,
-    "likes": 159,
-    "watched": 73.6,
+    "videos": 15,
+    "views": 15003,
+    "likes": 147,
+    "watched": 73.1,
     "avg_views": 1000
    },
    {
@@ -165,11 +170,11 @@
    },
    {
     "game": "algo_war",
-    "videos": 28,
-    "views": 25241,
-    "likes": 259,
-    "watched": 56.7,
-    "avg_views": 901
+    "videos": 27,
+    "views": 24268,
+    "likes": 249,
+    "watched": 56.9,
+    "avg_views": 899
    },
    {
     "game": "ring_escape",
@@ -182,26 +187,26 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9309,
+    "views": 9310,
     "likes": 78,
     "watched": 52.5,
     "avg_views": 846
    },
    {
     "game": "tournament",
-    "videos": 25,
-    "views": 16839,
-    "likes": 183,
-    "watched": 46.7,
-    "avg_views": 674
+    "videos": 26,
+    "views": 17766,
+    "likes": 188,
+    "watched": 48.1,
+    "avg_views": 683
    },
    {
     "game": "turf_war",
-    "videos": 33,
-    "views": 21478,
-    "likes": 152,
-    "watched": 49.8,
-    "avg_views": 651
+    "videos": 34,
+    "views": 22035,
+    "likes": 159,
+    "watched": 49.6,
+    "avg_views": 648
    },
    {
     "game": "paint_war",
@@ -229,11 +234,11 @@
    },
    {
     "game": "weekly_compilation",
-    "videos": 10,
-    "views": 44,
+    "videos": 9,
+    "views": 42,
     "likes": 0,
-    "watched": 5.9,
-    "avg_views": 4
+    "watched": 6.2,
+    "avg_views": 5
    }
   ],
   "daily": [
@@ -364,14 +369,14 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 5589
+  "last_48h": 5612
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-29 08:00:02",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -389,7 +394,7 @@
   "Bounce Arena Daily": {
    "next": "12/30/2026 8:00:00 AM",
    "last": "12/29/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
