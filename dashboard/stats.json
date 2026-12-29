@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:05:02-08:00",
+ "updated": "2026-12-29T12:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 177826,
@@ -9,8 +9,8 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 2,
-    "likes": 0,
+    "views": 12,
+    "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
     "url": "https://youtube.com/watch?v=hH6a7FXChe0"
@@ -19,7 +19,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 956,
+    "views": 974,
     "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -59,7 +59,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 913,
+    "views": 920,
     "likes": 5,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -160,7 +160,7 @@
     "videos": 4,
     "views": 3904,
     "likes": 26,
-    "watched": 55.6,
+    "watched": 55.7,
     "avg_views": 976
    },
    {
@@ -168,23 +168,23 @@
     "videos": 27,
     "views": 24268,
     "likes": 249,
-    "watched": 56.9,
+    "watched": 56.6,
     "avg_views": 899
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5166,
+    "views": 5184,
     "likes": 45,
     "watched": 46.0,
-    "avg_views": 861
+    "avg_views": 864
    },
    {
     "game": "ball_battle",
     "videos": 11,
     "views": 9310,
     "likes": 78,
-    "watched": 52.5,
+    "watched": 52.4,
     "avg_views": 846
    },
    {
@@ -200,23 +200,23 @@
     "videos": 10,
     "views": 6484,
     "likes": 38,
-    "watched": 57.7,
+    "watched": 56.7,
     "avg_views": 648
    },
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22044,
-    "likes": 159,
+    "views": 22054,
+    "likes": 160,
     "watched": 49.6,
     "avg_views": 630
    },
    {
     "game": "brain_teaser",
     "videos": 26,
-    "views": 12198,
+    "views": 12205,
     "likes": 77,
-    "watched": 55.5,
+    "watched": 55.8,
     "avg_views": 469
    },
    {
@@ -224,7 +224,7 @@
     "videos": 5,
     "views": 2224,
     "likes": 15,
-    "watched": 68.5,
+    "watched": 74.4,
     "avg_views": 445
    },
    {
@@ -232,7 +232,7 @@
     "videos": 9,
     "views": 42,
     "likes": 0,
-    "watched": 6.2,
+    "watched": 6.0,
     "avg_views": 5
    }
   ],
@@ -361,10 +361,15 @@
     "date": "2026-12-26",
     "views": 1979,
     "subs": 1
+   },
+   {
+    "date": "2026-12-27",
+    "views": 3114,
+    "subs": 2
    }
   ],
-  "views_90d": 171187,
-  "last_48h": 4856
+  "views_90d": 174301,
+  "last_48h": 4889
  },
  "social": null,
  "social_age_h": null,
