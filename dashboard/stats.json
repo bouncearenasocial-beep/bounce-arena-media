@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:05:02-08:00",
+ "updated": "2026-12-28T23:05:02-08:00",
  "youtube": {
   "subs": 114,
   "views": 175954,
@@ -9,7 +9,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 244,
+    "views": 339,
     "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -19,7 +19,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 575,
+    "views": 560,
     "likes": 6,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -29,7 +29,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 948,
+    "views": 954,
     "likes": 4,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
@@ -99,7 +99,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 813,
+    "views": 815,
     "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -155,7 +155,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24897,
+    "views": 24884,
     "likes": 258,
     "watched": 56.7,
     "avg_views": 889
@@ -171,10 +171,10 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4454,
+    "views": 4549,
     "likes": 45,
     "watched": 46.0,
-    "avg_views": 742
+    "avg_views": 758
    },
    {
     "game": "tournament",
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21958,
+    "views": 21964,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 646
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4413
+  "last_48h": 4499
  },
  "social": null,
  "social_age_h": null,
@@ -998,7 +998,7 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 6,
+  "yt_subs": 4,
   "yt_views": 3840,
   "tt_views": null,
   "ig_views": null
