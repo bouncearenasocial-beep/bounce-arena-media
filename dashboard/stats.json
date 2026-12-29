@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:05:01-08:00",
+ "updated": "2026-12-28T17:05:02-08:00",
  "youtube": {
   "subs": 111,
   "views": 174370,
@@ -9,8 +9,8 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 172,
-    "likes": 3,
+    "views": 302,
+    "likes": 4,
     "comments": 0,
     "id": "oTauhv6RO9g",
     "url": "https://youtube.com/watch?v=oTauhv6RO9g"
@@ -19,7 +19,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 885,
+    "views": 941,
     "likes": 4,
     "comments": 0,
     "id": "4Vj8ZIxR8Xg",
@@ -161,10 +161,10 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24493,
-    "likes": 255,
+    "views": 24623,
+    "likes": 256,
     "watched": 56.7,
-    "avg_views": 875
+    "avg_views": 879
    },
    {
     "game": "ball_battle",
@@ -201,10 +201,10 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21816,
+    "views": 21872,
     "likes": 159,
     "watched": 49.6,
-    "avg_views": 642
+    "avg_views": 643
    },
    {
     "game": "maze_race",
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4558
+  "last_48h": 4744
  },
  "social": null,
  "social_age_h": null,
@@ -1004,8 +1004,8 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 3,
-  "yt_views": 3826,
+  "yt_subs": 4,
+  "yt_views": 3268,
   "tt_views": null,
   "ig_views": null
  }
