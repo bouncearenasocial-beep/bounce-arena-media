@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:05:02-08:00",
+ "updated": "2026-12-28T16:05:01-08:00",
  "youtube": {
   "subs": 111,
   "views": 174370,
@@ -9,8 +9,8 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 0,
-    "likes": 0,
+    "views": 172,
+    "likes": 3,
     "comments": 0,
     "id": "oTauhv6RO9g",
     "url": "https://youtube.com/watch?v=oTauhv6RO9g"
@@ -19,7 +19,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 583,
+    "views": 885,
     "likes": 4,
     "comments": 0,
     "id": "4Vj8ZIxR8Xg",
@@ -29,7 +29,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1089,
+    "views": 1101,
     "likes": 4,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -39,7 +39,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 842,
+    "views": 843,
     "likes": 5,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -59,7 +59,7 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 590,
+    "views": 619,
     "likes": 7,
     "comments": 0,
     "id": "KFPNWtEPlis",
@@ -89,7 +89,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 792,
+    "views": 812,
     "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -137,10 +137,10 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15990,
+    "views": 15993,
     "likes": 159,
     "watched": 73.6,
-    "avg_views": 999
+    "avg_views": 1000
    },
    {
     "game": "glass_break",
@@ -155,16 +155,16 @@
     "videos": 4,
     "views": 3904,
     "likes": 26,
-    "watched": 55.7,
+    "watched": 55.6,
     "avg_views": 976
    },
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24301,
-    "likes": 252,
+    "views": 24493,
+    "likes": 255,
     "watched": 56.7,
-    "avg_views": 868
+    "avg_views": 875
    },
    {
     "game": "ball_battle",
@@ -201,23 +201,23 @@
    {
     "game": "turf_war",
     "videos": 34,
-    "views": 21485,
+    "views": 21816,
     "likes": 159,
     "watched": 49.6,
-    "avg_views": 632
+    "avg_views": 642
    },
    {
     "game": "maze_race",
     "videos": 6,
-    "views": 3060,
+    "views": 3072,
     "likes": 24,
     "watched": 68.7,
-    "avg_views": 510
+    "avg_views": 512
    },
    {
     "game": "brain_teaser",
     "videos": 26,
-    "views": 12124,
+    "views": 12126,
     "likes": 77,
     "watched": 55.5,
     "avg_views": 466
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4042
+  "last_48h": 4558
  },
  "social": null,
  "social_age_h": null,
