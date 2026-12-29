@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:05:02-08:00",
+ "updated": "2026-12-29T00:05:02-08:00",
  "youtube": {
   "subs": 114,
   "views": 175954,
@@ -9,7 +9,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 339,
+    "views": 456,
     "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -19,7 +19,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 560,
+    "views": 636,
     "likes": 6,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -155,10 +155,10 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24884,
+    "views": 24960,
     "likes": 258,
     "watched": 56.7,
-    "avg_views": 889
+    "avg_views": 891
    },
    {
     "game": "ball_battle",
@@ -171,10 +171,10 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 4549,
+    "views": 4666,
     "likes": 45,
     "watched": 46.0,
-    "avg_views": 758
+    "avg_views": 778
    },
    {
     "game": "tournament",
@@ -226,11 +226,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-01",
-    "views": 2917,
-    "subs": 2
-   },
    {
     "date": "2026-12-02",
     "views": 2043,
@@ -358,7 +353,7 @@
    }
   ],
   "views_90d": 171207,
-  "last_48h": 4499
+  "last_48h": 4692
  },
  "social": null,
  "social_age_h": null,
@@ -995,6 +990,13 @@
    "total": 175954,
    "views": 3840,
    "new_subs": 6
+  },
+  {
+   "date": "2026-12-29",
+   "subs": 114,
+   "total": 175954,
+   "views": 0,
+   "new_subs": 0
   }
  ],
  "delta_24h": {
