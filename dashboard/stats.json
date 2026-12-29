@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:05:02-08:00",
+ "updated": "2026-12-29T11:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 177826,
@@ -9,7 +9,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -119,7 +119,7 @@
     "title": "DOUBLESHOT vs FROST vs THUNDER vs LASER \ud83c\udfa8 Pick One!",
     "game": "turf_war",
     "published": "2026-12-26T18:00:28Z",
-    "views": 188,
+    "views": 190,
     "likes": 1,
     "comments": 0,
     "id": "x8AY2N6PwZQ",
@@ -144,6 +144,7 @@
     "videos": 10,
     "views": 10045,
     "likes": 80,
+    "watched": 49.2,
     "avg_views": 1004
    },
    {
@@ -151,6 +152,7 @@
     "videos": 15,
     "views": 15003,
     "likes": 147,
+    "watched": 73.1,
     "avg_views": 1000
    },
    {
@@ -158,6 +160,7 @@
     "videos": 4,
     "views": 3904,
     "likes": 26,
+    "watched": 55.6,
     "avg_views": 976
    },
    {
@@ -165,6 +168,7 @@
     "videos": 27,
     "views": 24268,
     "likes": 249,
+    "watched": 56.9,
     "avg_views": 899
    },
    {
@@ -172,6 +176,7 @@
     "videos": 6,
     "views": 5166,
     "likes": 45,
+    "watched": 46.0,
     "avg_views": 861
    },
    {
@@ -179,6 +184,7 @@
     "videos": 11,
     "views": 9310,
     "likes": 78,
+    "watched": 52.5,
     "avg_views": 846
    },
    {
@@ -186,6 +192,7 @@
     "videos": 26,
     "views": 17766,
     "likes": 188,
+    "watched": 48.1,
     "avg_views": 683
    },
    {
@@ -193,13 +200,15 @@
     "videos": 10,
     "views": 6484,
     "likes": 38,
+    "watched": 57.7,
     "avg_views": 648
    },
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22040,
+    "views": 22044,
     "likes": 159,
+    "watched": 49.6,
     "avg_views": 630
    },
    {
@@ -207,6 +216,7 @@
     "videos": 26,
     "views": 12198,
     "likes": 77,
+    "watched": 55.5,
     "avg_views": 469
    },
    {
@@ -214,6 +224,7 @@
     "videos": 5,
     "views": 2224,
     "likes": 15,
+    "watched": 68.5,
     "avg_views": 445
    },
    {
@@ -221,6 +232,7 @@
     "videos": 9,
     "views": 42,
     "likes": 0,
+    "watched": 6.2,
     "avg_views": 5
    }
   ],
@@ -342,7 +354,7 @@
    },
    {
     "date": "2026-12-25",
-    "views": 2522,
+    "views": 2502,
     "subs": 4
    },
    {
@@ -351,8 +363,8 @@
     "subs": 1
    }
   ],
-  "views_90d": null,
-  "last_48h": 4854
+  "views_90d": 171187,
+  "last_48h": 4856
  },
  "social": null,
  "social_age_h": null,
