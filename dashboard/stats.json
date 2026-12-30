@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:05:02-08:00",
+ "updated": "2026-12-29T18:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 177826,
@@ -19,7 +19,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 24,
+    "views": 19,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -201,7 +201,7 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22079,
+    "views": 22074,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 631
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 4041
+  "last_48h": 4036
  },
  "social": null,
  "social_age_h": null,
@@ -1012,7 +1012,7 @@
  ],
  "delta_24h": {
   "yt_subs": 5,
-  "yt_views": 3456,
+  "yt_views": 1872,
   "tt_views": null,
   "ig_views": null
  }
