@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:05:01-08:00",
+ "updated": "2026-12-30T03:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 178315,
@@ -9,7 +9,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 410,
+    "views": 468,
     "likes": 0,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -19,7 +19,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 62,
+    "views": 66,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -153,20 +153,20 @@
     "avg_views": 901
    },
    {
+    "game": "squish_split",
+    "videos": 5,
+    "views": 4376,
+    "likes": 26,
+    "watched": 55.7,
+    "avg_views": 875
+   },
+   {
     "game": "ring_escape",
     "videos": 6,
     "views": 5209,
     "likes": 45,
     "watched": 46.0,
     "avg_views": 868
-   },
-   {
-    "game": "squish_split",
-    "videos": 5,
-    "views": 4318,
-    "likes": 26,
-    "watched": 55.7,
-    "avg_views": 864
    },
    {
     "game": "ball_battle",
@@ -203,7 +203,7 @@
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12289,
+    "views": 12293,
     "likes": 77,
     "watched": 55.8,
     "avg_views": 455
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 3457
+  "last_48h": 3519
  },
  "social": null,
  "social_age_h": null,
