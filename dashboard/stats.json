@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-30T09:05:02-08:00",
+ "updated": "2026-12-30T10:05:02-08:00",
  "youtube": {
   "subs": 116,
-  "views": 178315,
-  "videos": 266,
+  "views": 179163,
+  "videos": 267,
   "recent": [
+   {
+    "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
+    "game": "turf_war",
+    "published": "2026-12-30T18:00:03Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "A-PtS1_3hns",
+    "url": "https://youtube.com/watch?v=A-PtS1_3hns"
+   },
    {
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 875,
+    "views": 836,
     "likes": 4,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -19,7 +29,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 78,
+    "views": 80,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -40,7 +50,7 @@
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
     "views": 998,
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
     "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
@@ -69,7 +79,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1117,
+    "views": 1116,
     "likes": 5,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "4TRNhV_97WY",
     "url": "https://youtube.com/watch?v=4TRNhV_97WY"
-   },
-   {
-    "title": "Faster on Your Own Paint... Who Covers the Most? \ud83c\udfa8",
-    "game": "paint_war",
-    "published": "2026-12-27T03:00:32Z",
-    "views": 931,
-    "likes": 5,
-    "comments": 0,
-    "id": "aPJbNZ5YT9k",
-    "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-30T18:00:00Z",
-    "game": "turf_war",
-    "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition"
-   },
    {
     "time": "2026-12-30T22:00:00Z",
     "game": "algo_war",
@@ -147,7 +142,7 @@
    {
     "game": "glass_break",
     "videos": 10,
-    "views": 10051,
+    "views": 10048,
     "likes": 80,
     "watched": 49.2,
     "avg_views": 1005
@@ -155,23 +150,23 @@
    {
     "game": "ring_battle",
     "videos": 15,
-    "views": 15011,
+    "views": 15005,
     "likes": 147,
     "watched": 73.1,
-    "avg_views": 1001
+    "avg_views": 1000
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4783,
+    "views": 4743,
     "likes": 30,
     "watched": 55.7,
-    "avg_views": 957
+    "avg_views": 949
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24202,
+    "views": 24190,
     "likes": 240,
     "watched": 55.7,
     "avg_views": 896
@@ -179,10 +174,10 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5212,
-    "likes": 45,
+    "views": 5211,
+    "likes": 46,
     "watched": 46.0,
-    "avg_views": 869
+    "avg_views": 868
    },
    {
     "game": "ball_battle",
@@ -195,7 +190,7 @@
    {
     "game": "tournament",
     "videos": 24,
-    "views": 16303,
+    "views": 16301,
     "likes": 166,
     "watched": 48.0,
     "avg_views": 679
@@ -203,34 +198,34 @@
    {
     "game": "paint_war",
     "videos": 9,
-    "views": 6031,
+    "views": 6029,
     "likes": 34,
     "watched": 55.4,
     "avg_views": 670
    },
    {
     "game": "turf_war",
-    "videos": 35,
-    "views": 22182,
+    "videos": 36,
+    "views": 22158,
     "likes": 160,
     "watched": 49.6,
-    "avg_views": 634
+    "avg_views": 616
    },
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12306,
+    "views": 12296,
     "likes": 77,
     "watched": 55.8,
-    "avg_views": 456
+    "avg_views": 455
    },
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 2233,
+    "views": 2230,
     "likes": 15,
     "watched": 74.4,
-    "avg_views": 447
+    "avg_views": 446
    },
    {
     "game": "weekly_compilation",
@@ -359,7 +354,7 @@
    },
    {
     "date": "2026-12-26",
-    "views": 1979,
+    "views": 1834,
     "subs": 1
    },
    {
@@ -368,8 +363,8 @@
     "subs": 2
    }
   ],
-  "views_90d": 174301,
-  "last_48h": 3945
+  "views_90d": 174156,
+  "last_48h": 2891
  },
  "social": null,
  "social_age_h": null,
@@ -1017,14 +1012,14 @@
   {
    "date": "2026-12-30",
    "subs": 116,
-   "total": 178315,
-   "views": 0,
+   "total": 179163,
+   "views": 848,
    "new_subs": 0
   }
  ],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 489,
+  "yt_views": 1337,
   "tt_views": null,
   "ig_views": null
  }
