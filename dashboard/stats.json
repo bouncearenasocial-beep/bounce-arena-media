@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:05:01-08:00",
+ "updated": "2026-12-30T07:05:01-08:00",
  "youtube": {
   "subs": 116,
   "views": 178315,
@@ -9,8 +9,8 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 705,
-    "likes": 5,
+    "views": 836,
+    "likes": 4,
     "comments": 0,
     "id": "MfG2SRfTGTs",
     "url": "https://youtube.com/watch?v=MfG2SRfTGTs"
@@ -40,7 +40,7 @@
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
     "views": 996,
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
     "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
@@ -59,8 +59,8 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 1016,
-    "likes": 3,
+    "views": 1017,
+    "likes": 4,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
     "url": "https://youtube.com/watch?v=4Vj8ZIxR8Xg"
@@ -147,10 +147,10 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4613,
-    "likes": 31,
+    "views": 4744,
+    "likes": 30,
     "watched": 55.7,
-    "avg_views": 923
+    "avg_views": 949
    },
    {
     "game": "algo_war",
@@ -164,7 +164,7 @@
     "game": "ring_escape",
     "videos": 6,
     "views": 5210,
-    "likes": 45,
+    "likes": 46,
     "watched": 46.0,
     "avg_views": 868
    },
@@ -195,8 +195,8 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22182,
-    "likes": 160,
+    "views": 22183,
+    "likes": 161,
     "watched": 49.6,
     "avg_views": 634
    },
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 3772
+  "last_48h": 3904
  },
  "social": null,
  "social_age_h": null,
