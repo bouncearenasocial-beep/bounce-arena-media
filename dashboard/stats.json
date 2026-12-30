@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:05:01-08:00",
+ "updated": "2026-12-30T08:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 178315,
@@ -9,7 +9,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 836,
+    "views": 875,
     "likes": 4,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -39,8 +39,8 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 996,
-    "likes": 3,
+    "views": 997,
+    "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
     "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
@@ -60,7 +60,7 @@
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
     "views": 1017,
-    "likes": 4,
+    "likes": 3,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
     "url": "https://youtube.com/watch?v=4Vj8ZIxR8Xg"
@@ -69,7 +69,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1116,
+    "views": 1117,
     "likes": 5,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -126,7 +126,13 @@
     "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "time": "2026-12-30T18:00:00Z",
+    "game": "turf_war",
+    "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition"
+   }
+  ],
   "by_game": [
    {
     "game": "glass_break",
@@ -138,33 +144,33 @@
    },
    {
     "game": "ring_battle",
-    "videos": 15,
-    "views": 15012,
-    "likes": 147,
-    "watched": 73.1,
-    "avg_views": 1001
+    "videos": 14,
+    "views": 13917,
+    "likes": 139,
+    "watched": 73.5,
+    "avg_views": 994
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4744,
+    "views": 4783,
     "likes": 30,
     "watched": 55.7,
-    "avg_views": 949
+    "avg_views": 957
    },
    {
     "game": "algo_war",
-    "videos": 27,
-    "views": 24320,
-    "likes": 249,
-    "watched": 56.6,
-    "avg_views": 901
+    "videos": 28,
+    "views": 25295,
+    "likes": 259,
+    "watched": 56.5,
+    "avg_views": 903
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5210,
-    "likes": 46,
+    "views": 5211,
+    "likes": 45,
     "watched": 46.0,
     "avg_views": 868
    },
@@ -178,11 +184,11 @@
    },
    {
     "game": "tournament",
-    "videos": 26,
-    "views": 17771,
-    "likes": 188,
-    "watched": 48.1,
-    "avg_views": 684
+    "videos": 25,
+    "views": 17357,
+    "likes": 180,
+    "watched": 48.0,
+    "avg_views": 694
    },
    {
     "game": "paint_war",
@@ -196,7 +202,7 @@
     "game": "turf_war",
     "videos": 35,
     "views": 22183,
-    "likes": 161,
+    "likes": 160,
     "watched": 49.6,
     "avg_views": 634
    },
@@ -211,10 +217,10 @@
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 2232,
+    "views": 2233,
     "likes": 15,
     "watched": 74.4,
-    "avg_views": 446
+    "avg_views": 447
    },
    {
     "game": "weekly_compilation",
@@ -353,14 +359,14 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 3904
+  "last_48h": 3944
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2026-12-29 08:00:02",
-   "done": true,
+   "start": "2026-12-30 08:00:01",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -376,9 +382,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "12/30/2026 8:00:00 AM",
-   "last": "12/29/2026 8:00:01 AM",
-   "result": "0"
+   "next": "12/31/2026 8:00:00 AM",
+   "last": "12/30/2026 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
@@ -1008,7 +1014,7 @@
  ],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 2361,
+  "yt_views": 489,
   "tt_views": null,
   "ig_views": null
  }
