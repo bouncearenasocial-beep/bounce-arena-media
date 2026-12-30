@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:05:02-08:00",
+ "updated": "2026-12-30T13:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 179163,
@@ -29,7 +29,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 80,
+    "views": 82,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -39,7 +39,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 34,
+    "views": 36,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -49,7 +49,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 999,
+    "views": 998,
     "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -59,7 +59,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 943,
+    "views": 946,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -69,7 +69,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 1017,
+    "views": 1016,
     "likes": 3,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
@@ -79,7 +79,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1116,
+    "views": 1117,
     "likes": 5,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -89,7 +89,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 924,
+    "views": 925,
     "likes": 5,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -150,7 +150,7 @@
    {
     "game": "ring_battle",
     "videos": 15,
-    "views": 15005,
+    "views": 15004,
     "likes": 147,
     "watched": 73.1,
     "avg_views": 1000
@@ -166,7 +166,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24186,
+    "views": 24187,
     "likes": 240,
     "watched": 55.5,
     "avg_views": 896
@@ -174,10 +174,10 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5212,
+    "views": 5211,
     "likes": 46,
     "watched": 45.3,
-    "avg_views": 869
+    "avg_views": 868
    },
    {
     "game": "ball_battle",
@@ -206,7 +206,7 @@
    {
     "game": "turf_war",
     "videos": 36,
-    "views": 22155,
+    "views": 22151,
     "likes": 160,
     "watched": 49.8,
     "avg_views": 615
@@ -214,7 +214,7 @@
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12296,
+    "views": 12297,
     "likes": 77,
     "watched": 55.2,
     "avg_views": 455
@@ -222,7 +222,7 @@
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 2230,
+    "views": 2231,
     "likes": 15,
     "watched": 74.7,
     "avg_views": 446
@@ -369,7 +369,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 2920
+  "last_48h": 2926
  },
  "social": null,
  "social_age_h": null,
