@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-30T13:05:02-08:00",
+ "updated": "2026-12-30T14:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 179163,
-  "videos": 267,
+  "videos": 268,
   "recent": [
+   {
+    "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
+    "game": "algo_war",
+    "published": "2026-12-30T22:00:09Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "63ce9S890Is",
+    "url": "https://youtube.com/watch?v=63ce9S890Is"
+   },
    {
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
@@ -29,7 +39,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 82,
+    "views": 88,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -49,7 +59,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 998,
+    "views": 999,
     "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "KFPNWtEPlis",
     "url": "https://youtube.com/watch?v=KFPNWtEPlis"
-   },
-   {
-    "title": "2 Hour Sleep Visualizer \ud83c\udf19 Calm Drifting Lights, Soft Chimes & Ambient Pads",
-    "game": "other",
-    "published": "2026-12-27T04:00:10Z",
-    "views": 16,
-    "likes": 0,
-    "comments": 0,
-    "id": "4TRNhV_97WY",
-    "url": "https://youtube.com/watch?v=4TRNhV_97WY"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-30T22:00:00Z",
-    "game": "algo_war",
-    "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0"
-   },
    {
     "time": "2026-12-31T03:00:00Z",
     "game": "ring_battle",
@@ -164,20 +159,20 @@
     "avg_views": 954
    },
    {
+    "game": "ring_escape",
+    "videos": 6,
+    "views": 5212,
+    "likes": 46,
+    "watched": 45.3,
+    "avg_views": 869
+   },
+   {
     "game": "algo_war",
-    "videos": 27,
+    "videos": 28,
     "views": 24187,
     "likes": 240,
     "watched": 55.5,
-    "avg_views": 896
-   },
-   {
-    "game": "ring_escape",
-    "videos": 6,
-    "views": 5211,
-    "likes": 46,
-    "watched": 45.3,
-    "avg_views": 868
+    "avg_views": 864
    },
    {
     "game": "ball_battle",
@@ -214,10 +209,10 @@
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12297,
+    "views": 12302,
     "likes": 77,
     "watched": 55.2,
-    "avg_views": 455
+    "avg_views": 456
    },
    {
     "game": "maze_race",
@@ -369,7 +364,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 2926
+  "last_48h": 1987
  },
  "social": null,
  "social_age_h": null,
