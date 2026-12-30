@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:05:02-08:00",
+ "updated": "2026-12-29T16:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 177826,
@@ -19,7 +19,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 12,
+    "views": 19,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -39,7 +39,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 918,
+    "views": 919,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -119,7 +119,7 @@
     "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
     "game": "algo_war",
     "published": "2026-12-26T22:00:16Z",
-    "views": 819,
+    "views": 820,
     "likes": 4,
     "comments": 0,
     "id": "vS9t8rNBgvU",
@@ -161,7 +161,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24272,
+    "views": 24274,
     "likes": 249,
     "watched": 56.6,
     "avg_views": 899
@@ -201,10 +201,10 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22066,
+    "views": 22074,
     "likes": 160,
     "watched": 49.6,
-    "avg_views": 630
+    "avg_views": 631
    },
    {
     "game": "brain_teaser",
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 3982
+  "last_48h": 3990
  },
  "social": null,
  "social_age_h": null,
