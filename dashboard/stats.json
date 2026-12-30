@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:05:02-08:00",
+ "updated": "2026-12-30T04:05:01-08:00",
  "youtube": {
   "subs": 116,
   "views": 178315,
@@ -9,8 +9,8 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 468,
-    "likes": 0,
+    "views": 541,
+    "likes": 1,
     "comments": 0,
     "id": "MfG2SRfTGTs",
     "url": "https://youtube.com/watch?v=MfG2SRfTGTs"
@@ -155,10 +155,10 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4376,
-    "likes": 26,
+    "views": 4449,
+    "likes": 27,
     "watched": 55.7,
-    "avg_views": 875
+    "avg_views": 890
    },
    {
     "game": "ring_escape",
@@ -179,10 +179,10 @@
    {
     "game": "tournament",
     "videos": 26,
-    "views": 17770,
+    "views": 17771,
     "likes": 188,
     "watched": 48.1,
-    "avg_views": 683
+    "avg_views": 684
    },
    {
     "game": "paint_war",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 3519
+  "last_48h": 3592
  },
  "social": null,
  "social_age_h": null,
