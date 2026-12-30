@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:05:02-08:00",
+ "updated": "2026-12-30T09:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 178315,
@@ -39,7 +39,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 997,
+    "views": 998,
     "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -131,6 +131,16 @@
     "time": "2026-12-30T18:00:00Z",
     "game": "turf_war",
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition"
+   },
+   {
+    "time": "2026-12-30T22:00:00Z",
+    "game": "algo_war",
+    "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0"
+   },
+   {
+    "time": "2026-12-31T03:00:00Z",
+    "game": "ring_battle",
+    "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition"
    }
   ],
   "by_game": [
@@ -144,11 +154,11 @@
    },
    {
     "game": "ring_battle",
-    "videos": 14,
-    "views": 13917,
-    "likes": 139,
-    "watched": 73.5,
-    "avg_views": 994
+    "videos": 15,
+    "views": 15011,
+    "likes": 147,
+    "watched": 73.1,
+    "avg_views": 1001
    },
    {
     "game": "squish_split",
@@ -160,19 +170,19 @@
    },
    {
     "game": "algo_war",
-    "videos": 28,
-    "views": 25295,
-    "likes": 259,
-    "watched": 56.5,
-    "avg_views": 903
+    "videos": 27,
+    "views": 24202,
+    "likes": 240,
+    "watched": 55.7,
+    "avg_views": 896
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5211,
+    "views": 5212,
     "likes": 45,
     "watched": 46.0,
-    "avg_views": 868
+    "avg_views": 869
    },
    {
     "game": "ball_battle",
@@ -184,24 +194,24 @@
    },
    {
     "game": "tournament",
-    "videos": 25,
-    "views": 17357,
-    "likes": 180,
+    "videos": 24,
+    "views": 16303,
+    "likes": 166,
     "watched": 48.0,
-    "avg_views": 694
+    "avg_views": 679
    },
    {
     "game": "paint_war",
-    "videos": 10,
-    "views": 6490,
-    "likes": 38,
-    "watched": 56.7,
-    "avg_views": 649
+    "videos": 9,
+    "views": 6031,
+    "likes": 34,
+    "watched": 55.4,
+    "avg_views": 670
    },
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22183,
+    "views": 22182,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 634
@@ -224,10 +234,10 @@
    },
    {
     "game": "weekly_compilation",
-    "videos": 9,
-    "views": 42,
+    "videos": 10,
+    "views": 54,
     "likes": 0,
-    "watched": 6.0,
+    "watched": 5.0,
     "avg_views": 5
    }
   ],
@@ -359,14 +369,14 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 3944
+  "last_48h": 3945
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
    "start": "2026-12-30 08:00:01",
-   "done": false,
+   "done": true,
    "failures": 0
   },
   "sleep": {
@@ -384,7 +394,7 @@
   "Bounce Arena Daily": {
    "next": "12/31/2026 8:00:00 AM",
    "last": "12/30/2026 8:00:01 AM",
-   "result": "267009"
+   "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/2/2027 12:00:00 AM",
