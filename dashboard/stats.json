@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:05:02-08:00",
+ "updated": "2026-12-30T00:05:01-08:00",
  "youtube": {
   "subs": 116,
   "views": 178315,
@@ -9,7 +9,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 2,
+    "views": 315,
     "likes": 0,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -19,7 +19,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 56,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -29,7 +29,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 26,
+    "views": 32,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -49,7 +49,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 920,
+    "views": 942,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -139,7 +139,7 @@
    {
     "game": "ring_battle",
     "videos": 15,
-    "views": 15010,
+    "views": 15012,
     "likes": 147,
     "watched": 73.1,
     "avg_views": 1001
@@ -147,10 +147,10 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24294,
+    "views": 24319,
     "likes": 249,
     "watched": 56.6,
-    "avg_views": 900
+    "avg_views": 901
    },
    {
     "game": "ring_escape",
@@ -163,7 +163,7 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9316,
+    "views": 9317,
     "likes": 78,
     "watched": 52.5,
     "avg_views": 847
@@ -171,10 +171,10 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 3909,
+    "views": 4223,
     "likes": 26,
     "watched": 55.7,
-    "avg_views": 782
+    "avg_views": 845
    },
    {
     "game": "tournament",
@@ -187,7 +187,7 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6488,
+    "views": 6489,
     "likes": 38,
     "watched": 56.7,
     "avg_views": 649
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22117,
+    "views": 22124,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 632
@@ -203,7 +203,7 @@
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12281,
+    "views": 12284,
     "likes": 77,
     "watched": 55.8,
     "avg_views": 455
@@ -226,11 +226,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-02",
-    "views": 2043,
-    "subs": 1
-   },
    {
     "date": "2026-12-03",
     "views": 2988,
@@ -358,7 +353,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 2959
+  "last_48h": 3301
  },
  "social": null,
  "social_age_h": null,
@@ -1002,6 +997,13 @@
    "total": 178315,
    "views": 2361,
    "new_subs": 2
+  },
+  {
+   "date": "2026-12-30",
+   "subs": 116,
+   "total": 178315,
+   "views": 0,
+   "new_subs": 0
   }
  ],
  "delta_24h": {
