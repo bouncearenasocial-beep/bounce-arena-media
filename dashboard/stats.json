@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:05:02-08:00",
+ "updated": "2026-12-30T11:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 179163,
@@ -9,7 +9,7 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "id": "A-PtS1_3hns",
@@ -19,7 +19,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 836,
+    "views": 862,
     "likes": 4,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -29,7 +29,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 80,
+    "views": 82,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -39,7 +39,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 34,
+    "views": 36,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -79,7 +79,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1116,
+    "views": 1117,
     "likes": 5,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -89,7 +89,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 924,
+    "views": 925,
     "likes": 5,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -109,7 +109,7 @@
     "title": "SHURIKEN vs BOW: Who Takes the Whole Board? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-27T18:00:23Z",
-    "views": 776,
+    "views": 775,
     "likes": 8,
     "comments": 0,
     "id": "KFPNWtEPlis",
@@ -150,7 +150,7 @@
    {
     "game": "ring_battle",
     "videos": 15,
-    "views": 15005,
+    "views": 15004,
     "likes": 147,
     "watched": 73.1,
     "avg_views": 1000
@@ -158,15 +158,15 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4743,
+    "views": 4769,
     "likes": 30,
     "watched": 55.7,
-    "avg_views": 949
+    "avg_views": 954
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24190,
+    "views": 24185,
     "likes": 240,
     "watched": 55.7,
     "avg_views": 896
@@ -198,7 +198,7 @@
    {
     "game": "paint_war",
     "videos": 9,
-    "views": 6029,
+    "views": 6028,
     "likes": 34,
     "watched": 55.4,
     "avg_views": 670
@@ -206,23 +206,23 @@
    {
     "game": "turf_war",
     "videos": 36,
-    "views": 22158,
+    "views": 22156,
     "likes": 160,
     "watched": 49.6,
-    "avg_views": 616
+    "avg_views": 615
    },
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12296,
+    "views": 12300,
     "likes": 77,
     "watched": 55.8,
-    "avg_views": 455
+    "avg_views": 456
    },
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 2230,
+    "views": 2231,
     "likes": 15,
     "watched": 74.4,
     "avg_views": 446
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 174156,
-  "last_48h": 2891
+  "last_48h": 2923
  },
  "social": null,
  "social_age_h": null,
