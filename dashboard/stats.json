@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-29T18:05:02-08:00",
+ "updated": "2026-12-29T19:05:01-08:00",
  "youtube": {
   "subs": 116,
-  "views": 177826,
-  "videos": 265,
+  "views": 178315,
+  "videos": 266,
   "recent": [
+   {
+    "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
+    "game": "squish_split",
+    "published": "2026-12-30T03:00:13Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "MfG2SRfTGTs",
+    "url": "https://youtube.com/watch?v=MfG2SRfTGTs"
+   },
    {
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
@@ -19,7 +29,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 19,
+    "views": 26,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -39,7 +49,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 919,
+    "views": 920,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -114,25 +124,9 @@
     "comments": 0,
     "id": "aPJbNZ5YT9k",
     "url": "https://youtube.com/watch?v=aPJbNZ5YT9k"
-   },
-   {
-    "title": "LIGHTNING + GREEDY vs SPLITTER + SPORES \ud83e\udde0 Which Team Wins?",
-    "game": "algo_war",
-    "published": "2026-12-26T22:00:16Z",
-    "views": 820,
-    "likes": 4,
-    "comments": 0,
-    "id": "vS9t8rNBgvU",
-    "url": "https://youtube.com/watch?v=vS9t8rNBgvU"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2026-12-30T03:00:00Z",
-    "game": "squish_split",
-    "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "glass_break",
@@ -151,17 +145,9 @@
     "avg_views": 1000
    },
    {
-    "game": "squish_split",
-    "videos": 4,
-    "views": 3904,
-    "likes": 26,
-    "watched": 55.7,
-    "avg_views": 976
-   },
-   {
     "game": "algo_war",
     "videos": 27,
-    "views": 24274,
+    "views": 24275,
     "likes": 249,
     "watched": 56.6,
     "avg_views": 899
@@ -183,6 +169,14 @@
     "avg_views": 846
    },
    {
+    "game": "squish_split",
+    "videos": 5,
+    "views": 3904,
+    "likes": 26,
+    "watched": 55.7,
+    "avg_views": 781
+   },
+   {
     "game": "tournament",
     "videos": 26,
     "views": 17766,
@@ -201,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22074,
+    "views": 22081,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 631
@@ -364,7 +358,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 4036
+  "last_48h": 2934
  },
  "social": null,
  "social_age_h": null,
@@ -1005,14 +999,14 @@
   {
    "date": "2026-12-29",
    "subs": 116,
-   "total": 177826,
-   "views": 1872,
+   "total": 178315,
+   "views": 2361,
    "new_subs": 2
   }
  ],
  "delta_24h": {
   "yt_subs": 5,
-  "yt_views": 1872,
+  "yt_views": 2361,
   "tt_views": null,
   "ig_views": null
  }
