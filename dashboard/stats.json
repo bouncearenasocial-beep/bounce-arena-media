@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:05:02-08:00",
+ "updated": "2026-12-29T17:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 177826,
@@ -9,7 +9,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 0,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -19,7 +19,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 19,
+    "views": 24,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -29,7 +29,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 981,
+    "views": 989,
     "likes": 2,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -169,17 +169,17 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5191,
+    "views": 5199,
     "likes": 45,
     "watched": 46.0,
-    "avg_views": 865
+    "avg_views": 866
    },
    {
     "game": "ball_battle",
     "videos": 11,
     "views": 9311,
     "likes": 78,
-    "watched": 52.4,
+    "watched": 52.5,
     "avg_views": 846
    },
    {
@@ -201,7 +201,7 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22074,
+    "views": 22079,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 631
@@ -209,10 +209,10 @@
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12208,
+    "views": 12246,
     "likes": 77,
     "watched": 55.8,
-    "avg_views": 452
+    "avg_views": 454
    },
    {
     "game": "maze_race",
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 3990
+  "last_48h": 4041
  },
  "social": null,
  "social_age_h": null,
