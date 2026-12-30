@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:05:01-08:00",
+ "updated": "2026-12-29T20:05:01-08:00",
  "youtube": {
   "subs": 116,
   "views": 178315,
@@ -9,7 +9,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -131,50 +131,50 @@
    {
     "game": "glass_break",
     "videos": 10,
-    "views": 10045,
+    "views": 10050,
     "likes": 80,
     "watched": 49.2,
-    "avg_views": 1004
+    "avg_views": 1005
    },
    {
     "game": "ring_battle",
     "videos": 15,
-    "views": 15003,
+    "views": 15008,
     "likes": 147,
     "watched": 73.1,
-    "avg_views": 1000
+    "avg_views": 1001
    },
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24275,
+    "views": 24287,
     "likes": 249,
     "watched": 56.6,
-    "avg_views": 899
+    "avg_views": 900
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5199,
+    "views": 5201,
     "likes": 45,
     "watched": 46.0,
-    "avg_views": 866
+    "avg_views": 867
    },
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9311,
+    "views": 9315,
     "likes": 78,
     "watched": 52.5,
-    "avg_views": 846
+    "avg_views": 847
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 3904,
+    "views": 3909,
     "likes": 26,
     "watched": 55.7,
-    "avg_views": 781
+    "avg_views": 782
    },
    {
     "game": "tournament",
@@ -187,23 +187,23 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6484,
+    "views": 6487,
     "likes": 38,
     "watched": 56.7,
-    "avg_views": 648
+    "avg_views": 649
    },
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22081,
+    "views": 22108,
     "likes": 160,
     "watched": 49.6,
-    "avg_views": 631
+    "avg_views": 632
    },
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12246,
+    "views": 12259,
     "likes": 77,
     "watched": 55.8,
     "avg_views": 454
@@ -211,7 +211,7 @@
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 2224,
+    "views": 2225,
     "likes": 15,
     "watched": 74.4,
     "avg_views": 445
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 2934
+  "last_48h": 2936
  },
  "social": null,
  "social_age_h": null,
