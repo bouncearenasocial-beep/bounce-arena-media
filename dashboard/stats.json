@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:05:01-08:00",
+ "updated": "2026-12-29T21:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 178315,
@@ -19,7 +19,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 38,
+    "views": 56,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -131,7 +131,7 @@
    {
     "game": "glass_break",
     "videos": 10,
-    "views": 10050,
+    "views": 10051,
     "likes": 80,
     "watched": 49.2,
     "avg_views": 1005
@@ -139,7 +139,7 @@
    {
     "game": "ring_battle",
     "videos": 15,
-    "views": 15008,
+    "views": 15010,
     "likes": 147,
     "watched": 73.1,
     "avg_views": 1001
@@ -147,7 +147,7 @@
    {
     "game": "algo_war",
     "videos": 27,
-    "views": 24287,
+    "views": 24292,
     "likes": 249,
     "watched": 56.6,
     "avg_views": 900
@@ -155,7 +155,7 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5201,
+    "views": 5203,
     "likes": 45,
     "watched": 46.0,
     "avg_views": 867
@@ -163,7 +163,7 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9315,
+    "views": 9316,
     "likes": 78,
     "watched": 52.5,
     "avg_views": 847
@@ -179,7 +179,7 @@
    {
     "game": "tournament",
     "videos": 26,
-    "views": 17766,
+    "views": 17770,
     "likes": 188,
     "watched": 48.1,
     "avg_views": 683
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 35,
-    "views": 22108,
+    "views": 22114,
     "likes": 160,
     "watched": 49.6,
     "avg_views": 632
@@ -203,15 +203,15 @@
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12259,
+    "views": 12280,
     "likes": 77,
     "watched": 55.8,
-    "avg_views": 454
+    "avg_views": 455
    },
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 2225,
+    "views": 2226,
     "likes": 15,
     "watched": 74.4,
     "avg_views": 445
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 174301,
-  "last_48h": 2936
+  "last_48h": 2954
  },
  "social": null,
  "social_age_h": null,
@@ -1005,7 +1005,7 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 5,
+  "yt_subs": 4,
   "yt_views": 2361,
   "tt_views": null,
   "ig_views": null
