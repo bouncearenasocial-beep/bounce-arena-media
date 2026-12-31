@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:05:02-08:00",
+ "updated": "2026-12-30T16:05:02-08:00",
  "youtube": {
   "subs": 116,
   "views": 179163,
@@ -19,7 +19,7 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 2,
+    "views": 64,
     "likes": 0,
     "comments": 0,
     "id": "A-PtS1_3hns",
@@ -59,7 +59,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 1000,
+    "views": 999,
     "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -69,7 +69,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 944,
+    "views": 946,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -161,7 +161,7 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5213,
+    "views": 5212,
     "likes": 46,
     "watched": 45.3,
     "avg_views": 869
@@ -169,7 +169,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24196,
+    "views": 24198,
     "likes": 240,
     "watched": 55.5,
     "avg_views": 864
@@ -201,10 +201,10 @@
    {
     "game": "turf_war",
     "videos": 36,
-    "views": 22151,
+    "views": 22213,
     "likes": 160,
     "watched": 49.8,
-    "avg_views": 615
+    "avg_views": 617
    },
    {
     "game": "brain_teaser",
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 1999
+  "last_48h": 2060
  },
  "social": null,
  "social_age_h": null,
