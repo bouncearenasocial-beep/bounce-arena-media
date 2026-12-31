@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:05:02-08:00",
+ "updated": "2026-12-31T05:05:02-08:00",
  "youtube": {
   "subs": 117,
   "views": 179505,
@@ -9,7 +9,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 283,
+    "views": 319,
     "likes": 3,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -19,7 +19,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-30T22:00:09Z",
-    "views": 74,
+    "views": 75,
     "likes": 0,
     "comments": 0,
     "id": "63ce9S890Is",
@@ -29,8 +29,8 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 175,
-    "likes": 1,
+    "views": 209,
+    "likes": 2,
     "comments": 0,
     "id": "A-PtS1_3hns",
     "url": "https://youtube.com/watch?v=A-PtS1_3hns"
@@ -39,7 +39,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 873,
+    "views": 886,
     "likes": 4,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -59,7 +59,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 43,
+    "views": 44,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -69,7 +69,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 1002,
+    "views": 1003,
     "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -79,7 +79,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 949,
+    "views": 950,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -137,25 +137,25 @@
     "avg_views": 1005
    },
    {
-    "game": "ring_battle",
-    "videos": 16,
-    "views": 15290,
-    "likes": 150,
-    "watched": 73.1,
-    "avg_views": 956
-   },
-   {
     "game": "squish_split",
     "videos": 5,
-    "views": 4781,
+    "views": 4794,
     "likes": 30,
     "watched": 55.7,
-    "avg_views": 956
+    "avg_views": 959
+   },
+   {
+    "game": "ring_battle",
+    "videos": 16,
+    "views": 15326,
+    "likes": 150,
+    "watched": 73.1,
+    "avg_views": 958
    },
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5215,
+    "views": 5216,
     "likes": 46,
     "watched": 45.3,
     "avg_views": 869
@@ -163,7 +163,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24271,
+    "views": 24275,
     "likes": 240,
     "watched": 55.5,
     "avg_views": 867
@@ -195,10 +195,10 @@
    {
     "game": "turf_war",
     "videos": 36,
-    "views": 22333,
-    "likes": 161,
+    "views": 22368,
+    "likes": 162,
     "watched": 49.8,
-    "avg_views": 620
+    "avg_views": 621
    },
    {
     "game": "brain_teaser",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 1548
+  "last_48h": 1633
  },
  "social": null,
  "social_age_h": null,
