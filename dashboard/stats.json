@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:05:02-08:00",
+ "updated": "2026-12-31T09:05:03-08:00",
  "youtube": {
   "subs": 118,
   "views": 180001,
@@ -9,8 +9,8 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 411,
-    "likes": 4,
+    "views": 420,
+    "likes": 5,
     "comments": 0,
     "id": "hhMcEbdV4V4",
     "url": "https://youtube.com/watch?v=hhMcEbdV4V4"
@@ -155,8 +155,8 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15418,
-    "likes": 151,
+    "views": 15427,
+    "likes": 152,
     "watched": 73.1,
     "avg_views": 964
    },
@@ -369,7 +369,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 1826
+  "last_48h": 1835
  },
  "social": null,
  "social_age_h": null,
@@ -1031,7 +1031,7 @@
  ],
  "delta_24h": {
   "yt_subs": 2,
-  "yt_views": 1686,
+  "yt_views": 838,
   "tt_views": null,
   "ig_views": null
  }
