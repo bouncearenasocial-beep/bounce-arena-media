@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:05:02-08:00",
+ "updated": "2026-12-30T23:05:03-08:00",
  "youtube": {
   "subs": 116,
   "views": 179505,
@@ -9,7 +9,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 66,
+    "views": 97,
     "likes": 1,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -19,7 +19,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-30T22:00:09Z",
-    "views": 70,
+    "views": 71,
     "likes": 0,
     "comments": 0,
     "id": "63ce9S890Is",
@@ -29,7 +29,7 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 85,
+    "views": 103,
     "likes": 0,
     "comments": 0,
     "id": "A-PtS1_3hns",
@@ -89,7 +89,7 @@
     "title": "BOMBER or CANNON? Every Bounce Steals a Tile \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-28T18:00:28Z",
-    "views": 1016,
+    "views": 1017,
     "likes": 3,
     "comments": 1,
     "id": "4Vj8ZIxR8Xg",
@@ -147,10 +147,10 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15073,
+    "views": 15104,
     "likes": 148,
     "watched": 73.1,
-    "avg_views": 942
+    "avg_views": 944
    },
    {
     "game": "ring_escape",
@@ -163,7 +163,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24267,
+    "views": 24268,
     "likes": 240,
     "watched": 55.5,
     "avg_views": 867
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 36,
-    "views": 22241,
+    "views": 22260,
     "likes": 160,
     "watched": 49.8,
     "avg_views": 618
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 1226
+  "last_48h": 1276
  },
  "social": null,
  "social_age_h": null,
