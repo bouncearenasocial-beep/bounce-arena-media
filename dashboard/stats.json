@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:05:02-08:00",
+ "updated": "2026-12-30T17:05:03-08:00",
  "youtube": {
   "subs": 116,
   "views": 179163,
@@ -39,7 +39,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 88,
+    "views": 92,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -59,7 +59,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 999,
+    "views": 1000,
     "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -69,7 +69,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 946,
+    "views": 947,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -161,7 +161,7 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5212,
+    "views": 5213,
     "likes": 46,
     "watched": 45.3,
     "avg_views": 869
@@ -169,7 +169,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24198,
+    "views": 24199,
     "likes": 240,
     "watched": 55.5,
     "avg_views": 864
@@ -195,7 +195,7 @@
     "videos": 9,
     "views": 6028,
     "likes": 34,
-    "watched": 55.4,
+    "watched": 55.5,
     "avg_views": 670
    },
    {
@@ -209,7 +209,7 @@
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12302,
+    "views": 12306,
     "likes": 77,
     "watched": 55.2,
     "avg_views": 456
@@ -219,7 +219,7 @@
     "videos": 5,
     "views": 2232,
     "likes": 15,
-    "watched": 74.7,
+    "watched": 74.8,
     "avg_views": 446
    },
    {
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 2060
+  "last_48h": 2065
  },
  "social": null,
  "social_age_h": null,
