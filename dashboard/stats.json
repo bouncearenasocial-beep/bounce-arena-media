@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T02:05:02-08:00",
+ "updated": "2026-12-31T03:05:02-08:00",
  "youtube": {
-  "subs": 116,
+  "subs": 117,
   "views": 179505,
   "videos": 269,
   "recent": [
@@ -9,7 +9,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 186,
+    "views": 188,
     "likes": 1,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -19,7 +19,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-30T22:00:09Z",
-    "views": 71,
+    "views": 74,
     "likes": 0,
     "comments": 0,
     "id": "63ce9S890Is",
@@ -29,8 +29,8 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 123,
-    "likes": 0,
+    "views": 155,
+    "likes": 1,
     "comments": 0,
     "id": "A-PtS1_3hns",
     "url": "https://youtube.com/watch?v=A-PtS1_3hns"
@@ -147,7 +147,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15193,
+    "views": 15195,
     "likes": 148,
     "watched": 73.1,
     "avg_views": 950
@@ -163,7 +163,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24268,
+    "views": 24271,
     "likes": 240,
     "watched": 55.5,
     "avg_views": 867
@@ -195,10 +195,10 @@
    {
     "game": "turf_war",
     "videos": 36,
-    "views": 22281,
-    "likes": 160,
+    "views": 22313,
+    "likes": 161,
     "watched": 49.8,
-    "avg_views": 619
+    "avg_views": 620
    },
    {
     "game": "brain_teaser",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 1396
+  "last_48h": 1433
  },
  "social": null,
  "social_age_h": null,
@@ -1007,14 +1007,14 @@
   },
   {
    "date": "2026-12-31",
-   "subs": 116,
+   "subs": 117,
    "total": 179505,
    "views": 0,
-   "new_subs": 0
+   "new_subs": 1
   }
  ],
  "delta_24h": {
-  "yt_subs": 0,
+  "yt_subs": 1,
   "yt_views": 1190,
   "tt_views": null,
   "ig_views": null
