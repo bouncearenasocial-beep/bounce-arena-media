@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-31T13:05:02-08:00",
+ "updated": "2026-12-31T14:05:02-08:00",
  "youtube": {
   "subs": 118,
   "views": 180001,
-  "videos": 270,
+  "videos": 271,
   "recent": [
+   {
+    "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
+    "game": "brain_teaser",
+    "published": "2026-12-31T22:00:36Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "GTcs9JxpkIk",
+    "url": "https://youtube.com/watch?v=GTcs9JxpkIk"
+   },
    {
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 35,
+    "views": 33,
     "likes": 1,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
@@ -19,7 +29,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 632,
+    "views": 685,
     "likes": 5,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -29,7 +39,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-30T22:00:09Z",
-    "views": 86,
+    "views": 87,
     "likes": 0,
     "comments": 0,
     "id": "63ce9S890Is",
@@ -39,7 +49,7 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 300,
+    "views": 408,
     "likes": 4,
     "comments": 0,
     "id": "A-PtS1_3hns",
@@ -49,7 +59,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 911,
+    "views": 912,
     "likes": 4,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -59,7 +69,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 111,
+    "views": 104,
     "likes": 1,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -89,7 +99,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 952,
+    "views": 951,
     "likes": 8,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -109,29 +119,14 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1119,
+    "views": 1120,
     "likes": 5,
     "comments": 0,
     "id": "rXJKa7BbWH0",
     "url": "https://youtube.com/watch?v=rXJKa7BbWH0"
-   },
-   {
-    "title": "Find the Different Color \ud83d\udc40 3 Levels",
-    "game": "brain_teaser",
-    "published": "2026-12-27T22:00:14Z",
-    "views": 926,
-    "likes": 5,
-    "comments": 0,
-    "id": "hJK7GOg_YnE",
-    "url": "https://youtube.com/watch?v=hJK7GOg_YnE"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-31T22:00:00Z",
-    "game": "brain_teaser",
-    "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40"
-   },
    {
     "time": "2027-01-01T03:00:00Z",
     "game": "paint_war",
@@ -150,15 +145,15 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15639,
+    "views": 15692,
     "likes": 152,
     "watched": 73.1,
-    "avg_views": 977
+    "avg_views": 981
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4819,
+    "views": 4820,
     "likes": 30,
     "watched": 54.6,
     "avg_views": 964
@@ -206,26 +201,26 @@
    {
     "game": "turf_war",
     "videos": 37,
-    "views": 22499,
+    "views": 22605,
     "likes": 165,
     "watched": 49.7,
-    "avg_views": 608
-   },
-   {
-    "game": "brain_teaser",
-    "videos": 27,
-    "views": 12328,
-    "likes": 78,
-    "watched": 55.4,
-    "avg_views": 457
+    "avg_views": 611
    },
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 2233,
+    "views": 2234,
     "likes": 15,
     "watched": 74.8,
     "avg_views": 447
+   },
+   {
+    "game": "brain_teaser",
+    "videos": 28,
+    "views": 12321,
+    "likes": 78,
+    "watched": 55.4,
+    "avg_views": 440
    },
    {
     "game": "weekly_compilation",
@@ -369,7 +364,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 2075
+  "last_48h": 2125
  },
  "social": null,
  "social_age_h": null,
