@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:05:03-08:00",
+ "updated": "2026-12-30T18:05:01-08:00",
  "youtube": {
   "subs": 116,
   "views": 179163,
@@ -19,7 +19,7 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 64,
+    "views": 85,
     "likes": 0,
     "comments": 0,
     "id": "A-PtS1_3hns",
@@ -99,7 +99,7 @@
     "title": "Find the Different Color \ud83d\udc40 3 Levels",
     "game": "brain_teaser",
     "published": "2026-12-27T22:00:14Z",
-    "views": 925,
+    "views": 926,
     "likes": 5,
     "comments": 0,
     "id": "hJK7GOg_YnE",
@@ -201,15 +201,15 @@
    {
     "game": "turf_war",
     "videos": 36,
-    "views": 22213,
+    "views": 22234,
     "likes": 160,
     "watched": 49.8,
-    "avg_views": 617
+    "avg_views": 618
    },
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12306,
+    "views": 12307,
     "likes": 77,
     "watched": 55.2,
     "avg_views": 456
@@ -364,7 +364,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 2065
+  "last_48h": 2086
  },
  "social": null,
  "social_age_h": null,
