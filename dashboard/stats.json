@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T19:05:01-08:00",
+ "updated": "2026-12-30T21:05:03-08:00",
  "youtube": {
   "subs": 116,
-  "views": 179163,
+  "views": 179505,
   "videos": 269,
   "recent": [
    {
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -19,7 +19,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-30T22:00:09Z",
-    "views": 63,
+    "views": 70,
     "likes": 0,
     "comments": 0,
     "id": "63ce9S890Is",
@@ -49,7 +49,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 97,
+    "views": 100,
     "likes": 0,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -59,7 +59,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 36,
+    "views": 43,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -69,7 +69,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 1000,
+    "views": 1002,
     "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -79,7 +79,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 947,
+    "views": 949,
     "likes": 7,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -99,7 +99,7 @@
     "title": "Who Escapes the Lava Maze First? \ud83d\udd25",
     "game": "maze_race",
     "published": "2026-12-28T03:00:09Z",
-    "views": 1118,
+    "views": 1119,
     "likes": 5,
     "comments": 0,
     "id": "rXJKa7BbWH0",
@@ -131,7 +131,7 @@
    {
     "game": "glass_break",
     "videos": 10,
-    "views": 10048,
+    "views": 10049,
     "likes": 80,
     "watched": 49.1,
     "avg_views": 1005
@@ -139,7 +139,7 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4769,
+    "views": 4770,
     "likes": 30,
     "watched": 55.7,
     "avg_views": 954
@@ -147,7 +147,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15004,
+    "views": 15014,
     "likes": 147,
     "watched": 73.1,
     "avg_views": 938
@@ -155,7 +155,7 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5213,
+    "views": 5215,
     "likes": 46,
     "watched": 45.3,
     "avg_views": 869
@@ -163,15 +163,15 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24251,
+    "views": 24267,
     "likes": 240,
     "watched": 55.5,
-    "avg_views": 866
+    "avg_views": 867
    },
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 9317,
+    "views": 9319,
     "likes": 78,
     "watched": 52.4,
     "avg_views": 847
@@ -187,7 +187,7 @@
    {
     "game": "paint_war",
     "videos": 9,
-    "views": 6028,
+    "views": 6029,
     "likes": 34,
     "watched": 55.5,
     "avg_views": 670
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 36,
-    "views": 22234,
+    "views": 22241,
     "likes": 160,
     "watched": 49.8,
     "avg_views": 618
@@ -203,7 +203,7 @@
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12312,
+    "views": 12316,
     "likes": 77,
     "watched": 55.2,
     "avg_views": 456
@@ -211,10 +211,10 @@
    {
     "game": "maze_race",
     "videos": 5,
-    "views": 2232,
+    "views": 2233,
     "likes": 15,
     "watched": 74.8,
-    "avg_views": 446
+    "avg_views": 447
    },
    {
     "game": "weekly_compilation",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 177542,
-  "last_48h": 1143
+  "last_48h": 1167
  },
  "social": null,
  "social_age_h": null,
@@ -1006,14 +1006,14 @@
   {
    "date": "2026-12-30",
    "subs": 116,
-   "total": 179163,
-   "views": 848,
+   "total": 179505,
+   "views": 1190,
    "new_subs": 0
   }
  ],
  "delta_24h": {
   "yt_subs": 0,
-  "yt_views": 848,
+  "yt_views": 1190,
   "tt_views": null,
   "ig_views": null
  }
