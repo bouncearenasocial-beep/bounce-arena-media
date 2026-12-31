@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-31T09:05:03-08:00",
+ "updated": "2026-12-31T10:05:02-08:00",
  "youtube": {
   "subs": 118,
   "views": 180001,
-  "videos": 269,
+  "videos": 270,
   "recent": [
+   {
+    "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
+    "game": "turf_war",
+    "published": "2026-12-31T18:00:06Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "2E6ZNGOsS7s",
+    "url": "https://youtube.com/watch?v=2E6ZNGOsS7s"
+   },
    {
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 420,
+    "views": 454,
     "likes": 5,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -19,7 +29,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-30T22:00:09Z",
-    "views": 78,
+    "views": 82,
     "likes": 0,
     "comments": 0,
     "id": "63ce9S890Is",
@@ -29,8 +39,8 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 279,
-    "likes": 3,
+    "views": 300,
+    "likes": 4,
     "comments": 0,
     "id": "A-PtS1_3hns",
     "url": "https://youtube.com/watch?v=A-PtS1_3hns"
@@ -39,7 +49,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 910,
+    "views": 911,
     "likes": 4,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -49,7 +59,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 101,
+    "views": 104,
     "likes": 1,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -59,7 +69,7 @@
     "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8",
     "game": "turf_war",
     "published": "2026-12-29T18:00:34Z",
-    "views": 47,
+    "views": 48,
     "likes": 1,
     "comments": 0,
     "id": "hH6a7FXChe0",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "hJK7GOg_YnE",
     "url": "https://youtube.com/watch?v=hJK7GOg_YnE"
-   },
-   {
-    "title": "Bounce Arena Weekly #11: 21 Battles, Races & Showdowns \ud83c\udfc6",
-    "game": "weekly_compilation",
-    "published": "2026-12-27T20:00:33Z",
-    "views": 2,
-    "likes": 0,
-    "comments": 0,
-    "id": "fdBJNRHlalw",
-    "url": "https://youtube.com/watch?v=fdBJNRHlalw"
    }
   ],
   "upcoming": [
-   {
-    "time": "2026-12-31T18:00:00Z",
-    "game": "turf_war",
-    "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition"
-   },
    {
     "time": "2026-12-31T22:00:00Z",
     "game": "brain_teaser",
@@ -155,15 +150,15 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15427,
+    "views": 15461,
     "likes": 152,
     "watched": 73.1,
-    "avg_views": 964
+    "avg_views": 966
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4818,
+    "views": 4819,
     "likes": 30,
     "watched": 55.7,
     "avg_views": 964
@@ -179,7 +174,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24279,
+    "views": 24285,
     "likes": 241,
     "watched": 55.5,
     "avg_views": 867
@@ -210,16 +205,16 @@
    },
    {
     "game": "turf_war",
-    "videos": 36,
-    "views": 22441,
-    "likes": 163,
+    "videos": 37,
+    "views": 22463,
+    "likes": 164,
     "watched": 49.8,
-    "avg_views": 623
+    "avg_views": 607
    },
    {
     "game": "brain_teaser",
     "videos": 27,
-    "views": 12318,
+    "views": 12321,
     "likes": 78,
     "watched": 55.2,
     "avg_views": 456
@@ -241,135 +236,9 @@
     "avg_views": 4
    }
   ],
-  "daily": [
-   {
-    "date": "2026-12-04",
-    "views": 1509,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-05",
-    "views": 1536,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-06",
-    "views": 2541,
-    "subs": 3
-   },
-   {
-    "date": "2026-12-07",
-    "views": 522,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-08",
-    "views": 361,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-09",
-    "views": 1339,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-10",
-    "views": 1532,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-11",
-    "views": 3177,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-12",
-    "views": 2518,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-13",
-    "views": 2698,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-14",
-    "views": 2099,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-15",
-    "views": 1176,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-16",
-    "views": 3395,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-17",
-    "views": 1157,
-    "subs": 0
-   },
-   {
-    "date": "2026-12-18",
-    "views": 3110,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-19",
-    "views": 3583,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-20",
-    "views": 3173,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-21",
-    "views": 1602,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-22",
-    "views": 1656,
-    "subs": 3
-   },
-   {
-    "date": "2026-12-23",
-    "views": 1938,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-24",
-    "views": 2248,
-    "subs": 3
-   },
-   {
-    "date": "2026-12-25",
-    "views": 2502,
-    "subs": 4
-   },
-   {
-    "date": "2026-12-26",
-    "views": 1834,
-    "subs": 1
-   },
-   {
-    "date": "2026-12-27",
-    "views": 3114,
-    "subs": 2
-   },
-   {
-    "date": "2026-12-28",
-    "views": 3386,
-    "subs": 6
-   }
-  ],
+  "daily": [],
   "views_90d": 177542,
-  "last_48h": 1835
+  "last_48h": 1851
  },
  "social": null,
  "social_age_h": null,
