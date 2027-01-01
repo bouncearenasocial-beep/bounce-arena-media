@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:05:02-08:00",
+ "updated": "2026-12-31T22:05:01-08:00",
  "youtube": {
   "subs": 118,
   "views": 180001,
@@ -9,8 +9,8 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 122,
-    "likes": 1,
+    "views": 164,
+    "likes": 4,
     "comments": 0,
     "id": "_IZURVOF5oo",
     "url": "https://youtube.com/watch?v=_IZURVOF5oo"
@@ -29,7 +29,7 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 76,
+    "views": 95,
     "likes": 1,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
@@ -39,8 +39,8 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 839,
-    "likes": 5,
+    "views": 856,
+    "likes": 6,
     "comments": 0,
     "id": "hhMcEbdV4V4",
     "url": "https://youtube.com/watch?v=hhMcEbdV4V4"
@@ -49,7 +49,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-30T22:00:09Z",
-    "views": 97,
+    "views": 99,
     "likes": 0,
     "comments": 0,
     "id": "63ce9S890Is",
@@ -59,7 +59,7 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 480,
+    "views": 501,
     "likes": 5,
     "comments": 0,
     "id": "A-PtS1_3hns",
@@ -99,7 +99,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 1009,
+    "views": 1010,
     "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -109,7 +109,7 @@
     "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
     "game": "algo_war",
     "published": "2026-12-28T22:00:29Z",
-    "views": 957,
+    "views": 958,
     "likes": 8,
     "comments": 0,
     "id": "oTauhv6RO9g",
@@ -139,10 +139,10 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15846,
-    "likes": 152,
+    "views": 15863,
+    "likes": 153,
     "watched": 73.1,
-    "avg_views": 990
+    "avg_views": 991
    },
    {
     "game": "squish_split",
@@ -155,7 +155,7 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5222,
+    "views": 5223,
     "likes": 46,
     "watched": 44.7,
     "avg_views": 870
@@ -163,7 +163,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24306,
+    "views": 24309,
     "likes": 241,
     "watched": 55.4,
     "avg_views": 868
@@ -187,18 +187,18 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6151,
-    "likes": 35,
+    "views": 6193,
+    "likes": 38,
     "watched": 55.4,
-    "avg_views": 615
+    "avg_views": 619
    },
    {
     "game": "turf_war",
     "videos": 37,
-    "views": 22722,
+    "views": 22762,
     "likes": 167,
     "watched": 49.7,
-    "avg_views": 614
+    "avg_views": 615
    },
    {
     "game": "brain_teaser",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 1836
+  "last_48h": 1937
  },
  "social": null,
  "social_age_h": null,
