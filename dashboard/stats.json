@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:05:02-08:00",
+ "updated": "2027-01-01T11:05:02-08:00",
  "youtube": {
   "subs": 120,
   "views": 182292,
@@ -39,7 +39,7 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 459,
+    "views": 463,
     "likes": 3,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
@@ -49,7 +49,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 959,
+    "views": 958,
     "likes": 5,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -142,7 +142,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15966,
+    "views": 15965,
     "likes": 152,
     "watched": 73.1,
     "avg_views": 998
@@ -206,7 +206,7 @@
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23248,
+    "views": 23252,
     "likes": 169,
     "watched": 49.7,
     "avg_views": 612
@@ -354,7 +354,7 @@
    },
    {
     "date": "2026-12-28",
-    "views": 3386,
+    "views": 3374,
     "subs": 6
    },
    {
@@ -363,8 +363,8 @@
     "subs": 2
    }
   ],
-  "views_90d": 179011,
-  "last_48h": 2936
+  "views_90d": 178999,
+  "last_48h": 2939
  },
  "social": null,
  "social_age_h": null,
