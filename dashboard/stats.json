@@ -1,16 +1,26 @@
 {
- "updated": "2027-01-01T13:05:02-08:00",
+ "updated": "2027-01-01T14:05:02-08:00",
  "youtube": {
   "subs": 120,
   "views": 182292,
-  "videos": 273,
+  "videos": 274,
   "recent": [
+   {
+    "title": "Which Strategy Wins? \ud83e\udde0 VIRUS vs BOMBER vs DFS",
+    "game": "algo_war",
+    "published": "2027-01-01T22:00:38Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "MPkpVCeBYMs",
+    "url": "https://youtube.com/watch?v=MPkpVCeBYMs"
+   },
    {
     "title": "BOMBER vs FROST vs DOUBLESHOT vs CANNON \ud83c\udfa8 Pick One! \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2027-01-01T18:00:36Z",
-    "views": 30,
-    "likes": 1,
+    "views": 51,
+    "likes": 0,
     "comments": 0,
     "id": "3z8yqVL3Mj8",
     "url": "https://youtube.com/watch?v=3z8yqVL3Mj8"
@@ -19,7 +29,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 895,
+    "views": 896,
     "likes": 7,
     "comments": 0,
     "id": "_IZURVOF5oo",
@@ -29,7 +39,7 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 606,
+    "views": 613,
     "likes": 3,
     "comments": 1,
     "id": "GTcs9JxpkIk",
@@ -39,7 +49,7 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 538,
+    "views": 551,
     "likes": 3,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
@@ -59,7 +69,7 @@
     "title": "12 Algorithms Fight. Only One Survives \ud83e\udde0",
     "game": "algo_war",
     "published": "2026-12-30T22:00:09Z",
-    "views": 101,
+    "views": 102,
     "likes": 0,
     "comments": 0,
     "id": "63ce9S890Is",
@@ -89,7 +99,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 123,
+    "views": 124,
     "likes": 3,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -114,24 +124,9 @@
     "comments": 0,
     "id": "fN7BfvBRm3E",
     "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
-   },
-   {
-    "title": "Algorithm Duel: FLOOD vs HUNTER \ud83e\udde0 Pick One!",
-    "game": "algo_war",
-    "published": "2026-12-28T22:00:29Z",
-    "views": 958,
-    "likes": 8,
-    "comments": 0,
-    "id": "oTauhv6RO9g",
-    "url": "https://youtube.com/watch?v=oTauhv6RO9g"
    }
   ],
   "upcoming": [
-   {
-    "time": "2027-01-01T22:00:00Z",
-    "game": "algo_war",
-    "title": "Which Strategy Wins? \ud83e\udde0 VIRUS vs BOMBER vs DFS"
-   },
    {
     "time": "2027-01-02T03:00:00Z",
     "game": "ball_battle",
@@ -173,11 +168,11 @@
    },
    {
     "game": "algo_war",
-    "videos": 28,
-    "views": 24313,
+    "videos": 29,
+    "views": 24314,
     "likes": 241,
     "watched": 55.4,
-    "avg_views": 868
+    "avg_views": 838
    },
    {
     "game": "ball_battle",
@@ -198,7 +193,7 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6924,
+    "views": 6925,
     "likes": 41,
     "watched": 55.5,
     "avg_views": 692
@@ -206,18 +201,18 @@
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23373,
-    "likes": 170,
+    "views": 23407,
+    "likes": 169,
     "watched": 49.7,
-    "avg_views": 615
+    "avg_views": 616
    },
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 12946,
+    "views": 12955,
     "likes": 83,
     "watched": 55.6,
-    "avg_views": 462
+    "avg_views": 463
    },
    {
     "game": "maze_race",
@@ -369,7 +364,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 3128
+  "last_48h": 3069
  },
  "social": null,
  "social_age_h": null,
