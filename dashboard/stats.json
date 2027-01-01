@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T04:05:01-08:00",
+ "updated": "2027-01-01T05:05:02-08:00",
  "youtube": {
-  "subs": 118,
+  "subs": 119,
   "views": 180893,
   "videos": 272,
   "recent": [
@@ -9,8 +9,8 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 524,
-    "likes": 5,
+    "views": 608,
+    "likes": 7,
     "comments": 0,
     "id": "_IZURVOF5oo",
     "url": "https://youtube.com/watch?v=_IZURVOF5oo"
@@ -19,7 +19,7 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 327,
+    "views": 388,
     "likes": 3,
     "comments": 1,
     "id": "GTcs9JxpkIk",
@@ -29,8 +29,8 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 180,
-    "likes": 3,
+    "views": 218,
+    "likes": 4,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
     "url": "https://youtube.com/watch?v=2E6ZNGOsS7s"
@@ -39,7 +39,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 958,
+    "views": 959,
     "likes": 5,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -59,7 +59,7 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 541,
+    "views": 578,
     "likes": 5,
     "comments": 0,
     "id": "A-PtS1_3hns",
@@ -99,7 +99,7 @@
     "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
     "game": "ring_escape",
     "published": "2026-12-29T03:00:16Z",
-    "views": 1012,
+    "views": 1013,
     "likes": 3,
     "comments": 0,
     "id": "fN7BfvBRm3E",
@@ -139,7 +139,7 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15965,
+    "views": 15966,
     "likes": 152,
     "watched": 73.1,
     "avg_views": 998
@@ -155,7 +155,7 @@
    {
     "game": "ring_escape",
     "videos": 6,
-    "views": 5225,
+    "views": 5226,
     "likes": 46,
     "watched": 44.7,
     "avg_views": 871
@@ -187,26 +187,26 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6553,
-    "likes": 39,
+    "views": 6637,
+    "likes": 41,
     "watched": 55.4,
-    "avg_views": 655
+    "avg_views": 664
    },
    {
     "game": "turf_war",
     "videos": 37,
-    "views": 22887,
-    "likes": 169,
+    "views": 22962,
+    "likes": 170,
     "watched": 49.7,
-    "avg_views": 619
+    "avg_views": 621
    },
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 12667,
+    "views": 12728,
     "likes": 83,
     "watched": 55.4,
-    "avg_views": 452
+    "avg_views": 455
    },
    {
     "game": "maze_race",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 2629
+  "last_48h": 2850
  },
  "social": null,
  "social_age_h": null,
@@ -1014,14 +1014,14 @@
   },
   {
    "date": "2027-01-01",
-   "subs": 118,
+   "subs": 119,
    "total": 180893,
    "views": 892,
-   "new_subs": 0
+   "new_subs": 1
   }
  ],
  "delta_24h": {
-  "yt_subs": 1,
+  "yt_subs": 2,
   "yt_views": 1388,
   "tt_views": null,
   "ig_views": null
