@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:05:03-08:00",
+ "updated": "2027-01-01T13:05:02-08:00",
  "youtube": {
   "subs": 120,
   "views": 182292,
@@ -39,7 +39,7 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 459,
+    "views": 538,
     "likes": 3,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
@@ -69,7 +69,7 @@
     "title": "FROST vs THUNDER: Who Takes the Whole Board? \ud83c\udfa8 \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-30T18:00:03Z",
-    "views": 627,
+    "views": 639,
     "likes": 5,
     "comments": 0,
     "id": "A-PtS1_3hns",
@@ -206,10 +206,10 @@
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23282,
+    "views": 23373,
     "likes": 170,
     "watched": 49.7,
-    "avg_views": 613
+    "avg_views": 615
    },
    {
     "game": "brain_teaser",
@@ -369,7 +369,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 3049
+  "last_48h": 3128
  },
  "social": null,
  "social_age_h": null,
