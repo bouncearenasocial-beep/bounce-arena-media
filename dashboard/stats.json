@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31T23:05:01-08:00",
+ "updated": "2027-01-01T00:05:02-08:00",
  "youtube": {
   "subs": 118,
-  "views": 180001,
+  "views": 180893,
   "videos": 272,
   "recent": [
    {
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 207,
+    "views": 254,
     "likes": 4,
     "comments": 0,
     "id": "_IZURVOF5oo",
@@ -79,7 +79,7 @@
     "title": "Can You Find the Fast Bouncer? \ud83e\udde0",
     "game": "brain_teaser",
     "published": "2026-12-29T22:00:24Z",
-    "views": 118,
+    "views": 123,
     "likes": 3,
     "comments": 0,
     "id": "1Z4Ta3WBERQ",
@@ -187,10 +187,10 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6236,
+    "views": 6283,
     "likes": 38,
     "watched": 55.4,
-    "avg_views": 624
+    "avg_views": 628
    },
    {
     "game": "turf_war",
@@ -203,7 +203,7 @@
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 12616,
+    "views": 12621,
     "likes": 83,
     "watched": 55.4,
     "avg_views": 451
@@ -226,11 +226,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-04",
-    "views": 1509,
-    "subs": 2
-   },
    {
     "date": "2026-12-05",
     "views": 1536,
@@ -358,7 +353,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 2079
+  "last_48h": 2126
  },
  "social": null,
  "social_age_h": null,
@@ -1016,11 +1011,18 @@
    "total": 180001,
    "views": 496,
    "new_subs": 2
+  },
+  {
+   "date": "2027-01-01",
+   "subs": 118,
+   "total": 180893,
+   "views": 892,
+   "new_subs": 0
   }
  ],
  "delta_24h": {
   "yt_subs": 2,
-  "yt_views": 496,
+  "yt_views": 1388,
   "tt_views": null,
   "ig_views": null
  }
