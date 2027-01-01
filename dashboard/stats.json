@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:05:02-08:00",
+ "updated": "2027-01-01T01:05:01-08:00",
  "youtube": {
   "subs": 118,
   "views": 180893,
@@ -9,7 +9,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 254,
+    "views": 287,
     "likes": 4,
     "comments": 0,
     "id": "_IZURVOF5oo",
@@ -19,9 +19,9 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 281,
+    "views": 327,
     "likes": 3,
-    "comments": 0,
+    "comments": 1,
     "id": "GTcs9JxpkIk",
     "url": "https://youtube.com/watch?v=GTcs9JxpkIk"
    },
@@ -69,7 +69,7 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 986,
+    "views": 992,
     "likes": 5,
     "comments": 0,
     "id": "MfG2SRfTGTs",
@@ -147,10 +147,10 @@
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4894,
+    "views": 4900,
     "likes": 31,
     "watched": 54.6,
-    "avg_views": 979
+    "avg_views": 980
    },
    {
     "game": "ring_escape",
@@ -187,10 +187,10 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6283,
+    "views": 6316,
     "likes": 38,
     "watched": 55.4,
-    "avg_views": 628
+    "avg_views": 632
    },
    {
     "game": "turf_war",
@@ -203,10 +203,10 @@
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 12621,
+    "views": 12667,
     "likes": 83,
     "watched": 55.4,
-    "avg_views": 451
+    "avg_views": 452
    },
    {
     "game": "maze_race",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 2126
+  "last_48h": 2205
  },
  "social": null,
  "social_age_h": null,
