@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:05:01-08:00",
+ "updated": "2027-01-01T03:05:01-08:00",
  "youtube": {
   "subs": 118,
   "views": 180893,
@@ -9,7 +9,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 364,
+    "views": 434,
     "likes": 4,
     "comments": 0,
     "id": "_IZURVOF5oo",
@@ -187,10 +187,10 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6393,
+    "views": 6463,
     "likes": 38,
     "watched": 55.4,
-    "avg_views": 639
+    "avg_views": 646
    },
    {
     "game": "turf_war",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 2408
+  "last_48h": 2478
  },
  "social": null,
  "social_age_h": null,
@@ -1021,7 +1021,7 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 2,
+  "yt_subs": 1,
   "yt_views": 1388,
   "tt_views": null,
   "ig_views": null
