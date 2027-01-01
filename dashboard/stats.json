@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:05:01-08:00",
+ "updated": "2026-12-31T23:05:01-08:00",
  "youtube": {
   "subs": 118,
   "views": 180001,
@@ -9,7 +9,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 164,
+    "views": 207,
     "likes": 4,
     "comments": 0,
     "id": "_IZURVOF5oo",
@@ -19,8 +19,8 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 222,
-    "likes": 2,
+    "views": 281,
+    "likes": 3,
     "comments": 0,
     "id": "GTcs9JxpkIk",
     "url": "https://youtube.com/watch?v=GTcs9JxpkIk"
@@ -39,8 +39,8 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 856,
-    "likes": 6,
+    "views": 896,
+    "likes": 5,
     "comments": 0,
     "id": "hhMcEbdV4V4",
     "url": "https://youtube.com/watch?v=hhMcEbdV4V4"
@@ -139,10 +139,10 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15863,
-    "likes": 153,
+    "views": 15903,
+    "likes": 152,
     "watched": 73.1,
-    "avg_views": 991
+    "avg_views": 994
    },
    {
     "game": "squish_split",
@@ -163,7 +163,7 @@
    {
     "game": "algo_war",
     "videos": 28,
-    "views": 24309,
+    "views": 24310,
     "likes": 241,
     "watched": 55.4,
     "avg_views": 868
@@ -187,10 +187,10 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6193,
+    "views": 6236,
     "likes": 38,
     "watched": 55.4,
-    "avg_views": 619
+    "avg_views": 624
    },
    {
     "game": "turf_war",
@@ -203,10 +203,10 @@
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 12557,
-    "likes": 82,
+    "views": 12616,
+    "likes": 83,
     "watched": 55.4,
-    "avg_views": 448
+    "avg_views": 451
    },
    {
     "game": "maze_race",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 1937
+  "last_48h": 2079
  },
  "social": null,
  "social_age_h": null,
