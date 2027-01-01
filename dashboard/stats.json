@@ -1,15 +1,15 @@
 {
- "updated": "2027-01-01T06:05:01-08:00",
+ "updated": "2027-01-01T07:05:01-08:00",
  "youtube": {
   "subs": 120,
-  "views": 180893,
+  "views": 182292,
   "videos": 272,
   "recent": [
    {
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 693,
+    "views": 797,
     "likes": 7,
     "comments": 0,
     "id": "_IZURVOF5oo",
@@ -29,7 +29,7 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 294,
+    "views": 320,
     "likes": 3,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
@@ -187,15 +187,15 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6722,
+    "views": 6826,
     "likes": 41,
     "watched": 55.4,
-    "avg_views": 672
+    "avg_views": 683
    },
    {
     "game": "turf_war",
     "videos": 37,
-    "views": 23038,
+    "views": 23064,
     "likes": 169,
     "watched": 49.7,
     "avg_views": 623
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 3011
+  "last_48h": 3141
  },
  "social": null,
  "social_age_h": null,
@@ -1015,14 +1015,14 @@
   {
    "date": "2027-01-01",
    "subs": 120,
-   "total": 180893,
-   "views": 892,
+   "total": 182292,
+   "views": 2291,
    "new_subs": 2
   }
  ],
  "delta_24h": {
-  "yt_subs": 3,
-  "yt_views": 1388,
+  "yt_subs": 2,
+  "yt_views": 2291,
   "tt_views": null,
   "ig_views": null
  }
