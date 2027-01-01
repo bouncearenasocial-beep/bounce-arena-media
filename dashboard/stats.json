@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:05:01-08:00",
+ "updated": "2026-12-31T21:05:02-08:00",
  "youtube": {
   "subs": 118,
   "views": 180001,
@@ -9,8 +9,8 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 16,
-    "likes": 0,
+    "views": 122,
+    "likes": 1,
     "comments": 0,
     "id": "_IZURVOF5oo",
     "url": "https://youtube.com/watch?v=_IZURVOF5oo"
@@ -39,7 +39,7 @@
     "title": "Cross a Line, It Breaks... Who Survives? \ud83d\udd34 \ud83d\udfe0 \ud83d\udd35 \ud83d\udfe3 \ud83c\udf86 New Year Edition",
     "game": "ring_battle",
     "published": "2026-12-31T03:00:07Z",
-    "views": 786,
+    "views": 839,
     "likes": 5,
     "comments": 0,
     "id": "hhMcEbdV4V4",
@@ -69,8 +69,8 @@
     "title": "Every Squish Makes It Faster... Until It Breaks \ud83d\udca5",
     "game": "squish_split",
     "published": "2026-12-30T03:00:13Z",
-    "views": 912,
-    "likes": 4,
+    "views": 986,
+    "likes": 5,
     "comments": 0,
     "id": "MfG2SRfTGTs",
     "url": "https://youtube.com/watch?v=MfG2SRfTGTs"
@@ -139,18 +139,18 @@
    {
     "game": "ring_battle",
     "videos": 16,
-    "views": 15793,
+    "views": 15846,
     "likes": 152,
     "watched": 73.1,
-    "avg_views": 987
+    "avg_views": 990
    },
    {
     "game": "squish_split",
     "videos": 5,
-    "views": 4820,
-    "likes": 30,
+    "views": 4894,
+    "likes": 31,
     "watched": 54.6,
-    "avg_views": 964
+    "avg_views": 979
    },
    {
     "game": "ring_escape",
@@ -185,20 +185,20 @@
     "avg_views": 711
    },
    {
+    "game": "paint_war",
+    "videos": 10,
+    "views": 6151,
+    "likes": 35,
+    "watched": 55.4,
+    "avg_views": 615
+   },
+   {
     "game": "turf_war",
     "videos": 37,
     "views": 22722,
     "likes": 167,
     "watched": 49.7,
     "avg_views": 614
-   },
-   {
-    "game": "paint_war",
-    "videos": 10,
-    "views": 6045,
-    "likes": 34,
-    "watched": 55.4,
-    "avg_views": 604
    },
    {
     "game": "brain_teaser",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 179011,
-  "last_48h": 1677
+  "last_48h": 1836
  },
  "social": null,
  "social_age_h": null,
