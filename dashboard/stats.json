@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:05:02-08:00",
+ "updated": "2027-01-02T07:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 183558,
@@ -9,7 +9,7 @@
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 300,
+    "views": 353,
     "likes": 2,
     "comments": 0,
     "id": "qLGsEx0qN5w",
@@ -177,10 +177,10 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8579,
+    "views": 8632,
     "likes": 70,
     "watched": 50.9,
-    "avg_views": 780
+    "avg_views": 785
    },
    {
     "game": "tournament",
@@ -358,8 +358,8 @@
     "subs": 0
    }
   ],
-  "views_90d": null,
-  "last_48h": 3768
+  "views_90d": 179936,
+  "last_48h": 3821
  },
  "social": null,
  "social_age_h": null,
