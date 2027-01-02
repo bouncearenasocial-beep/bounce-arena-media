@@ -1,15 +1,15 @@
 {
- "updated": "2027-01-01T21:05:02-08:00",
+ "updated": "2027-01-01T22:05:02-08:00",
  "youtube": {
   "subs": 121,
-  "views": 182292,
+  "views": 183558,
   "videos": 275,
   "recent": [
    {
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 32,
+    "views": 63,
     "likes": 0,
     "comments": 0,
     "id": "qLGsEx0qN5w",
@@ -49,8 +49,8 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 671,
-    "likes": 3,
+    "views": 684,
+    "likes": 4,
     "comments": 1,
     "id": "GTcs9JxpkIk",
     "url": "https://youtube.com/watch?v=GTcs9JxpkIk"
@@ -59,8 +59,8 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 621,
-    "likes": 5,
+    "views": 712,
+    "likes": 6,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
     "url": "https://youtube.com/watch?v=2E6ZNGOsS7s"
@@ -171,10 +171,10 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8311,
+    "views": 8342,
     "likes": 68,
     "watched": 50.9,
-    "avg_views": 756
+    "avg_views": 758
    },
    {
     "game": "tournament",
@@ -195,16 +195,16 @@
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23523,
-    "likes": 171,
+    "views": 23614,
+    "likes": 172,
     "watched": 49.7,
-    "avg_views": 619
+    "avg_views": 621
    },
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 13013,
-    "likes": 83,
+    "views": 13026,
+    "likes": 84,
     "watched": 55.6,
     "avg_views": 465
    },
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 2948
+  "last_48h": 3083
  },
  "social": null,
  "social_age_h": null,
@@ -1020,14 +1020,14 @@
   {
    "date": "2027-01-01",
    "subs": 121,
-   "total": 182292,
-   "views": 2291,
+   "total": 183558,
+   "views": 3557,
    "new_subs": 3
   }
  ],
  "delta_24h": {
   "yt_subs": 3,
-  "yt_views": 2291,
+  "yt_views": 3557,
   "tt_views": null,
   "ig_views": null
  }
