@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:05:02-08:00",
+ "updated": "2027-01-01T23:05:03-08:00",
  "youtube": {
   "subs": 121,
   "views": 183558,
@@ -9,7 +9,7 @@
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 63,
+    "views": 86,
     "likes": 0,
     "comments": 0,
     "id": "qLGsEx0qN5w",
@@ -59,7 +59,7 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 712,
+    "views": 783,
     "likes": 6,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
@@ -163,7 +163,7 @@
    {
     "game": "algo_war",
     "videos": 29,
-    "views": 24888,
+    "views": 24889,
     "likes": 244,
     "watched": 55.4,
     "avg_views": 858
@@ -171,10 +171,10 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8342,
+    "views": 8365,
     "likes": 68,
     "watched": 50.9,
-    "avg_views": 758
+    "avg_views": 760
    },
    {
     "game": "tournament",
@@ -195,10 +195,10 @@
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23614,
+    "views": 23685,
     "likes": 172,
     "watched": 49.7,
-    "avg_views": 621
+    "avg_views": 623
    },
    {
     "game": "brain_teaser",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 3083
+  "last_48h": 3177
  },
  "social": null,
  "social_age_h": null,
@@ -1027,7 +1027,7 @@
  ],
  "delta_24h": {
   "yt_subs": 3,
-  "yt_views": 3557,
+  "yt_views": 2665,
   "tt_views": null,
   "ig_views": null
  }
