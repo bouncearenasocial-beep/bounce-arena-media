@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:05:02-08:00",
+ "updated": "2027-01-02T08:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 183558,
@@ -9,7 +9,7 @@
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 353,
+    "views": 401,
     "likes": 2,
     "comments": 0,
     "id": "qLGsEx0qN5w",
@@ -29,7 +29,7 @@
     "title": "BOMBER vs FROST vs DOUBLESHOT vs CANNON \ud83c\udfa8 Pick One! \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2027-01-01T18:00:36Z",
-    "views": 110,
+    "views": 134,
     "likes": 0,
     "comments": 0,
     "id": "3z8yqVL3Mj8",
@@ -39,7 +39,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 965,
+    "views": 956,
     "likes": 7,
     "comments": 0,
     "id": "_IZURVOF5oo",
@@ -49,7 +49,7 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 715,
+    "views": 775,
     "likes": 4,
     "comments": 1,
     "id": "GTcs9JxpkIk",
@@ -128,6 +128,11 @@
   ],
   "upcoming": [
    {
+    "time": "2027-01-02T18:00:00Z",
+    "game": "turf_war",
+    "title": "4 Fighters, 1 Board: Who Takes Over? \ud83c\udfa8 \ud83c\udf86 New Year Edition"
+   },
+   {
     "time": "2027-01-03T04:00:00Z",
     "game": "other",
     "title": "2 Hours of Glowing Calm \ud83c\udf19 Relaxing Simulation for Sleep, Study & Focus"
@@ -136,11 +141,11 @@
   "by_game": [
    {
     "game": "ring_battle",
-    "videos": 16,
-    "views": 15965,
-    "likes": 152,
+    "videos": 15,
+    "views": 15901,
+    "likes": 149,
     "watched": 73.1,
-    "avg_views": 998
+    "avg_views": 1060
    },
    {
     "game": "glass_break",
@@ -161,7 +166,7 @@
    {
     "game": "algo_war",
     "videos": 29,
-    "views": 25111,
+    "views": 25112,
     "likes": 248,
     "watched": 55.4,
     "avg_views": 866
@@ -177,10 +182,10 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8632,
+    "views": 8680,
     "likes": 70,
     "watched": 50.9,
-    "avg_views": 785
+    "avg_views": 789
    },
    {
     "game": "tournament",
@@ -193,26 +198,26 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6994,
+    "views": 6985,
     "likes": 41,
     "watched": 55.5,
-    "avg_views": 699
+    "avg_views": 698
    },
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23803,
+    "views": 23827,
     "likes": 172,
     "watched": 49.7,
-    "avg_views": 626
+    "avg_views": 627
    },
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 13057,
+    "views": 13117,
     "likes": 84,
     "watched": 55.6,
-    "avg_views": 466
+    "avg_views": 468
    },
    {
     "game": "maze_race",
@@ -359,14 +364,14 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 3821
+  "last_48h": 3944
  },
  "social": null,
  "social_age_h": null,
  "runs": {
   "daily": {
-   "start": "2027-01-01 08:00:02",
-   "done": true,
+   "start": "2027-01-02 08:00:02",
+   "done": false,
    "failures": 0
   },
   "sleep": {
@@ -382,9 +387,9 @@
  },
  "tasks": {
   "Bounce Arena Daily": {
-   "next": "1/2/2027 8:00:00 AM",
-   "last": "1/1/2027 8:00:01 AM",
-   "result": "0"
+   "next": "1/3/2027 8:00:00 AM",
+   "last": "1/2/2027 8:00:01 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/9/2027 12:00:00 AM",
