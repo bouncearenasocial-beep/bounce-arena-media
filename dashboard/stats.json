@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:05:02-08:00",
+ "updated": "2027-01-02T01:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 183558,
@@ -9,7 +9,7 @@
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 90,
+    "views": 100,
     "likes": 0,
     "comments": 0,
     "id": "qLGsEx0qN5w",
@@ -19,8 +19,8 @@
     "title": "Which Strategy Wins? \ud83e\udde0 VIRUS vs BOMBER vs DFS",
     "game": "algo_war",
     "published": "2027-01-01T22:00:38Z",
-    "views": 574,
-    "likes": 3,
+    "views": 616,
+    "likes": 4,
     "comments": 0,
     "id": "MPkpVCeBYMs",
     "url": "https://youtube.com/watch?v=MPkpVCeBYMs"
@@ -29,7 +29,7 @@
     "title": "BOMBER vs FROST vs DOUBLESHOT vs CANNON \ud83c\udfa8 Pick One! \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2027-01-01T18:00:36Z",
-    "views": 91,
+    "views": 98,
     "likes": 0,
     "comments": 0,
     "id": "3z8yqVL3Mj8",
@@ -49,7 +49,7 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 684,
+    "views": 693,
     "likes": 4,
     "comments": 1,
     "id": "GTcs9JxpkIk",
@@ -163,18 +163,18 @@
    {
     "game": "algo_war",
     "videos": 29,
-    "views": 24889,
-    "likes": 244,
+    "views": 24931,
+    "likes": 245,
     "watched": 55.4,
-    "avg_views": 858
+    "avg_views": 860
    },
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8369,
+    "views": 8379,
     "likes": 68,
     "watched": 50.9,
-    "avg_views": 761
+    "avg_views": 762
    },
    {
     "game": "tournament",
@@ -195,7 +195,7 @@
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23685,
+    "views": 23692,
     "likes": 172,
     "watched": 49.7,
     "avg_views": 623
@@ -203,10 +203,10 @@
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 13026,
+    "views": 13035,
     "likes": 84,
     "watched": 55.6,
-    "avg_views": 465
+    "avg_views": 466
    },
    {
     "game": "maze_race",
@@ -353,7 +353,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 3181
+  "last_48h": 3249
  },
  "social": null,
  "social_age_h": null,
@@ -364,8 +364,8 @@
    "failures": 0
   },
   "sleep": {
-   "start": "2026-12-26 01:00:01",
-   "done": true,
+   "start": "2027-01-02 01:00:02",
+   "done": false,
    "failures": 0
   },
   "compilation": {
@@ -382,8 +382,8 @@
   },
   "Bounce Arena Weekly Sleep": {
    "next": "1/9/2027 12:00:00 AM",
-   "last": "12/26/2026 1:00:00 AM",
-   "result": "0"
+   "last": "1/2/2027 1:00:00 AM",
+   "result": "267009"
   },
   "Bounce Arena Weekly Compilation": {
    "next": "1/3/2027 4:00:00 AM",
