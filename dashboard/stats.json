@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:05:02-08:00",
+ "updated": "2027-01-02T06:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 183558,
@@ -9,8 +9,8 @@
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 262,
-    "likes": 1,
+    "views": 300,
+    "likes": 2,
     "comments": 0,
     "id": "qLGsEx0qN5w",
     "url": "https://youtube.com/watch?v=qLGsEx0qN5w"
@@ -19,8 +19,8 @@
     "title": "Which Strategy Wins? \ud83e\udde0 VIRUS vs BOMBER vs DFS",
     "game": "algo_war",
     "published": "2027-01-01T22:00:38Z",
-    "views": 706,
-    "likes": 6,
+    "views": 796,
+    "likes": 7,
     "comments": 0,
     "id": "MPkpVCeBYMs",
     "url": "https://youtube.com/watch?v=MPkpVCeBYMs"
@@ -59,7 +59,7 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 880,
+    "views": 882,
     "likes": 6,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
@@ -161,10 +161,10 @@
    {
     "game": "algo_war",
     "videos": 29,
-    "views": 25021,
-    "likes": 247,
+    "views": 25111,
+    "likes": 248,
     "watched": 55.4,
-    "avg_views": 863
+    "avg_views": 866
    },
    {
     "game": "ring_escape",
@@ -177,10 +177,10 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8541,
-    "likes": 69,
+    "views": 8579,
+    "likes": 70,
     "watched": 50.9,
-    "avg_views": 776
+    "avg_views": 780
    },
    {
     "game": "tournament",
@@ -201,7 +201,7 @@
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23801,
+    "views": 23803,
     "likes": 172,
     "watched": 49.7,
     "avg_views": 626
@@ -358,8 +358,8 @@
     "subs": 0
    }
   ],
-  "views_90d": 179936,
-  "last_48h": 3638
+  "views_90d": null,
+  "last_48h": 3768
  },
  "social": null,
  "social_age_h": null,
@@ -1034,8 +1034,8 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 2,
-  "yt_views": 2665,
+  "yt_subs": 1,
+  "yt_views": 1266,
   "tt_views": null,
   "ig_views": null
  }
