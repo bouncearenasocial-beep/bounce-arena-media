@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:05:02-08:00",
+ "updated": "2027-01-01T21:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 182292,
@@ -9,7 +9,7 @@
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 0,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "id": "qLGsEx0qN5w",
@@ -19,7 +19,7 @@
     "title": "Which Strategy Wins? \ud83e\udde0 VIRUS vs BOMBER vs DFS",
     "game": "algo_war",
     "published": "2027-01-01T22:00:38Z",
-    "views": 535,
+    "views": 574,
     "likes": 3,
     "comments": 0,
     "id": "MPkpVCeBYMs",
@@ -29,7 +29,7 @@
     "title": "BOMBER vs FROST vs DOUBLESHOT vs CANNON \ud83c\udfa8 Pick One! \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2027-01-01T18:00:36Z",
-    "views": 67,
+    "views": 91,
     "likes": 0,
     "comments": 0,
     "id": "3z8yqVL3Mj8",
@@ -39,7 +39,7 @@
     "title": "Which Color Paints the Most? \ud83c\udfa8",
     "game": "paint_war",
     "published": "2027-01-01T03:00:17Z",
-    "views": 905,
+    "views": 959,
     "likes": 7,
     "comments": 0,
     "id": "_IZURVOF5oo",
@@ -163,18 +163,18 @@
    {
     "game": "algo_war",
     "videos": 29,
-    "views": 24849,
+    "views": 24888,
     "likes": 244,
     "watched": 55.4,
-    "avg_views": 857
+    "avg_views": 858
    },
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8279,
+    "views": 8311,
     "likes": 68,
     "watched": 50.9,
-    "avg_views": 753
+    "avg_views": 756
    },
    {
     "game": "tournament",
@@ -187,18 +187,18 @@
    {
     "game": "paint_war",
     "videos": 10,
-    "views": 6934,
+    "views": 6988,
     "likes": 41,
     "watched": 55.5,
-    "avg_views": 693
+    "avg_views": 699
    },
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23499,
+    "views": 23523,
     "likes": 171,
     "watched": 49.7,
-    "avg_views": 618
+    "avg_views": 619
    },
    {
     "game": "brain_teaser",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 2799
+  "last_48h": 2948
  },
  "social": null,
  "social_age_h": null,
