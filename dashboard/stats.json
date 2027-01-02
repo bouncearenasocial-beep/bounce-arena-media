@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:05:03-08:00",
+ "updated": "2027-01-02T00:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 183558,
@@ -9,7 +9,7 @@
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 86,
+    "views": 90,
     "likes": 0,
     "comments": 0,
     "id": "qLGsEx0qN5w",
@@ -171,10 +171,10 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8365,
+    "views": 8369,
     "likes": 68,
     "watched": 50.9,
-    "avg_views": 760
+    "avg_views": 761
    },
    {
     "game": "tournament",
@@ -226,11 +226,6 @@
    }
   ],
   "daily": [
-   {
-    "date": "2026-12-05",
-    "views": 1536,
-    "subs": 1
-   },
    {
     "date": "2026-12-06",
     "views": 2541,
@@ -358,7 +353,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 3177
+  "last_48h": 3181
  },
  "social": null,
  "social_age_h": null,
@@ -386,7 +381,7 @@
    "result": "0"
   },
   "Bounce Arena Weekly Sleep": {
-   "next": "1/2/2027 12:00:00 AM",
+   "next": "1/9/2027 12:00:00 AM",
    "last": "12/26/2026 1:00:00 AM",
    "result": "0"
   },
@@ -1023,6 +1018,13 @@
    "total": 183558,
    "views": 3557,
    "new_subs": 3
+  },
+  {
+   "date": "2027-01-02",
+   "subs": 121,
+   "total": 183558,
+   "views": 0,
+   "new_subs": 0
   }
  ],
  "delta_24h": {
