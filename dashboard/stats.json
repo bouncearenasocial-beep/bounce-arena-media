@@ -1,16 +1,26 @@
 {
- "updated": "2027-01-01T18:05:02-08:00",
+ "updated": "2027-01-01T19:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 182292,
-  "videos": 274,
+  "videos": 275,
   "recent": [
+   {
+    "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
+    "game": "ball_battle",
+    "published": "2027-01-02T03:00:28Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "id": "qLGsEx0qN5w",
+    "url": "https://youtube.com/watch?v=qLGsEx0qN5w"
+   },
    {
     "title": "Which Strategy Wins? \ud83e\udde0 VIRUS vs BOMBER vs DFS",
     "game": "algo_war",
     "published": "2027-01-01T22:00:38Z",
-    "views": 410,
-    "likes": 4,
+    "views": 457,
+    "likes": 2,
     "comments": 0,
     "id": "MPkpVCeBYMs",
     "url": "https://youtube.com/watch?v=MPkpVCeBYMs"
@@ -39,7 +49,7 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 647,
+    "views": 671,
     "likes": 3,
     "comments": 1,
     "id": "GTcs9JxpkIk",
@@ -49,8 +59,8 @@
     "title": "BOW vs LASER \ud83c\udfa8 Total Takeover or Photo Finish? \ud83c\udf86 New Year Edition",
     "game": "turf_war",
     "published": "2026-12-31T18:00:06Z",
-    "views": 604,
-    "likes": 6,
+    "views": 621,
+    "likes": 5,
     "comments": 0,
     "id": "2E6ZNGOsS7s",
     "url": "https://youtube.com/watch?v=2E6ZNGOsS7s"
@@ -114,25 +124,9 @@
     "comments": 0,
     "id": "hH6a7FXChe0",
     "url": "https://youtube.com/watch?v=hH6a7FXChe0"
-   },
-   {
-    "title": "Escape 36 Spinning Rings \u2b55 Will It Make It?",
-    "game": "ring_escape",
-    "published": "2026-12-29T03:00:16Z",
-    "views": 1016,
-    "likes": 3,
-    "comments": 0,
-    "id": "fN7BfvBRm3E",
-    "url": "https://youtube.com/watch?v=fN7BfvBRm3E"
    }
   ],
-  "upcoming": [
-   {
-    "time": "2027-01-02T03:00:00Z",
-    "game": "ball_battle",
-    "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f"
-   }
-  ],
+  "upcoming": [],
   "by_game": [
    {
     "game": "ring_battle",
@@ -169,18 +163,18 @@
    {
     "game": "algo_war",
     "videos": 29,
-    "views": 24724,
-    "likes": 245,
+    "views": 24771,
+    "likes": 243,
     "watched": 55.4,
-    "avg_views": 853
+    "avg_views": 854
    },
    {
     "game": "ball_battle",
-    "videos": 10,
+    "videos": 11,
     "views": 8279,
     "likes": 68,
     "watched": 50.9,
-    "avg_views": 828
+    "avg_views": 753
    },
    {
     "game": "tournament",
@@ -201,18 +195,18 @@
    {
     "game": "turf_war",
     "videos": 38,
-    "views": 23482,
-    "likes": 172,
+    "views": 23499,
+    "likes": 171,
     "watched": 49.7,
     "avg_views": 618
    },
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 12989,
+    "views": 13013,
     "likes": 83,
     "watched": 55.6,
-    "avg_views": 464
+    "avg_views": 465
    },
    {
     "game": "maze_race",
@@ -364,7 +358,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 3591
+  "last_48h": 2721
  },
  "social": null,
  "social_age_h": null,
