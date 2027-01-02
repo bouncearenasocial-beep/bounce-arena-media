@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:05:02-08:00",
+ "updated": "2027-01-01T20:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 182292,
@@ -19,8 +19,8 @@
     "title": "Which Strategy Wins? \ud83e\udde0 VIRUS vs BOMBER vs DFS",
     "game": "algo_war",
     "published": "2027-01-01T22:00:38Z",
-    "views": 457,
-    "likes": 2,
+    "views": 535,
+    "likes": 3,
     "comments": 0,
     "id": "MPkpVCeBYMs",
     "url": "https://youtube.com/watch?v=MPkpVCeBYMs"
@@ -163,10 +163,10 @@
    {
     "game": "algo_war",
     "videos": 29,
-    "views": 24771,
-    "likes": 243,
+    "views": 24849,
+    "likes": 244,
     "watched": 55.4,
-    "avg_views": 854
+    "avg_views": 857
    },
    {
     "game": "ball_battle",
@@ -358,7 +358,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 2721
+  "last_48h": 2799
  },
  "social": null,
  "social_age_h": null,
