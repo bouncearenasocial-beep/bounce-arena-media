@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:05:02-08:00",
+ "updated": "2027-01-02T04:05:02-08:00",
  "youtube": {
   "subs": 121,
   "views": 183558,
@@ -9,8 +9,8 @@
     "title": "DAGGER vs BOOMERANG: Every Hit Makes Them Stronger \u2694\ufe0f",
     "game": "ball_battle",
     "published": "2027-01-02T03:00:28Z",
-    "views": 100,
-    "likes": 0,
+    "views": 232,
+    "likes": 1,
     "comments": 0,
     "id": "qLGsEx0qN5w",
     "url": "https://youtube.com/watch?v=qLGsEx0qN5w"
@@ -49,7 +49,7 @@
     "title": "Only Sharp Eyes Find This Arrow Sequence \ud83d\udc40",
     "game": "brain_teaser",
     "published": "2026-12-31T22:00:36Z",
-    "views": 708,
+    "views": 715,
     "likes": 4,
     "comments": 1,
     "id": "GTcs9JxpkIk",
@@ -177,10 +177,10 @@
    {
     "game": "ball_battle",
     "videos": 11,
-    "views": 8379,
-    "likes": 68,
+    "views": 8511,
+    "likes": 69,
     "watched": 50.9,
-    "avg_views": 762
+    "avg_views": 774
    },
    {
     "game": "tournament",
@@ -209,7 +209,7 @@
    {
     "game": "brain_teaser",
     "videos": 28,
-    "views": 13050,
+    "views": 13057,
     "likes": 84,
     "watched": 55.6,
     "avg_views": 466
@@ -359,7 +359,7 @@
    }
   ],
   "views_90d": 179936,
-  "last_48h": 3453
+  "last_48h": 3592
  },
  "social": null,
  "social_age_h": null,
@@ -1034,7 +1034,7 @@
   }
  ],
  "delta_24h": {
-  "yt_subs": 3,
+  "yt_subs": 2,
   "yt_views": 2665,
   "tt_views": null,
   "ig_views": null
